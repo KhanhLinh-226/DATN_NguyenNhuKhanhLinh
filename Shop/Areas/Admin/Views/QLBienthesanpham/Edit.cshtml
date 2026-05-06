@@ -1,0 +1,81 @@
+﻿@model Shop.Models.Bienthesanpham
+
+@{
+    ViewData["Title"] = "Cập nhật biến thể sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+
+            <div class="card shadow-sm">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0">
+                        <i class="bi bi-pencil-square"></i>
+                        Cập nhật biến thể sản phẩm
+                    </h5>
+                </div>
+
+                <div class="card-body">
+                    <form asp-action="Edit">
+                        <div asp-validation-summary="ModelOnly"
+                             class="alert alert-danger"></div>
+
+                        <input type="hidden" asp-for="MaBienThe" />
+
+                        <div class="mb-3">
+                            <label asp-for="MaSp" class="form-label fw-semibold"></label>
+                            <select asp-for="MaSp"
+                                    class="form-select"
+                                    asp-items="ViewBag.MaSp">
+                                <option value="">-- Chọn sản phẩm --</option>
+                            </select>
+                            <span asp-validation-for="MaSp" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="KichCo" class="form-label fw-semibold"></label>
+                            <input asp-for="KichCo" class="form-control" />
+                            <span asp-validation-for="KichCo" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="MauSac" class="form-label fw-semibold"></label>
+                            <input asp-for="MauSac" class="form-control" />
+                            <span asp-validation-for="MauSac" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="GiaBan" class="form-label fw-semibold"></label>
+                            <input asp-for="GiaBan" class="form-control" />
+                            <span asp-validation-for="GiaBan" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="SoLuongTon" class="form-label fw-semibold"></label>
+                            <input asp-for="SoLuongTon" class="form-control" />
+                            <span asp-validation-for="SoLuongTon" class="text-danger"></span>
+                        </div>
+
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-warning me-2">
+                                <i class="bi bi-save"></i> Lưu thay đổi
+                            </button>
+
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="bi bi-arrow-left"></i> Quay lại
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

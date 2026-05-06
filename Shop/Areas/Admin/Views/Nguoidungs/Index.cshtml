@@ -1,0 +1,225 @@
+@model IEnumerable<Shop.Models.Nguoidung>
+@{
+    ViewData["Title"] = "Quản lý Người dùng";
+    var currentSearch = Context.Request.Query["searchString"].ToString();
+}
+
+@section Styles {
+<style>
+    .sticky-top-area {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: #f0f2f5;
+        margin: -28px -28px 0 -28px;
+        padding: 16px 28px 12px 28px;
+    }
+
+    .page-header {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-bottom: 14px; flex-wrap: wrap; gap: 12px;
+    }
+    .page-title { display: flex; align-items: center; gap: 12px; }
+    .page-title-icon {
+        width: 44px; height: 44px;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 1.1rem;
+    }
+    .page-title h1 { font-size: 1.35rem; font-weight: 800; color: #1e293b; margin: 0; line-height: 1.2; }
+    .page-title p  { font-size: 0.8rem; color: #94a3b8; margin: 0; }
+
+    .btn-create {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        color: #fff; font-weight: 700; font-size: 0.88rem;
+        padding: 10px 20px; border-radius: 10px;
+        text-decoration: none; transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(59,130,246,0.3);
+    }
+    .btn-create:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(59,130,246,0.4); color: #fff; }
+
+    .toolbar {
+        background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+        padding: 14px 20px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    }
+    .search-input-box { position: relative; }
+    .search-input-box i { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #94a3b8; font-size: 0.85rem; }
+    .search-input {
+        padding: 9px 12px 9px 36px; border: 1.5px solid #e2e8f0;
+        border-radius: 10px; font-size: 0.88rem; color: #1e293b;
+        outline: none; width: 280px; transition: border-color 0.2s;
+    }
+    .search-input:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.1); }
+    .btn-search {
+        padding: 9px 18px; background: #3b82f6; color: #fff;
+        border: none; border-radius: 10px; font-size: 0.85rem; font-weight: 600;
+        cursor: pointer; transition: background 0.2s;
+    }
+    .btn-search:hover { background: #1d4ed8; }
+    .btn-refresh {
+        padding: 9px 12px; background: #f1f5f9; color: #64748b;
+        border: 1.5px solid #e2e8f0; border-radius: 10px;
+        font-size: 0.85rem; font-weight: 600; text-decoration: none;
+        transition: all 0.2s; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-refresh:hover { background: #e2e8f0; color: #334155; }
+
+    .table-card {
+        background: #fff; border: 1px solid #e2e8f0;
+        border-radius: 14px; overflow: hidden;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .table-scroll { height: calc(100vh - 310px); overflow-y: auto; }
+    .table-scroll::-webkit-scrollbar { width: 6px; }
+    .table-scroll::-webkit-scrollbar-track { background: #f1f5f9; }
+    .table-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    .table-scroll::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    .nd-table { font-size: 0.875rem; margin: 0; }
+    .nd-table thead th {
+        background: #f8fafc; font-weight: 700; font-size: 0.73rem;
+        text-transform: uppercase; letter-spacing: 0.6px; color: #64748b;
+        padding: 13px 16px; border-bottom: 2px solid #e2e8f0; border-top: none; white-space: nowrap;
+        position: sticky; top: 0; z-index: 10;
+    }
+    .nd-table tbody tr { transition: background 0.15s; }
+    .nd-table tbody tr:hover { background: #f8faff; }
+    .nd-table td { padding: 13px 16px; vertical-align: middle; border-bottom: 1px solid #f1f5f9; color: #374151; }
+    .nd-table tbody tr:last-child td { border-bottom: none; }
+
+    .id-chip { display: inline-block; background: #eff6ff; color: #1d4ed8; font-weight: 700; font-size: 0.78rem; padding: 3px 10px; border-radius: 6px; border: 1px solid #bfdbfe; }
+    .user-cell { display: flex; align-items: center; gap: 10px; }
+    .user-avatar {
+        width: 34px; height: 34px; border-radius: 50%;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 0.78rem; font-weight: 700; flex-shrink: 0;
+    }
+    .user-name  { font-weight: 600; color: #1e293b; font-size: 0.88rem; }
+    .email-text { color: #64748b; font-size: 0.82rem; }
+    .pwd-text   { font-family: monospace; color: #94a3b8; letter-spacing: 2px; }
+    .phone-text { color: #374151; font-size: 0.85rem; }
+    .addr-text  { color: #64748b; font-size: 0.82rem; }
+
+    .role-badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.73rem; font-weight: 700; }
+    .role-admin { background: #fef3c7; color: #d97706; }
+    .role-user  { background: #dbeafe; color: #2563eb; }
+
+    .action-btns { display: flex; gap: 5px; justify-content: center; }
+    .btn-act { display: inline-flex; align-items: center; gap: 4px; padding: 5px 11px; border-radius: 7px; font-size: 0.75rem; font-weight: 600; text-decoration: none; transition: all 0.15s; white-space: nowrap; }
+    .btn-act-edit   { background: #fef3c7; color: #d97706; }
+    .btn-act-edit:hover   { background: #f59e0b; color: #fff; }
+    .btn-act-detail { background: #dbeafe; color: #2563eb; }
+    .btn-act-detail:hover { background: #3b82f6; color: #fff; }
+    .btn-act-delete { background: #fee2e2; color: #dc2626; }
+    .btn-act-delete:hover { background: #ef4444; color: #fff; }
+
+    .paging-wrap { display: flex; justify-content: center; padding: 16px; border-top: 1px solid #f1f5f9; }
+    .pagination .page-link { border-radius: 8px !important; margin: 0 2px; font-size: 0.85rem; font-weight: 600; color: #475569; border: 1.5px solid #e2e8f0; padding: 6px 13px; transition: all 0.15s; }
+    .pagination .page-item.active .page-link { background: #3b82f6; border-color: #3b82f6; color: #fff; }
+    .pagination .page-link:hover { background: #eff6ff; border-color: #3b82f6; color: #1d4ed8; }
+
+    .empty-state { text-align: center; padding: 60px 20px; color: #94a3b8; }
+    .empty-state i { font-size: 2.5rem; margin-bottom: 12px; opacity: 0.35; display: block; }
+</style>
+}
+
+<div>
+    <div class="sticky-top-area">
+        <div class="page-header">
+            <div class="page-title">
+                <div class="page-title-icon"><i class="bi bi-people"></i></div>
+                <div>
+                    <h1>Quản lý Người dùng</h1>
+                    <p>Quản lý tài khoản và quyền truy cập</p>
+                </div>
+            </div>
+            <a asp-action="Create" class="btn-create"><i class="bi bi-person-plus"></i> Thêm người dùng</a>
+        </div>
+
+        @using (Html.BeginForm("Index", "Nguoidungs", FormMethod.Get, new { @class = "toolbar" }))
+        {
+            <div class="search-input-box">
+                <i class="bi bi-search"></i>
+                <input type="text" name="searchString" value="@currentSearch"
+                       class="search-input" placeholder="Tìm tên, email, số điện thoại..." />
+            </div>
+            <button type="submit" class="btn-search">Tìm</button>
+            <a asp-action="Index" class="btn-refresh"><i class="bi bi-arrow-clockwise"></i></a>
+        }
+    </div>
+
+    <div class="table-card" style="margin-top: 16px;">
+        <div class="table-scroll">
+            <table class="table nd-table">
+                <thead>
+                    <tr>
+                        <th>Mã</th><th>Họ Tên</th><th>Email</th>
+                        <th>Mật khẩu</th><th>Số điện thoại</th>
+                        <th>Địa chỉ</th><th>Vai trò</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        @foreach (var item in Model)
+                        {
+                            var initials = "";
+                            if (!string.IsNullOrEmpty(item.HoTen)) {
+                                var parts = item.HoTen.Trim().Split(' ');
+                                initials = parts.Length > 1
+                                    ? parts[0][0].ToString().ToUpper() + parts[parts.Length-1][0].ToString().ToUpper()
+                                    : parts[0][0].ToString().ToUpper();
+                            }
+                            var roleClass = item.VaiTro == "Admin" ? "role-admin" : "role-user";
+                            <tr>
+                                <td><span class="id-chip">@item.MaNguoiDung</span></td>
+                                <td><div class="user-cell"><div class="user-avatar">@initials</div><span class="user-name">@item.HoTen</span></div></td>
+                                <td><span class="email-text">@item.Email</span></td>
+                                <td><span class="pwd-text">••••••</span></td>
+                                <td><span class="phone-text">@item.SoDienThoai</span></td>
+                                <td><span class="addr-text">@item.DiaChi</span></td>
+                                <td><span class="role-badge @roleClass">@item.VaiTro</span></td>
+                                <td>
+                                    <div class="action-btns">
+                                        <a asp-action="Edit" asp-route-id="@item.MaNguoiDung" class="btn-act btn-act-edit"><i class="bi bi-pencil"></i> Sửa</a>
+                                        <a asp-action="Details" asp-route-id="@item.MaNguoiDung" class="btn-act btn-act-detail"><i class="bi bi-eye"></i> Chi tiết</a>
+                                        <a asp-action="Delete" asp-route-id="@item.MaNguoiDung" class="btn-act btn-act-delete"><i class="bi bi-trash"></i> Xóa</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr><td colspan="8"><div class="empty-state"><i class="bi bi-people"></i><p>Không tìm thấy người dùng nào.</p></div></td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        @if (ViewBag.TotalPages > 1)
+        {
+            <div class="paging-wrap">
+                <ul class="pagination mb-0">
+                    <li class="page-item @(ViewBag.CurrentPage == 1 ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(ViewBag.CurrentPage - 1)" asp-route-searchString="@ViewBag.SearchString">&laquo;</a>
+                    </li>
+                    @for (int i = 1; i <= ViewBag.TotalPages; i++) {
+                        <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                            <a class="page-link" asp-action="Index" asp-route-page="@i" asp-route-searchString="@ViewBag.SearchString">@i</a>
+                        </li>
+                    }
+                    <li class="page-item @(ViewBag.CurrentPage == ViewBag.TotalPages ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(ViewBag.CurrentPage + 1)" asp-route-searchString="@ViewBag.SearchString">&raquo;</a>
+                    </li>
+                </ul>
+            </div>
+        }
+    </div>
+</div>

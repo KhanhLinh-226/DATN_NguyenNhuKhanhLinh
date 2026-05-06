@@ -1,0 +1,213 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Giới thiệu";
+}
+
+<style>
+    /* NỀN BODY */
+    body {
+        background: linear-gradient(180deg,#eef3f6 0%,#e3edf2 50%,#ffffff 100%);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* TIÊU ĐỀ */
+    .main-title-gradient {
+        background: linear-gradient(90deg,#00bcd4,#f1c40f);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+        letter-spacing: 1px;
+    }
+
+    /* CARD CHUNG */
+    .section-block-vibrant {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        transition: all .3s ease;
+    }
+
+        .section-block-vibrant:hover {
+            transform: translateY(-5px);
+        }
+
+    /* ICON */
+    .feature-icon-circle {
+        background: linear-gradient(45deg,#00bcd4,#008ba3);
+        color: white;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        font-size: 22px;
+        box-shadow: 0 8px 20px rgba(0,188,212,.3);
+    }
+
+    /* CARD GIÁ TRỊ */
+    .feature-card-vibrant {
+        background: white;
+        border-radius: 18px;
+        padding: 30px;
+        transition: all .3s ease;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+        .feature-card-vibrant:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+        }
+
+    /* NÚT */
+    .btn-pink-custom {
+        background: linear-gradient(45deg,#00bcd4,#0097a7);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        padding: 12px 28px;
+        font-weight: 600;
+        transition: all .3s ease;
+        box-shadow: 0 6px 20px rgba(0,188,212,.35);
+    }
+
+        .btn-pink-custom:hover {
+            background: linear-gradient(45deg,#f1c40f,#f39c12);
+            color: #000;
+            transform: translateY(-3px);
+        }
+
+    /* ẢNH */
+    img {
+        transition: all .4s ease;
+    }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+    /* CTA */
+    .cta-vibrant {
+        background: linear-gradient(135deg,#00bcd4,#0097a7);
+        color: white;
+    }
+
+        .cta-vibrant h2 {
+            color: white;
+        }
+
+        .cta-vibrant .btn {
+            background: white;
+            color: #00bcd4;
+        }
+</style>
+
+<div class="container main-container-offset mb-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+           <div class="page-intro-header text-center mb-5">
+            <h1 class="display-3 fw-bold main-title-gradient">
+                    <i class="fas fa-watch me-2"></i> WATCHSTORE VN – Nâng Tầm Từng Bước Chân
+            </h1>
+            <p class="lead text-muted">
+                Chúng tôi không chỉ bán đồng hồ, chúng tôi kiến tạo phong cách và sự tự tin cho bạn.
+            </p>
+            <hr class="mx-auto w-25 border-3 opacity-100"
+                style="border-color: var(--secondary-color);" />
+        </div>
+
+            <section class="section-block-vibrant mb-5">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center">
+                        <img src="/Images/sanpham/logo.png"
+                             class="img-fluid rounded-4 shadow-lg"
+                             style="max-height:350px; object-fit:cover;">
+                    </div>
+                    <div class="col-md-5">
+                        <h2 class="h4 fw-bold mb-3"
+                            style="color: var(--primary-color);">
+                            Lời Khởi Đầu & Sứ Mệnh
+                        </h2>
+                        <p class="text-muted">
+                            <strong>ShopDongHo.com</strong> tin rằng đồng hồ là tuyên ngôn cá nhân.
+                            Chúng tôi mang đến sản phẩm chất lượng, thoải mái và hợp xu hướng.
+                        </p>
+                        <a href="/lienhe" class="btn btn-sm btn-pink-custom">
+                            Liên hệ ngay <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block-vibrant mb-5 text-center">
+                <h2 class="h4 fw-bold mb-5"
+                    style="color: var(--primary-color);">
+                    <i class="fas fa-star me-2" style="color: var(--secondary-color);"></i> Giá Trị Cốt Lõi
+                </h2>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="feature-card-vibrant">
+                            <div class="feature-icon-circle"><i class="fas fa-gem"></i></div>
+                            <h5 class="fw-bold" style="color: var(--primary-color);">Chất lượng</h5>
+                            <p class="text-muted small">
+                                Chất liệu cao cấp, bền bỉ và thoải mái, đảm bảo sự hài lòng.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="feature-card-vibrant">
+                            <div class="feature-icon-circle"><i class="fas fa-palette"></i></div>
+                            <h5 class="fw-bold" style="color: var(--primary-color);">Phong cách</h5>
+                            <p class="text-muted small">
+                                Thiết kế hiện đại, phù hợp mọi hoàn cảnh và xu hướng thời trang mới.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="feature-card-vibrant">
+                            <div class="feature-icon-circle"><i class="fas fa-heart"></i></div>
+                            <h5 class="fw-bold" style="color: var(--primary-color);">Tận tâm</h5>
+                            <p class="text-muted small">
+                                Dịch vụ chuyên nghiệp, hỗ trợ nhanh chóng và chính sách hậu mãi chu đáo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-light shadow-sm rounded-4 p-5 mb-5 text-center"
+                     style="box-shadow: 0 5px 20px rgba(0,0,0,0.05) !important;">
+                <h2 class="h4 fw-bold mb-3"
+                    style="color: var(--primary-color);">
+                    <i class="fas fa-history me-2" style="color: var(--accent-color);"></i> Đại lý chính hãng
+                </h2>
+                <p class="text-muted">
+                    Chứng nhận đại lý ủy quyền đồng hồ chính hãng – WATCHSTORE VN
+                    Thương hiệu uy tín hàng đầu trong phân phối đồng hồ chất lượng, chế 
+                    độ bảo hành chính hãng và những thành tích nổi bật trong suốt gần 20 năm phát triển.
+                </p>
+                <a href="/CauChuyen" class="btn btn-sm btn-pink-custom">
+                    Xem chi tiết <i class="fas fa-book-open ms-2"></i>
+                </a>
+            </section>
+            <section class="cta-vibrant text-center bg-light shadow-sm rounded-4 p-5 mb-5">
+                <h2 class="h4 fw-bold mb-3">
+                    Bắt Đầu Hành Trình Của Bạn
+                </h2>
+                <p class="mb-4">
+                    Khám phá bộ sưu tập đồng hồ mới nhất ngay hôm nay để tìm kiếm phong cách hoàn hảo.
+                </p>
+                <a href="/sanpham" class="btn btn-lg btn-pink-custom">
+                    <i class="fas fa-shopping-bag me-2"></i>
+                    Mua sắm ngay
+                </a>
+            </section>
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,104 @@
+﻿@model Shop.Models.TaiKhoanViewModel
+@{
+    ViewData["Title"] = "Hồ sơ của tôi";
+}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+            <div class="card shadow-sm">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="fas fa-user-circle me-2"></i>Hồ sơ của tôi</h5>
+                </div>
+                <div class="card-body p-4">
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="fas fa-check-circle me-1"></i> @TempData["Success"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+                    <div id="viewActions" class="d-grid mb-3">
+                        <button type="button" id="btnEditProfile" class="btn btn-info text-white fw-bold">
+                            <i class="fas fa-pen me-1"></i> Chỉnh sửa
+                        </button>
+                    </div>
+
+                    <form id="profileForm" asp-action="Index" method="post" class="needs-validation">
+                        @Html.AntiForgeryToken()
+                        <div class="mb-3">
+                            <label asp-for="HoTen" class="form-label fw-semibold"></label>
+                            <input asp-for="HoTen" class="form-control" disabled="disabled" />
+                            <span asp-validation-for="HoTen" class="text-danger small"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label fw-semibold"></label>
+                            <input asp-for="Email" class="form-control" placeholder="Nhập email" disabled="disabled" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="SoDienThoai" class="form-label fw-semibold"></label>
+                            <input asp-for="SoDienThoai" class="form-control" placeholder="Nhập số điện thoại" disabled="disabled" />
+                            <span asp-validation-for="SoDienThoai" class="text-danger small"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="DiaChi" class="form-label fw-semibold"></label>
+                            <textarea asp-for="DiaChi" class="form-control" rows="2" placeholder="Nhập địa chỉ" disabled="disabled"></textarea>
+                            <span asp-validation-for="DiaChi" class="text-danger small"></span>
+                        </div>
+                        <hr />
+                        <p class="text-muted small mb-3">Để trống nếu không muốn đổi mật khẩu.</p>
+                        <div class="mb-3">
+                            <label asp-for="MatKhauMoi" class="form-label fw-semibold"></label>
+                            <input asp-for="MatKhauMoi" class="form-control" placeholder="Nhập mật khẩu mới" disabled="disabled" />
+                            <span asp-validation-for="MatKhauMoi" class="text-danger small"></span>
+                        </div>
+                        <div class="mb-4">
+                            <label asp-for="XacNhanMatKhau" class="form-label fw-semibold"></label>
+                            <input asp-for="XacNhanMatKhau" class="form-control" placeholder="Nhập lại mật khẩu mới" disabled="disabled" />
+                            <span asp-validation-for="XacNhanMatKhau" class="text-danger small"></span>
+                        </div>
+
+                        <div id="editFormActions" class="d-none">
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-info text-white fw-bold">
+                                    <i class="fas fa-save me-1"></i> Lưu thay đổi
+                                </button>
+                            </div>
+                            <div class="mt-2 d-grid">
+                                <a class="btn btn-outline-secondary" href="@Url.Action("Index")">
+                                    Hủy
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        (function () {
+            const btnEdit = document.getElementById('btnEditProfile');
+            const profileForm = document.getElementById('profileForm');
+            const viewActions = document.getElementById('viewActions');
+            const editActions = document.getElementById('editFormActions');
+
+            if (!btnEdit || !profileForm) return;
+
+            btnEdit.addEventListener('click', function () {
+                // Mở khóa toàn bộ input/textarea đang bị disabled để người dùng có thể chỉnh sửa.
+                profileForm.querySelectorAll('[disabled]').forEach(el => {
+                    el.disabled = false;
+                });
+
+                viewActions?.classList.add('d-none');
+                editActions?.classList.remove('d-none');
+            });
+        })();
+    </script>
+}

@@ -1,0 +1,35 @@
+@model Shop.Models.Danhmuc
+@{
+    ViewData["Title"] = "Xóa danh mục";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-7 col-lg-6">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                <h5 class="mb-0">Xác nhận xóa danh mục</h5>
+            </div>
+            <div class="card-body">
+                <p class="mb-3">
+                    Bạn có chắc chắn muốn xóa danh mục này không?
+                </p>
+
+                <dl class="row mb-4">
+                    <dt class="col-sm-4">Mã danh mục</dt>
+                    <dd class="col-sm-8">@Model.MaDanhMuc</dd>
+
+                    <dt class="col-sm-4">Tên danh mục</dt>
+                    <dd class="col-sm-8">@Model.TenDanhMuc</dd>
+                </dl>
+
+                <form asp-action="Delete" method="post" class="d-flex gap-2">
+                    <input type="hidden" asp-for="MaDanhMuc" name="id" />
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash"></i> Đồng ý
+                    </button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Không đồng ý</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,215 @@
+﻿@model Shop.ViewModels.LienHeViewModel
+@{
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+    ViewData["Title"] = "Liên Hệ";
+}
+
+<div class="contact-page">
+
+    <div class="container">
+        <div class="contact-content">
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="contact-intro">
+                        <p>Contact us about anything related to our company or services.</p>
+                        <p>We'll do our best to get back to you as soon as possible.</p>
+                    </div>
+                    <form asp-action="Index" method="post" class="contact-form">
+                        @Html.AntiForgeryToken()
+
+                        <div class="form-group">
+                            <label>Tên của bạn *</label>
+                            <input asp-for="HoTenNguoiGui" class="form-control" />
+                            <span asp-validation-for="HoTenNguoiGui" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input asp-for="EmailNguoiGui" class="form-control" />
+                            <span asp-validation-for="EmailNguoiGui" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Chủ đề *</label>
+                            <input asp-for="TieuDe" class="form-control" />
+                            <span asp-validation-for="TieuDe" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Nội dung *</label>
+                            <textarea asp-for="NoiDung" rows="5" class="form-control"></textarea>
+                            <span asp-validation-for="NoiDung" class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Gửi liên hệ</button>
+                    </form>
+
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="contact-info-box">
+                        <h3>DONGHO.com</h3>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <strong>Địa chỉ:</strong>
+                                <p>132/78, Nguyên Xá, Minh Khai, Ha Noi</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <strong>Điện thoại:</strong>
+                                <p><a href="tel:0123456789">0123456789</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <strong>Email:</strong>
+                                <p><a href="mailto:linh220604kl@gmail.com">linh220604kl@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Google Map -->
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.8638558814223!2d105.7441582758832!3d21.0381327874558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313454b991d80fd5%3A0x1055837130a4970!2zMTMyIE5ndXnDqm4gWMOhLCBNaW5oIEtoYWksIELhuq9jIFThu6sgTGnDqm0sIEjDoCBO4buZaSwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1709628000000!5m2!1svi!2s"
+                                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-links">
+                            <h4>Kết nối với chúng tôi</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}
+
+
+<style>
+    .contact-content {
+        padding: 60px 0;
+    }
+
+    .contact-form, .contact-info-box {
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        border-radius: 5px;
+        padding: 12px 15px;
+    }
+
+    .submit-btn {
+        background: #00bcd4; /* Màu nền mặc định (xanh) */
+        color: #fff;
+        padding: 12px 35px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease; /* Tạo hiệu ứng chuyển màu mượt mà */
+    }
+
+        .submit-btn:hover {
+            background: #ffca28; /* Chuyển sang màu vàng khi hover */
+            color: #000; /* Chuyển chữ sang màu đen để dễ nhìn trên nền vàng */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Thêm chút bóng cho đẹp */
+        }
+
+    .info-item {
+        display: flex;
+        gap: 15px;
+        padding: 15px;
+        background: #f8f9fa;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    .info-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: #667eea;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .info-icon i {
+            color: white;
+        }
+
+    .social-icons {
+        display: flex;
+        gap: 15px;
+    }
+
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .facebook {
+        background: #3b5998;
+    }
+
+    .twitter {
+        background: #1da1f2;
+    }
+
+    .linkedin {
+        background: #0077b5;
+    }
+
+    .instagram {
+        background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+    }
+</style>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}
+

@@ -1,0 +1,123 @@
+﻿@model Shop.Models.Bienthesanpham
+@{
+    ViewData["Title"] = "Thêm biến thể sản phẩm";
+}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-plus-circle"></i>
+                        Thêm biến thể sản phẩm
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="MaBienThe" class="form-label fw-semibold">Mã biến thể</label>
+
+                            @* Dropdown chọn mã có sẵn *@+
+
+                            @if (ViewBag.ExistingMaBienThe is List<string> existingIds && existingIds.Any())
+                            {
+                                <select class="form-select mb-2" onchange="chonMa(this.value)">
+                                    <option value="">-- Chọn mã có sẵn (tham khảo) --</option>
+                                    @foreach (var ma in existingIds)
+                                    {
+                                        <option value="@ma">@ma</option>
+                                    }
+                                </select>
+                            }
+
+                            <div class="input-group">
+                                <input asp-for="MaBienThe" class="form-control" id="maBienTheInput" />
+                                <button type="button" class="btn btn-outline-secondary"
+                                        onclick="taoMaMoi()" title="Tạo mã mới">
+                                    <i class="bi bi-arrow-repeat"></i> Tạo mới
+                                </button>
+                            </div>
+                            <span asp-validation-for="MaBienThe" class="text-danger"></span>
+                            <div class="form-text text-muted">Chọn mã có sẵn hoặc tạo mã mới.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="MaSp" class="form-label fw-semibold">Sản phẩm</label>
+                            <select asp-for="MaSp" class="form-select" asp-items="ViewBag.MaSp">
+                                <option value="">-- Chọn sản phẩm --</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="KichCo" class="form-label fw-semibold">Kích cỡ</label>
+                            <input asp-for="KichCo" class="form-control" placeholder="Ví dụ: 38, 40, 42..." />
+                            <span asp-validation-for="KichCo" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="MauSac" class="form-label fw-semibold">Màu sắc</label>
+                            <input asp-for="MauSac" class="form-control" placeholder="Ví dụ: Đen, Trắng, Vàng..." />
+                            <span asp-validation-for="MauSac" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="GiaBan" class="form-label fw-semibold">Giá bán</label>
+                            <div class="input-group">
+                                <input asp-for="GiaBan" class="form-control" placeholder="Ví dụ: 1500000" />
+                                <span class="input-group-text">đ</span>
+                            </div>
+                            <span asp-validation-for="GiaBan" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="SoLuongTon" class="form-label fw-semibold">Số lượng tồn</label>
+                            <input asp-for="SoLuongTon" class="form-control" placeholder="Ví dụ: 100" />
+                            <span asp-validation-for="SoLuongTon" class="text-danger"></span>
+                        </div>
+
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-success me-2">
+                                <i class="bi bi-save"></i> Lưu
+                            </button>
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="bi bi-arrow-left"></i> Quay lại
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        function chonMa(value) {
+            if (value) {
+                document.getElementById('maBienTheInput').value = value;
+            }
+        }
+
+        function taoMaMoi() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            let result = 'BT_';
+            for (let i = 0; i < 8; i++) {
+                result += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            document.getElementById('maBienTheInput').value = result;
+        }
+
+        // Tự tạo mã khi mở trang nếu ô trống
+        document.addEventListener('DOMContentLoaded', function () {
+            const input = document.getElementById('maBienTheInput');
+            if (!input.value) {
+                taoMaMoi();
+            }
+        });
+    </script>
+}

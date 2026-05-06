@@ -1,0 +1,155 @@
+@model Shop.Models.Sanpham
+@{
+    ViewData["Title"] = "Xóa Sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+@section Styles {
+<style>
+    .form-page { max-width: 700px; margin: 0 auto; }
+
+    .form-page-header {
+        display: flex; align-items: center; justify-content: space-between;
+        margin-bottom: 24px; flex-wrap: wrap; gap: 10px;
+    }
+
+    .form-page-title { display: flex; align-items: center; gap: 12px; }
+
+    .form-page-icon {
+        width: 44px; height: 44px;
+        background: linear-gradient(135deg, #ef4444, #dc2626);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 1.1rem;
+    }
+
+    .form-page-title h1 { font-size: 1.25rem; font-weight: 800; color: #1e293b; margin: 0; line-height: 1.2; }
+    .form-page-title p  { font-size: 0.8rem; color: #94a3b8; margin: 0; }
+
+    .btn-back {
+        display: inline-flex; align-items: center; gap: 7px;
+        padding: 9px 18px; background: #f1f5f9; color: #475569;
+        border-radius: 10px; font-size: 0.85rem; font-weight: 600;
+        text-decoration: none; border: 1.5px solid #e2e8f0; transition: all 0.2s;
+    }
+    .btn-back:hover { background: #e2e8f0; color: #1e293b; }
+
+    .form-card {
+        background: #fff; border: 1px solid #e2e8f0;
+        border-radius: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .warn-banner {
+        background: #fef2f2; border-bottom: 1px solid #fecaca;
+        padding: 18px 28px;
+        display: flex; align-items: center; gap: 12px;
+    }
+
+    .warn-banner-icon {
+        width: 40px; height: 40px; border-radius: 10px;
+        background: #fee2e2; color: #dc2626;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.1rem; flex-shrink: 0;
+    }
+
+    .warn-banner-text { font-size: 0.88rem; color: #991b1b; font-weight: 600; }
+    .warn-banner-sub  { font-size: 0.78rem; color: #b91c1c; margin-top: 2px; }
+
+    .info-body { padding: 28px; }
+
+    .info-row {
+        display: flex; align-items: flex-start;
+        padding: 13px 0; border-bottom: 1px solid #f1f5f9; gap: 16px;
+    }
+    .info-row:last-child { border-bottom: none; }
+
+    .info-label {
+        font-size: 0.82rem; font-weight: 700; color: #64748b;
+        min-width: 130px; flex-shrink: 0; padding-top: 2px;
+    }
+
+    .info-value { font-size: 0.9rem; color: #1e293b; font-weight: 500; line-height: 1.5; }
+
+    .badge-item {
+        display: inline-block; padding: 3px 10px; border-radius: 20px;
+        font-size: 0.75rem; font-weight: 600;
+    }
+    .badge-blue  { background: #eff6ff; color: #2563eb; }
+    .badge-green { background: #f0fdf4; color: #16a34a; }
+
+    .form-card-footer {
+        padding: 20px 28px; background: #f8fafc;
+        border-top: 1px solid #e2e8f0;
+        display: flex; justify-content: space-between; align-items: center;
+    }
+
+    .btn-delete {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 11px 24px;
+        background: linear-gradient(135deg, #ef4444, #dc2626);
+        color: #fff; border: none; border-radius: 10px;
+        font-size: 0.9rem; font-weight: 700;
+        cursor: pointer; transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(239,68,68,0.3);
+    }
+    .btn-delete:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(239,68,68,0.4); color: #fff; }
+</style>
+}
+
+<div class="form-page">
+    <div class="form-page-header">
+        <div class="form-page-title">
+            <div class="form-page-icon"><i class="bi bi-trash"></i></div>
+            <div>
+                <h1>Xóa Sản phẩm</h1>
+                <p>Xác nhận trước khi xóa vĩnh viễn</p>
+            </div>
+        </div>
+        <a asp-action="Index" class="btn-back">
+            <i class="bi bi-arrow-left"></i> Quay lại
+        </a>
+    </div>
+
+    <div class="form-card">
+        <div class="warn-banner">
+            <div class="warn-banner-icon"><i class="bi bi-exclamation-triangle"></i></div>
+            <div>
+                <div class="warn-banner-text">Bạn có chắc chắn muốn xóa sản phẩm này không?</div>
+                <div class="warn-banner-sub">Hành động này không thể hoàn tác.</div>
+            </div>
+        </div>
+
+        <div class="info-body">
+            <div class="info-row">
+                <span class="info-label">Tên Sản phẩm</span>
+                <span class="info-value" style="font-weight:700;">@Model.TenSp</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Mô Tả</span>
+                <span class="info-value" style="color:#64748b;">@Model.MoTa</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Ngày Tạo</span>
+                <span class="info-value">@Model.NgayTao?.ToString("dd/MM/yyyy")</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Danh Mục</span>
+                <span class="info-value"><span class="badge-item badge-blue">@Model.MaDanhMucNavigation?.TenDanhMuc</span></span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Thương Hiệu</span>
+                <span class="info-value"><span class="badge-item badge-green">@Model.MaThuongHieuNavigation?.TenThuongHieu</span></span>
+            </div>
+        </div>
+
+        <div class="form-card-footer">
+            <a asp-action="Index" class="btn-back">Hủy</a>
+            <form asp-action="Delete" asp-route-id="@Model.MaSp" style="margin:0;">
+                <button type="submit" class="btn-delete">
+                    <i class="bi bi-trash"></i> Xóa vĩnh viễn
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

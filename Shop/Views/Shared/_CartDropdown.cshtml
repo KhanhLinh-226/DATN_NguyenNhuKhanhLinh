@@ -1,0 +1,50 @@
+@model List<Shop.Models.GioHangViewModel>
+
+<div class="cart-dropdown" id="cartDropdown">
+    <div class="cart-dropdown-header">
+        <h6>Giỏ hàng của bạn</h6>
+    </div>
+    <div class="cart-dropdown-body" id="cartItemsContainer">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                <div class="cart-item" data-ma-bien-the="@item.MaBienThe">
+                    <div class="cart-item-info">
+                        <h6 class="cart-item-name">@item.TenSp</h6>
+                        <div class="cart-item-details">
+                            <span class="cart-item-color">Màu: @item.MauSac</span>
+                            <span class="cart-item-size">Size: @item.KichCo</span>
+                        </div>
+                        <div class="cart-item-price">
+                            <span class="price">@(item.GiaBan?.ToString("N0")) đ</span>
+                        </div>
+                    </div>
+                    <div class="cart-item-controls">
+                        <div class="quantity-control">
+                            <button type="button" class="btn-quantity btn-decrease" data-ma-bien-the="@item.MaBienThe">-</button>
+                            <input type="number" class="quantity-input" value="@item.SoLuong" min="1" data-ma-bien-the="@item.MaBienThe" readonly>
+                            <button type="button" class="btn-quantity btn-increase" data-ma-bien-the="@item.MaBienThe">+</button>
+                        </div>
+                        <button type="button" class="btn-remove-item" data-ma-bien-the="@item.MaBienThe" title="Xóa">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            }
+            <div class="cart-dropdown-footer">
+                <div class="cart-total">
+                    <strong>Tổng tiền: <span id="cartTotalPrice">@(Model.Sum(i => i.ThanhTien ?? 0).ToString("N0")) đ</span></strong>
+                </div>
+                <a href="/GioHang" class="btn btn-primary btn-view-cart">Xem giỏ hàng</a>
+            </div>
+        }
+        else
+        {
+            <div class="cart-empty">
+                <p>Giỏ hàng trống</p>
+            </div>
+        }
+    </div>
+</div>
+

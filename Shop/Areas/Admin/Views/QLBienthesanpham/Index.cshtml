@@ -1,0 +1,146 @@
+﻿@model IEnumerable<Shop.Models.Bienthesanpham>
+
+@{
+    ViewData["Title"] = "Quản lý Biến thể Sản phẩm";
+}
+
+<div class="container mt-4">
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+            <i class="fas fa-check-circle me-2"></i>
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+            <h2 class="mb-0 h4"><i class="fas fa-tags me-2"></i> Danh sách Biến thể Sản phẩm</h2>
+            <a asp-action="Create" class="btn btn-success btn-sm">
+                <i class="fas fa-plus-circle me-1"></i> Thêm biến thể mới
+            </a>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Tên Sản phẩm</th>
+                            <th class="text-center">Kích cỡ</th>
+                            <th class="text-center">Màu sắc</th>
+                            <th class="text-end">Giá bán</th>
+                            <th class="text-center">Tồn kho</th>
+                            <th class="text-center">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">
+                                    @Html.DisplayFor(modelItem => item.MaSpNavigation.TenSp)
+                                </td>
+                                <td class="text-center">
+                                    <span class="badge bg-secondary">@item.KichCo</span>
+                                </td>
+                                <td class="text-center">
+                                    @item.MauSac
+                                </td>
+                                <td class="text-end fw-bold text-danger">
+
+                                    @item.GiaBan?.ToString("N0")đ
+                                </td>
+                                <td class="text-center">
+                                    @if (item.SoLuongTon <= 5)
+                                    {
+                                        <span class="text-danger fw-bold"><i class="fas fa-exclamation-triangle"></i> @item.SoLuongTon</span>
+                                    }
+                                    else
+                                    {
+                                        @item.SoLuongTon
+                                    }
+                                </td>
+                                <td class="text-center">
+                                    <div class="btn-group" role="group">
+                                        <a asp-action="Edit" asp-route-id="@item.MaBienThe" class="btn btn-outline-warning btn-sm" title="Sửa">
+                                            Sửa
+                                            <i class="fas fa-edit"></i>
+                                        </a>
+                                        <a asp-action="Details" asp-route-id="@item.MaBienThe" class="btn btn-outline-info btn-sm" title="Chi tiết">
+                                            <i class="fas fa-eye"></i>
+                                            Chi tiết
+                                        </a>
+                                        <a asp-action="Delete" asp-route-id="@item.MaBienThe" class="btn btn-outline-danger btn-sm" title="Xóa">
+                                            Xóa
+                                            <i class="fas fa-trash"></i>
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    @if (ViewBag.TotalPages > 1)
+    {
+        <nav class="mt-4">
+            <ul class="pagination justify-content-center">
+
+                <li class="page-item @(ViewBag.CurrentPage == 1 ? "disabled" : "")">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-page="@(ViewBag.CurrentPage - 1)">
+                        &laquo;
+                    </a>
+                </li>
+
+                @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                {
+                    <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@i">
+                            @i
+                        </a>
+                    </li>
+                }
+
+                <li class="page-item @(ViewBag.CurrentPage == ViewBag.TotalPages ? "disabled" : "")">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-route-page="@(ViewBag.CurrentPage + 1)">
+                        &raquo;
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    }
+</div>
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="fas fa-check-circle me-1"></i>
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+
+@section Styles {
+    <style>
+        .table thead th {
+            border-top: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-group .btn {
+            margin: 0 2px;
+            border-radius: 4px !important;
+        }
+    </style>
+}

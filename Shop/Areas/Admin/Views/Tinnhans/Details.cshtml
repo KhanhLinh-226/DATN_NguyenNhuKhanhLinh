@@ -1,0 +1,60 @@
+﻿@model Shop.Models.Tinnhan
+
+@{
+    ViewData["Title"] = "TIN NHẮN";
+}
+
+<h1>CHI TIẾT TIN NHẮN</h1>
+
+<div>
+    <h4>Tinnhan</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.HoTenNguoiGui)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.HoTenNguoiGui)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.EmailNguoiGui)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.EmailNguoiGui)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TieuDe)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TieuDe)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.NoiDung)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.NoiDung)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.NgayGui)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.NgayGui)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TrangThaiDoc)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TrangThaiDoc)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.MaNguoiDungNavigation)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.MaNguoiDungNavigation.MaNguoiDung)
+        </dd>
+    </dl>
+</div>
+<div>
+
+    <a asp-action="Index">Trở về</a>
+</div>

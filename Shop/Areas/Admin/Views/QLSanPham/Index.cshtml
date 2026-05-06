@@ -1,0 +1,499 @@
+@model IEnumerable<Shop.Models.Sanpham>
+@{
+    ViewData["Title"] = "Quản lý sản phẩm";
+}
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+@section Styles {
+    <style>
+        .sticky-top-area {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: #f0f2f5;
+            padding-bottom: 12px;
+            margin: -28px -28px 0 -28px;
+            padding: 16px 28px 12px 28px;
+        }
+
+        .page-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .page-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #1e293b;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .page-title-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .page-subtitle {
+            font-size: 0.82rem;
+            color: #94a3b8;
+            font-weight: 400;
+            margin-top: 2px;
+        }
+
+        .toolbar {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        .btn-create {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.88rem;
+            padding: 10px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: all 0.2s;
+            border: none;
+            box-shadow: 0 4px 12px rgba(59,130,246,0.3);
+            white-space: nowrap;
+        }
+
+            .btn-create:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 8px 20px rgba(59,130,246,0.4);
+                color: #fff;
+            }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .search-input-wrap {
+            position: relative;
+            flex: 1;
+        }
+
+            .search-input-wrap i {
+                position: absolute;
+                left: 12px;
+                top: 50%;
+                transform: translateY(-50%);
+                color: #94a3b8;
+                font-size: 0.85rem;
+            }
+
+        .search-input {
+            width: 100%;
+            padding: 9px 12px 9px 36px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            color: #374151;
+            transition: border-color 0.2s;
+            outline: none;
+        }
+
+            .search-input:focus {
+                border-color: #3b82f6;
+                box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+            }
+
+        .btn-search {
+            padding: 9px 18px;
+            background: #3b82f6;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+            .btn-search:hover {
+                background: #1d4ed8;
+            }
+
+        .btn-clear {
+            padding: 9px 14px;
+            background: #f1f5f9;
+            color: #64748b;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+            .btn-clear:hover {
+                background: #e2e8f0;
+                color: #475569;
+            }
+
+        .table-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        /* SCROLLABLE TABLE */
+        .table-scroll {
+            height: calc(100vh - 310px);
+            overflow-y: auto;
+        }
+
+            .table-scroll::-webkit-scrollbar {
+                width: 6px;
+            }
+
+            .table-scroll::-webkit-scrollbar-track {
+                background: #f1f5f9;
+            }
+
+            .table-scroll::-webkit-scrollbar-thumb {
+                background: #cbd5e1;
+                border-radius: 3px;
+            }
+
+                .table-scroll::-webkit-scrollbar-thumb:hover {
+                    background: #94a3b8;
+                }
+
+        .sp-table {
+            font-size: 0.875rem;
+            margin: 0;
+        }
+
+            .sp-table thead th {
+                background: #f8fafc;
+                font-weight: 700;
+                font-size: 0.73rem;
+                text-transform: uppercase;
+                letter-spacing: 0.6px;
+                color: #64748b;
+                padding: 13px 16px;
+                border-bottom: 2px solid #e2e8f0;
+                border-top: none;
+                white-space: nowrap;
+                position: sticky;
+                top: 0;
+                z-index: 10;
+            }
+
+            .sp-table tbody tr {
+                transition: background 0.15s;
+            }
+
+                .sp-table tbody tr:hover {
+                    background: #f8faff;
+                }
+
+            .sp-table td {
+                padding: 14px 16px;
+                vertical-align: middle;
+                border-bottom: 1px solid #f1f5f9;
+                color: #374151;
+            }
+
+            .sp-table tbody tr:last-child td {
+                border-bottom: none;
+            }
+
+        .sp-name {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: 0.9rem;
+        }
+
+        .sp-desc {
+            color: #94a3b8;
+            font-size: 0.8rem;
+            margin-top: 2px;
+        }
+
+        .cat-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: #eff6ff;
+            color: #2563eb;
+        }
+
+        .brand-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: #f0fdf4;
+            color: #16a34a;
+        }
+
+        .date-text {
+            color: #94a3b8;
+            font-size: 0.82rem;
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+        }
+
+        .btn-act {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.18s;
+            white-space: nowrap;
+            border: none;
+        }
+
+        .btn-act-edit {
+            background: #fef3c7;
+            color: #d97706;
+        }
+
+            .btn-act-edit:hover {
+                background: #f59e0b;
+                color: #fff;
+            }
+
+        .btn-act-detail {
+            background: #dbeafe;
+            color: #2563eb;
+        }
+
+            .btn-act-detail:hover {
+                background: #3b82f6;
+                color: #fff;
+            }
+
+        .btn-act-delete {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+            .btn-act-delete:hover {
+                background: #ef4444;
+                color: #fff;
+            }
+
+        .paging-wrap {
+            display: flex;
+            justify-content: center;
+            padding: 16px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .pagination .page-link {
+            border-radius: 8px !important;
+            margin: 0 2px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+            border: 1.5px solid #e2e8f0;
+            padding: 6px 13px;
+            transition: all 0.15s;
+        }
+
+        .pagination .page-item.active .page-link {
+            background: #3b82f6;
+            border-color: #3b82f6;
+            color: #fff;
+            box-shadow: 0 4px 10px rgba(59,130,246,0.3);
+        }
+
+        .pagination .page-link:hover:not(.active) {
+            background: #eff6ff;
+            border-color: #3b82f6;
+            color: #3b82f6;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #94a3b8;
+        }
+
+            .empty-state i {
+                font-size: 3rem;
+                margin-bottom: 12px;
+                opacity: 0.4;
+            }
+
+            .empty-state p {
+                font-size: 0.95rem;
+                margin: 0;
+            }
+    </style>
+}
+
+<div>
+    <div class="sticky-top-area">
+        <div class="page-header">
+            <div class="page-title">
+                <div class="page-title-icon"><i class="bi bi-box-seam"></i></div>
+                <div>
+                    Quản lý Sản phẩm
+                    <div class="page-subtitle">Quản lý toàn bộ sản phẩm trong hệ thống</div>
+                </div>
+            </div>
+        </div>
+        <div class="toolbar">
+            <a asp-action="Create" class="btn-create">
+                <i class="bi bi-plus-lg"></i> Thêm sản phẩm
+            </a>
+            <form asp-action="Index" method="get" class="search-box">
+                <div class="search-input-wrap">
+                    <i class="bi bi-search"></i>
+                    <input type="text" name="searchString"
+                           value="@ViewData["CurrentFilter"]"
+                           class="search-input"
+                           placeholder="Tìm kiếm sản phẩm..." />
+                </div>
+                <button type="submit" class="btn-search">Tìm</button>
+                @if (!string.IsNullOrEmpty(ViewData["CurrentFilter"]?.ToString()))
+                {
+                    <a asp-action="Index" class="btn-clear">Xóa lọc</a>
+                }
+            </form>
+        </div>
+    </div>
+
+    <div class="table-card" style="margin-top: 16px;">
+        <div class="table-scroll">
+            <table class="table sp-table">
+                <thead>
+                    <tr>
+                        <th style="width:30%">Sản phẩm</th>
+                        <th>Ảnh</th>
+                        <th>Danh mục</th>
+                        <th>Thương hiệu</th>
+                        <th>Ngày tạo</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+
+                                <td>
+                                    <div class="sp-name">@item.TenSp</div>
+                                    <div class="sp-desc">
+                                        @(item.MoTa != null && item.MoTa.Length > 60
+                                                                        ? item.MoTa.Substring(0, 60) + "..."
+                                                                        : item.MoTa)
+                            </div>
+                        </td>
+                        <td>
+                            @{
+                                        // Lấy đối tượng ảnh đầu tiên từ danh sách
+                                        var firstObj = item.Anhsanphams?.FirstOrDefault();
+                                        // Lấy tên tệp từ DB (Ví dụ: "SP001_1.jpg")
+                                        var imgName = firstObj?.DuongDanAnh?.Trim();
+                                        string finalPath = "/Images/no-image.png";
+
+                                        if (!string.IsNullOrEmpty(imgName))
+                                        {
+                                            finalPath = Url.Content("~/Images/sanpham/" + imgName);
+                                        }
+                                    }
+                                    <img src="@finalPath"
+                                         alt="@item.TenSp"
+                                         style="width:80px;height:60px;object-fit:cover;border-radius:6px;background:#f1f5f9;border:1px solid #e2e8f0;"
+                                         onerror="this.onerror=null;this.src='/images/no-image.png';" />
+                                </td>
+                                <td><span class="cat-badge">@item.MaDanhMucNavigation?.TenDanhMuc</span></td>
+                                <td><span class="brand-badge">@item.MaThuongHieuNavigation?.TenThuongHieu</span></td>
+                                <td><span class="date-text">@item.NgayTao?.ToString("d/M/yyyy")</span></td>
+                                <td>
+                                    <div class="action-btns">
+                                        <a asp-action="Edit" asp-route-id="@item.MaSp" class="btn-act btn-act-edit"><i class="bi bi-pencil"></i> Sửa</a>
+                                        <a asp-action="Details" asp-route-id="@item.MaSp" class="btn-act btn-act-detail"><i class="bi bi-eye"></i> Chi tiết</a>
+                                        <a asp-action="Delete" asp-route-id="@item.MaSp" class="btn-act btn-act-delete"><i class="bi bi-trash"></i> Xóa</a>
+                                    </div>
+                                </td>
+                            </tr>
+                                        }
+                    }
+                    else
+                    {
+                        <tr><td colspan="6"><div class="empty-state"><i class="bi bi-inbox d-block"></i><p>Không tìm thấy sản phẩm nào.</p></div></td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        @{
+            int currentPage = ViewBag.CurrentPage ?? 1;
+            int totalPages = ViewBag.TotalPages ?? 1;
+            string currentFilter = ViewData["CurrentFilter"]?.ToString();
+        }
+
+        @if (totalPages > 1)
+        {
+            <div class="paging-wrap">
+                <ul class="pagination mb-0">
+                    <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(currentPage - 1)" asp-route-searchString="@currentFilter">&laquo;</a>
+                    </li>
+                    @for (int i = 1; i <= totalPages; i++)
+                    {
+                        <li class="page-item @(i == currentPage ? "active" : "")">
+                            <a class="page-link" asp-action="Index" asp-route-page="@i" asp-route-searchString="@currentFilter">@i</a>
+                        </li>
+                    }
+                    <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(currentPage + 1)" asp-route-searchString="@currentFilter">&raquo;</a>
+                    </li>
+                </ul>
+            </div>
+        }
+    </div>
+</div>

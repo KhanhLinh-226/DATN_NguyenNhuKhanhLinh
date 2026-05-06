@@ -1,0 +1,1869 @@
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\appsettings.json
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.exe
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.build.Shop.props
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Shop.props
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Shop.props
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.pack.json
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.dll
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.dll
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.exe
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.dll
+C:\Users\admin\Downloads\Shop\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+C:\Users\admin\Downloads\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.exe
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.exe
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\admin\OneDrive\Desktop\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutUser.cshtml.rz.scp.css
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutUser.cshtml.rz.scp.css
+D:\PTUDTMDT\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+E:\DACN\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\appsettings.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.exe
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+E:\DACN\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+E:\DACN\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\DACN\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutUser.cshtml.rz.scp.css
+E:\DACN\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+E:\DACN\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssets.props
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.build.Shop.props
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Shop.props
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Shop.props
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets.pack.json
+E:\DACN\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.dll
+E:\DACN\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+E:\DACN\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+E:\DACN\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ClosedXML.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ClosedXML.Parser.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ClosedXML.Report.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\ExcelNumberFormat.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.barcodes.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.forms.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.io.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.kernel.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.layout.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.pdfa.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.pdfua.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.sign.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.styledxmlparser.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.svg.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\itext.commons.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\MoreLinq.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\RBush.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\SixLabors.Fonts.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.IO.Packaging.dll
+E:\DACN\Shop\Shop\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ClosedXML.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ClosedXML.Report.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.barcodes.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.forms.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.io.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.kernel.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.layout.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.pdfa.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.pdfua.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.sign.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.svg.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\itext.commons.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\MoreLinq.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\RBush.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\PTUDTMDT\Shop\Shop\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.exe
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.Report.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.barcodes.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.forms.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.io.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.kernel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.layout.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.pdfa.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.pdfua.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.sign.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.svg.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\itext.commons.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\MoreLinq.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\RBush.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutUser.cshtml.rz.scp.css
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+D:\Downloads\NHÓM 2 - XÂY DỰNG WEBSITE BÁN GIÀY CHO CỬA HANG GENZ SHOES SỬ DỤNG ASP.NET MVC\NHÓM 2\Shop\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\appsettings.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.exe
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.Parser.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ClosedXML.Report.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ExcelNumberFormat.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.barcodes.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.forms.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.io.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.kernel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.layout.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.pdfa.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.pdfua.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.sign.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.styledxmlparser.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.svg.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\itext.commons.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\MoreLinq.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\RBush.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\SixLabors.Fonts.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.IO.Packaging.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Areas\Admin\Views\Shared\_LayoutAdmin.cshtml.rz.scp.css
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutUser.cshtml.rz.scp.css
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\scopedcss\projectbundle\Shop.bundle.scp.css
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+E:\Tien ich\DATN\Shop\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\appsettings.Development.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\appsettings.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.endpoints.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.staticwebassets.runtime.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.exe
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.deps.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.runtimeconfig.json
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Shop.pdb
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Azure.Core.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Azure.Identity.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ClosedXML.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ClosedXML.Parser.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ClosedXML.Report.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ExcelNumberFormat.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Humanizer.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.barcodes.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.forms.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.io.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.kernel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.layout.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.pdfa.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.pdfua.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.sign.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.styledxmlparser.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.svg.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\itext.commons.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\MoreLinq.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Common.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Configuration.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.LibraryModel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Packaging.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.ProjectModel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Protocol.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\NuGet.Versioning.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\RBush.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\SixLabors.Fonts.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.ClientModel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.CodeDom.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.IO.Packaging.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Linq.Dynamic.Core.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\System.Text.Json.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\af\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ar\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\az\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\bg\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\da\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\el\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fa\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\he\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\hr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\hu\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\hy\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\id\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\is\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ku\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\lv\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\mt\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\nb\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\nl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ro\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\sk\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\sl\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\sr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\sv\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\uk\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\vi\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Tien ich\DATN\Shop\Shop\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.AssemblyReference.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfoInputs.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.AssemblyInfo.cs
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.CoreCompileInputs.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.MvcApplicationPartsAssemblyInfo.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.RazorAssemblyInfo.cs
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\scopedcss\bundle\Shop.styles.css
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\staticwebassets.development.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\refint\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.pdb
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.genruntimeconfig.cache
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\ref\Shop.dll
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\Shop.sourcelink.json
+E:\Tien ich\DATN\Shop\Shop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

@@ -1,0 +1,172 @@
+@model Shop.Models.Sanpham
+
+@{
+    ViewData["Title"] = "Chi tiết Sản phẩm";
+}
+@section Styles {
+    <style>
+
+        .main-image-container {
+            width: 100%;
+            height: 320px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f8f8f8;
+        }
+
+        .main-image {
+            max-height: 100%;
+            transition: 0.4s;
+        }
+
+        .main-image-container:hover .main-image {
+            transform: scale(1.2);
+        }
+
+        .thumbnail-container {
+            margin-top: 12px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .thumbnail {
+            width: 65px;
+            height: 65px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: .3s;
+        }
+
+            .thumbnail:hover {
+                border: 2px solid #0dcaf0;
+                transform: scale(1.1);
+            }
+
+    </style>
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg">
+        <div class="card-header bg-info text-white">
+            <h1 class="mb-0">🔍 Chi tiết Sản phẩm: @Model.TenSp</h1>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4 text-center border-end">
+                    <h5 class="text-muted">Hình ảnh sản phẩm</h5>
+                    <hr />
+                    @if (Model.Anhsanphams != null && Model.Anhsanphams.Any())
+                    {
+                        var mainImagePath = !string.IsNullOrWhiteSpace(Model.Anhsanphams.First().DuongDanAnh)
+                            ? Url.Content("~/Images/sanpham/" + Model.Anhsanphams.First().DuongDanAnh.Trim())
+                            : Url.Content("~/Images/no-image.png");
+                        <div class="main-image-container">
+                            <img src="@mainImagePath"
+                                 class="main-image"
+                                 id="mainImage"
+                                 onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';" />
+                        </div>
+                        <div class="thumbnail-container">
+                            @foreach (var img in Model.Anhsanphams)
+                            {
+                                var imgPath = !string.IsNullOrWhiteSpace(img.DuongDanAnh)
+                                    ? Url.Content("~/Images/sanpham/" + img.DuongDanAnh.Trim())
+                                    : Url.Content("~/Images/no-image.png");
+                                <img src="@imgPath"
+                                     class="thumbnail"
+                                     onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';"
+                                     onclick="changeImage(this)" />
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="py-5 bg-light text-muted">Chưa có ảnh</div>
+                    }
+                </div>
+
+                <div class="col-md-8">
+                    <h5 class="text-muted">Thông tin chung</h5>
+                    <hr />
+                    <dl class="row">
+                        <dt class="col-sm-3 text-muted">Tên Sản phẩm</dt>
+                        <dd class="col-sm-9"><strong>@Model.TenSp</strong></dd>
+
+                        <dt class="col-sm-3 text-muted">Danh Mục</dt>
+                        <dd class="col-sm-9"><span class="badge bg-primary">@Model.MaDanhMucNavigation?.TenDanhMuc</span></dd>
+
+                        <dt class="col-sm-3 text-muted">Thương Hiệu</dt>
+                        <dd class="col-sm-9"><span class="badge bg-secondary">@Model.MaThuongHieuNavigation?.TenThuongHieu</span></dd>
+
+                        <dt class="col-sm-3 text-muted">Ngày Tạo</dt>
+                        <dd class="col-sm-9">@Model.NgayTao</dd>
+
+                        <dt class="col-sm-3 text-muted">Mô Tả</dt>
+                        <dd class="col-sm-9">
+                            <div class="p-2 bg-light border rounded small">@Model.MoTa</div>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-12">
+                    <hr />
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover align-middle">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Màu sắc</th>
+                                    <th>Kích cỡ</th>
+                                    <th>Giá bán</th>
+                                    <th>Số lượng tồn</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @{
+                                    var bt = Model.Bienthesanphams?.FirstOrDefault();
+                                }
+                                @if (bt != null)
+                                {
+                                    <tr>
+                                        <td>@bt.MauSac</td>
+                                        <td><span class="badge bg-outline-dark text-dark border">@bt.KichCo</span></td>
+                                        <td class="fw-bold text-danger">@bt.GiaBan?.ToString("N0") VNĐ</td>
+                                        <td>@bt.SoLuongTon</td>
+                                    </tr>
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="4" class="text-center text-muted">Chưa có biến thể nào</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer d-flex justify-content-end">
+            <a asp-action="Edit" asp-route-id="@Model?.MaSp" class="btn btn-warning me-2">
+                <i class="fas fa-edit"></i> Chỉnh sửa
+            </a>
+            <a asp-action="Index" class="btn btn-secondary">
+                <i class="fas fa-arrow-alt-circle-left"></i> Quay lại Danh sách
+            </a>
+        </div>
+    </div>
+</div>
+<script>
+    function changeImage(element){
+        document.getElementById("mainImage").src = element.src;
+    }
+</script>

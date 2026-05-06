@@ -1,0 +1,309 @@
+﻿@using Shop.Models
+@using System.Globalization
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Trang Chủ";
+}
+
+<style>
+    :root {
+        --primary-gold: #FF69B4;
+        --primary-dark: #2c3e50;
+        --secondary-red: #e74c3c;
+        --cream-bg: #fdfaf3;
+        --dark-text: #333;
+    }
+
+    .section-spacing {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    /* ── BANNER ─────────────────────────────────────────
+           - Bỏ body { padding-top } ở đây (giữ trong _Layout)
+           - Bọc trong .container → tự cách 2 bên
+           - margin-top: 24px → tách khỏi navbar
+           - margin-bottom: 40px → tách khỏi danh mục bên dưới
+        ─────────────────────────────────────────────────── */
+    .banner-wrap {
+        margin-top: 24px;
+        margin-bottom: 40px;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.20);
+        position: relative;
+    }
+
+    .hero-bg {
+        background: url('@Url.Content("~/Images/sanpham/banner.png")') no-repeat center center;
+        background-size: cover;
+        min-height: 380px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-btn-custom {
+        background: #00bcd4;
+        box-shadow: 0 4px 16px rgba(0,188,212,0.35);
+    }
+
+        .hero-btn-custom:hover {
+            background: #f1c40f !important;
+            color: #fff !important;
+            box-shadow: 0 6px 20px rgba(241,196,15,0.5);
+        }
+
+    /* ── DANH MỤC ───────────────────────────────────── */
+    .category-flat-item {
+        background-color: var(--cream-bg);
+        border-radius: 12px;
+        padding: 12px 25px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        border: 1px solid #f2ece0;
+        min-width: 150px;
+        justify-content: center;
+    }
+
+        .category-flat-item:hover {
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transform: translateY(-3px);
+            border-color: var(--primary-gold);
+        }
+
+        .category-flat-item img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+
+        .category-flat-item span {
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--dark-text);
+            letter-spacing: 0.5px;
+        }
+
+    /* ── PRODUCT CARDS ──────────────────────────────── */
+    .product-card-custom {
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        transition: all 0.4s ease;
+        border-radius: 12px !important;
+        overflow: hidden;
+        border: 1px solid #eee;
+        background: #fff;
+        cursor: pointer;
+    }
+
+        .product-card-custom:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+    .product-img-container {
+        height: 220px;
+        overflow: hidden;
+        background: #f9f9f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .product-img-container img {
+            object-fit: contain;
+            width: 100%;
+            height: 100%;
+            padding: 15px;
+            transition: transform 0.5s ease;
+        }
+
+    .product-card-custom:hover .product-img-container img {
+        transform: scale(1.1);
+    }
+
+    .product-name-custom {
+        color: var(--dark-text);
+        font-size: 1rem;
+        min-height: 45px;
+        margin-bottom: 10px;
+    }
+
+    .product-price-custom {
+        color: var(--secondary-red);
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    .section-divider {
+        width: 50px;
+        height: 3px;
+        background: var(--primary-gold);
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+    /* ── FEATURES ───────────────────────────────────── */
+    .feature-card-new {
+        background: #fff;
+        border: 1px solid #f0f0f0;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+        .feature-card-new:hover {
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            transform: translateY(-3px);
+        }
+    /* ── icon ─────────────────────────────────────── */
+    .feature-icon-box {
+        font-size: 2rem;
+        color: #00bcd4;
+        margin-bottom: 10px;
+    }
+
+    /* ── MOBILE ─────────────────────────────────────── */
+    @@media (max-width: 768px) {
+        .hero-bg {
+            min-height: 200px;
+        }
+
+        .banner-wrap {
+            margin-top: 16px;
+            margin-bottom: 28px;
+            border-radius: 10px;
+        }
+
+        .category-flat-item {
+            min-width: 120px;
+            padding: 10px 14px;
+        }
+    }
+</style>
+
+<div class="main-content">
+    <div class="container">
+        <div class="banner-wrap">
+            <div class="hero-bg"></div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="text-center" style="margin: -22px 0 32px;">
+            <a href="/Sanpham/Index" class="btn btn-lg hero-btn-custom rounded-pill px-5 py-3"
+               style="font-size:1rem;letter-spacing:1px;box-shadow:0 6px 24px rgba(255,20,147,0.35);">
+                KHÁM PHÁ NGAY <i class="fas fa-chevron-right ms-2"></i>
+            </a>
+        </div>
+
+  
+        <section class="section-spacing pt-0">
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a href="/Sanpham?category=nam" class="category-flat-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2237/2237676.png" alt="Nam">
+                    <span>NAM</span>
+                </a>
+                <a href="/Sanpham?category=nu" class="category-flat-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2237/2237691.png" alt="Nữ">
+                    <span>NỮ</span>
+                </a>
+                <a href="/Sanpham?category=hot" class="category-flat-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/426/426833.png" alt="Hot">
+                    <span>HOT</span>
+                </a>
+                <a href="/Sanpham?category=sale" class="category-flat-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/879/879761.png" alt="Sale">
+                    <span>SALE</span>
+                </a>
+                <a href="/Sanpham?category=phukien" class="category-flat-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/10700/10700676.png" alt="Dây da">
+                    <span>DÂY DA</span>
+                </a>
+            </div>
+        </section>
+
+        @{
+            var featuredProducts = ViewData["FeaturedProducts"] as List<Shop.Models.Sanpham>;
+        }
+        @if (featuredProducts != null && featuredProducts.Any())
+        {
+            <section class="section-spacing pt-0">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">SẢN PHẨM NỔI BẬT</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="row g-4">
+                    @foreach (var product in featuredProducts.Take(8))
+                    {
+                        var img = product.Anhsanphams.FirstOrDefault();
+
+                        string imageUrl = img != null
+                        ? "/Images/sanpham/" + img.DuongDanAnh
+                        : "/Images/sanpham/banner.png";
+                        decimal? giaBan = product.Bienthesanphams.FirstOrDefault()?.GiaBan;
+                        string priceDisplay = giaBan.HasValue
+                        ? string.Format(new CultureInfo("vi-VN"), "{0:N0} ₫", giaBan.Value)
+                        : "Liên hệ";
+
+                        <div class="col-lg-3 col-md-6 col-6">
+                            <div class="product-card-custom p-2"
+                                 onclick="location.href='/ChiTietSanPham/@product.MaSp'">
+                                <div class="product-img-container">
+                                    <img src="@imageUrl" alt="@product.TenSp" loading="lazy">
+                                </div>
+                                <div class="p-3 text-center">
+                                    <div class="product-name-custom fw-bold">@product.TenSp</div>
+                                    <div class="product-price-custom mb-3">@priceDisplay</div>
+                                    <a href="/ChiTietSanPham/@product.MaSp"
+                                       class="btn btn-sm hero-btn-custom w-100">
+                                        XEM CHI TIẾT
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </section>
+        }
+
+        <section class="section-spacing">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="p-4 text-center feature-card-new h-100">
+                        <div class="feature-icon-box"><i class="fas fa-award"></i></div>
+                        <h6 class="fw-bold">CHÍNH HÃNG 100%</h6>
+                        <p class="small text-muted mb-0">Hoàn tiền 200% nếu phát hiện hàng giả.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="p-4 text-center feature-card-new h-100">
+                        <div class="feature-icon-box"><i class="fas fa-shipping-fast"></i></div>
+                        <h6 class="fw-bold">MIỄN PHÍ GIAO HÀNG</h6>
+                        <p class="small text-muted mb-0">Cho đơn hàng từ 1.000.000đ toàn quốc.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="p-4 text-center feature-card-new h-100">
+                        <div class="feature-icon-box"><i class="fas fa-tools"></i></div>
+                        <h6 class="fw-bold">BẢO HÀNH 12 THÁNG</h6>
+                        <p class="small text-muted mb-0">Chế độ hậu mãi chuẩn quốc tế.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="p-4 text-center feature-card-new h-100">
+                        <div class="feature-icon-box"><i class="fas fa-sync-alt"></i></div>
+                        <h6 class="fw-bold">ĐỔI TRẢ DỄ DÀNG</h6>
+                        <p class="small text-muted mb-0">7 ngày đổi trả nếu không vừa ý.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</div>

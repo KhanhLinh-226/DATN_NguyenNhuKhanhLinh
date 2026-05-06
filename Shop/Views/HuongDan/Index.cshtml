@@ -1,0 +1,409 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Hướng Dẫn Mua Hàng";
+}
+
+<style>
+    :root {
+        --pink: #00bcd4;
+        --dark-pink: #0097a7;
+        --navy: #2c3e50;
+        --gray-text: #5a6a7a;
+    }
+
+    body {
+        background: linear-gradient(180deg, #f8f0f5 0%, #fdfaf3 100%);
+    }
+
+    .hdmh-hero {
+        background: #ffffff;
+        color: #2c3e50;
+        border-bottom: 3px solid #00bcd4;
+    }
+
+        .hdmh-hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+
+        .hdmh-hero p {
+            color: #5a6a7a;
+            opacity: 1;
+        }
+
+    .tab-group {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+    }
+
+    .tab-btn {
+        background: white;
+        border: 2px solid var(--pink);
+        color: var(--pink);
+        padding: 10px 24px;
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+    }
+
+        .tab-btn:hover, .tab-btn.active {
+            background: var(--pink);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,188,212,0.4);
+            transform: translateY(-2px);
+        }
+
+    .guide-section {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+        margin-bottom: 30px;
+        border-top: 5px solid var(--pink);
+        display: none;
+    }
+
+        .guide-section.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .guide-section-title {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 30px;
+    }
+
+        .guide-section-title .icon-box {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--pink), var(--dark-pink));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(0,188,212,0.4);
+        }
+
+        .guide-section-title h2 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--navy);
+            margin: 0;
+        }
+
+    .step-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .step-item {
+        display: flex;
+        gap: 18px;
+        align-items: flex-start;
+    }
+
+    .step-number {
+        width: 42px;
+        height: 42px;
+        background: linear-gradient(135deg, var(--pink), var(--dark-pink));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 800;
+        font-size: 1rem;
+        flex-shrink: 0;
+        box-shadow: 0 4px 10px rgba(0,188,212,0.35);
+    }
+
+    .step-content {
+        flex: 1;
+        background: #e0f7fa;
+        border-radius: 14px;
+        padding: 18px 22px;
+        border-left: 4px solid var(--pink);
+    }
+
+        .step-content h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .step-content ul {
+            margin: 0;
+            padding-left: 18px;
+            color: var(--gray-text);
+            line-height: 1.9;
+            font-size: 0.95rem;
+        }
+
+            .step-content ul li {
+                margin-bottom: 4px;
+            }
+
+    .hotline-box {
+        background: linear-gradient(135deg, var(--navy), #3d5166);
+        border-radius: 16px;
+        padding: 24px 30px;
+        color: white;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+
+        .hotline-box i {
+            font-size: 2rem;
+            color: var(--pink);
+        }
+
+        .hotline-box h5 {
+            margin: 0;
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .hotline-box span {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--pink);
+        }
+
+    .showroom-note {
+        background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+        border: 2px dashed var(--pink);
+        border-radius: 16px;
+        padding: 28px;
+        text-align: center;
+        color: var(--gray-text);
+        font-size: 1rem;
+        line-height: 1.9;
+    }
+
+        .showroom-note i {
+            font-size: 2.5rem;
+            color: var(--pink);
+            margin-bottom: 12px;
+            display: block;
+        }
+
+    .btn-pink-custom {
+        background-color: var(--pink) !important;
+        color: #fff !important;
+        border: none !important;
+        border-radius: 30px !important;
+        padding: 12px 30px !important;
+        font-weight: 700 !important;
+        box-shadow: 0 4px 12px rgba(255,105,180,0.35) !important;
+        transition: all 0.3s ease !important;
+        text-decoration: none !important;
+        display: inline-block;
+    }
+
+        .btn-pink-custom:hover {
+            background-color: var(--dark-pink) !important;
+            transform: translateY(-3px);
+            color: white !important;
+        }
+</style>
+
+<div class="hdmh-hero">
+    <div class="container">
+        <h1><i class="fas fa-book-open me-2"></i> Hướng Dẫn Mua Hàng</h1>
+        <p>Mua sắm dễ dàng – Giao hàng nhanh chóng – Chính hãng 100%</p>
+    </div>
+</div>
+
+<div class="container" style="max-width: 860px; padding-bottom: 60px;">
+
+    <div class="tab-group">
+        <a class="tab-btn active" onclick="showTab('website', this)">
+            <i class="fas fa-globe me-1"></i> Mua tại Website
+        </a>
+        <a class="tab-btn" onclick="showTab('fanpage', this)">
+            <i class="fab fa-facebook me-1"></i> Mua tại Fanpage
+        </a>
+        <a class="tab-btn" onclick="showTab('showroom', this)">
+            <i class="fas fa-store me-1"></i> Mua tại Showroom
+        </a>
+    </div>
+
+    <!-- TAB WEBSITE -->
+    <div class="guide-section active" id="tab-website">
+        <div class="guide-section-title">
+            <div class="icon-box"><i class="fas fa-laptop"></i></div>
+            <h2>Mua hàng trực tuyến tại Website WATCHSTORE VN</h2>
+        </div>
+        <div class="step-list">
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Lựa chọn đồng hồ</h4>
+                    <ul><li>Lựa chọn các mẫu ưng ý nhất trên website WATCHSTORE VN</li></ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Xác nhận & hỏi thêm thông tin</h4>
+                    <ul>
+                        <li><strong>Cách 1:</strong> Liên hệ fanpage Facebook WATCHSTORE VN (7/7) gặp nhân viên tư vấn.</li>
+                        <li><strong>Cách 2:</strong> Gọi hotline: <strong>0902.678.910</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Tiến hành đặt hàng</h4>
+                    <ul>
+                        <li>Nhấn vào chữ "Mua ngay" dưới mỗi đồng hồ</li>
+                        <li>Kiểm tra thông tin đơn hàng</li>
+                        <li>Điền các thông tin cá nhân cần thiết</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Thông tin bổ sung</h4>
+                    <ul>
+                        <li>Điền ghi chú đơn hàng và chọn phương thức thanh toán</li>
+                        <li>Nhấn nút <strong>Đặt hàng</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h4>Nhận hàng</h4>
+                    <ul>
+                        <li>Sản phẩm đến tay trong vòng <strong>7 ngày</strong> kể từ ngày chốt đơn (trừ Lễ, T7, CN)</li>
+                        <li>Tham khảo thêm Chính sách vận chuyển và bảo hành.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="hotline-box">
+            <i class="fas fa-phone-alt"></i>
+            <div><h5>Cần hỗ trợ? Gọi ngay</h5><span>0902.678.910</span></div>
+        </div>
+    </div>
+
+    <!-- TAB FANPAGE -->
+    <div class="guide-section" id="tab-fanpage">
+        <div class="guide-section-title">
+            <div class="icon-box"><i class="fab fa-facebook-f"></i></div>
+            <h2>Mua hàng trực tuyến tại Fanpage WATCHSTORE VN</h2>
+        </div>
+        <div class="step-list">
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Lựa chọn đồng hồ</h4>
+                    <ul><li>Lựa chọn các mẫu ưng ý nhất trên fanpage Facebook WATCHSTORE VN</li></ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Thông tin sản phẩm</h4>
+                    <ul>
+                        <li>Xem thông tin chi tiết tại fanpage</li>
+                        <li>Hoặc inbox nhân viên tư vấn để được hỗ trợ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Tiến hành đặt hàng</h4>
+                    <ul>
+                        <li>Cung cấp thông tin người nhận và sản phẩm cho nhân viên tư vấn</li>
+                        <li>Chọn phương thức thanh toán</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Nhận hàng</h4>
+                    <ul>
+                        <li>Sản phẩm đến tay trong vòng <strong>7 ngày</strong> kể từ ngày chốt đơn (trừ Lễ, T7, CN)</li>
+                        <li>Tham khảo thêm Chính sách vận chuyển và bảo hành.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="hotline-box">
+            <i class="fab fa-facebook"></i>
+            <div><h5>Nhắn tin ngay</h5><span>Facebook WATCHSTORE VN</span></div>
+        </div>
+    </div>
+
+    <!-- TAB SHOWROOM -->
+    <div class="guide-section" id="tab-showroom">
+        <div class="guide-section-title">
+            <div class="icon-box"><i class="fas fa-store"></i></div>
+            <h2>Mua hàng trực tiếp tại các Showroom WATCHSTORE VN</h2>
+        </div>
+        <div class="showroom-note">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>Quý khách đến trực tiếp tại các Showroom của WATCHSTORE VN để <strong>xem, lựa chọn và đeo thử trên tay</strong> để cảm nhận chất liệu, kích thước và hình dáng đồng hồ một cách chân thật nhất.</p>
+            <p>Đội ngũ nhân viên tư vấn chuyên nghiệp sẽ hỗ trợ Quý khách tìm được chiếc đồng hồ phù hợp nhất.</p>
+            <a href="/LienHe" class="btn-pink-custom mt-3">
+                <i class="fas fa-map-marker-alt me-2"></i> Xem địa chỉ Showroom
+            </a>
+        </div>
+        <div class="hotline-box">
+            <i class="fas fa-phone-alt"></i>
+            <div><h5>Đặt lịch hẹn hoặc hỏi thêm</h5><span>0902.678.910</span></div>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <a href="/Home" class="btn-pink-custom">
+            <i class="fas fa-home me-2"></i> Về Trang Chủ
+        </a>
+    </div>
+
+</div>
+
+<script>
+    function showTab(name, el) {
+        document.querySelectorAll('.guide-section').forEach(s => s.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + name).classList.add('active');
+        el.classList.add('active');
+    }
+</script>

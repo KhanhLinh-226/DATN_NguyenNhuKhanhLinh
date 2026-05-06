@@ -1,0 +1,68 @@
+﻿@model Shop.Models.Bienthesanpham
+
+@{
+    ViewData["Title"] = "Xóa biến thể sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <div class="card shadow-sm border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-exclamation-triangle"></i>
+                        Xác nhận xóa biến thể sản phẩm
+                    </h5>
+                </div>
+
+                <div class="card-body">
+
+
+                    <dl class="row">
+                        <dt class="col-sm-4 fw-semibold">Kích cỡ</dt>
+                        <dd class="col-sm-8">@Model.KichCo</dd>
+
+                        <dt class="col-sm-4 fw-semibold">Màu sắc</dt>
+                        <dd class="col-sm-8">@Model.MauSac</dd>
+
+                        <dt class="col-sm-4 fw-semibold">Giá bán</dt>
+                        <dd class="col-sm-8 text-danger fw-bold">
+                            @Model.GiaBan?.ToString("N0") ₫
+                        </dd>
+
+                        <dt class="col-sm-4 fw-semibold">Số lượng tồn</dt>
+                        <dd class="col-sm-8">
+                            <span class="badge bg-secondary">
+                                @Model.SoLuongTon
+                            </span>
+                        </dd>
+
+                        <dt class="col-sm-4 fw-semibold">Mã sản phẩm</dt>
+                        <dd class="col-sm-8">
+                            @Model.MaSpNavigation.MaSp
+                        </dd>
+                    </dl>
+
+                </div>
+
+                <div class="card-footer text-end">
+                    <form asp-action="Delete"
+                          onsubmit="return confirm('Bạn có chắc chắn muốn xóa biến thể sản phẩm này không?');"
+                          class="d-inline">
+                        <input type="hidden" asp-for="MaBienThe" />
+
+                        <button type="submit" class="btn btn-danger me-2">
+                            <i class="bi bi-trash"></i> Xóa
+                        </button>
+                    </form>
+
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Quay lại
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

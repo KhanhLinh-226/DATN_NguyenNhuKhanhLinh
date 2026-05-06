@@ -1,0 +1,585 @@
+@model Shop.Models.BaoCaoViewModel
+@{
+    var menuMode = ViewContext.HttpContext.Request.Query["menu"].ToString();
+    var laThongKeDoanhThu = menuMode == "doanhthu";
+    ViewData["Title"] = laThongKeDoanhThu ? "Thống kê doanh thu" : "Chi tiết báo cáo";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+@section Styles {
+<style>
+    /* STICKY HEADER */
+    .sticky-top-area {
+        position: sticky; top: 0; z-index: 50;
+        background: #f0f2f5;
+        margin: -28px -28px 0 -28px;
+        padding: 16px 28px 12px 28px;
+    }
+
+    .page-header {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-bottom: 14px; flex-wrap: wrap; gap: 12px;
+    }
+
+    .page-title { display: flex; align-items: center; gap: 12px; }
+
+    .page-title-icon {
+        width: 44px; height: 44px;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 1.1rem;
+    }
+
+    .page-title h1 { font-size: 1.35rem; font-weight: 800; color: #1e293b; margin: 0; }
+    .page-title p  { font-size: 0.8rem; color: #94a3b8; margin: 0; }
+
+    .btn-back {
+        display: inline-flex; align-items: center; gap: 7px;
+        padding: 9px 18px; background: #f1f5f9; color: #475569;
+        border-radius: 10px; font-size: 0.85rem; font-weight: 600;
+        text-decoration: none; border: 1.5px solid #e2e8f0; transition: all 0.2s;
+    }
+    .btn-back:hover { background: #e2e8f0; color: #1e293b; }
+
+    /* FILTER CARD */
+    .filter-card {
+        background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+        padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        margin-bottom: 20px;
+    }
+    .filter-card.revenue-mode {
+        border-color: #bfdbfe;
+        box-shadow: 0 10px 24px rgba(29, 78, 216, 0.08);
+    }
+
+    .summary-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-bottom: 20px;
+    }
+
+    .summary-card {
+        border-radius: 14px;
+        padding: 14px 16px;
+        color: #0f172a;
+        border: 1px solid #e2e8f0;
+        background: #fff;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    .summary-card .label {
+        font-size: 0.78rem;
+        color: #64748b;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        font-weight: 700;
+    }
+
+    .summary-card .value {
+        font-size: 1.45rem;
+        font-weight: 800;
+        color: #0f172a;
+    }
+
+    .summary-card .desc {
+        margin-top: 4px;
+        font-size: 0.78rem;
+        color: #94a3b8;
+    }
+
+    .filter-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+
+    .filter-group { flex: 1; min-width: 160px; }
+
+    .filter-group label {
+        display: block; font-size: 0.78rem; font-weight: 700;
+        color: #64748b; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+
+    .filter-input {
+        width: 100%; padding: 9px 12px;
+        border: 1.5px solid #e2e8f0; border-radius: 10px;
+        font-size: 0.9rem; color: #1e293b; outline: none; transition: border-color 0.2s;
+        min-height: 40px;
+        line-height: 1.35;
+    }
+    .filter-input:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.1); }
+
+    .btn-filter {
+        padding: 9px 20px; background: #3b82f6; color: #fff;
+        border: none; border-radius: 10px; font-size: 0.88rem; font-weight: 600;
+        cursor: pointer; transition: all 0.2s; white-space: nowrap;
+        display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-filter:hover { background: #1d4ed8; transform: translateY(-1px); }
+
+    /* SECTION CARD */
+    .section-card {
+        background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+        overflow: visible; box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        margin-bottom: 20px;
+        overflow-x: auto;
+    }
+
+    .section-head {
+        padding: 16px 20px;
+        border-bottom: 1px solid #f1f5f9;
+        display: flex; align-items: center; justify-content: space-between;
+        min-height: 56px;
+        gap: 10px;
+    }
+
+    .section-head-title {
+        display: flex; align-items: center; gap: 8px;
+        font-size: 0.98rem; font-weight: 700; color: #1e293b;
+        white-space: normal;
+        line-height: 1.35;
+    }
+
+    
+    /* EXPORT BUTTONS */
+    .btn-export {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 6px 14px; border-radius: 8px;
+        font-size: 0.78rem; font-weight: 600;
+        text-decoration: none; transition: all 0.2s; border: none; cursor: pointer;
+    }
+    .btn-excel { background: #dcfce7; color: #16a34a; }
+    .btn-excel:hover { background: #10b981; color: #fff; }
+
+    /* CHART */
+    .chart-area { padding: 20px; border-bottom: 1px solid #f1f5f9; }
+    .chart-area canvas { min-height: 220px; }
+
+    /* TABLE */
+        .report-table {
+            font-size: 0.85rem;
+            margin: 0;
+            width: 100%;
+        }
+
+    .report-table thead th {
+        background: #f8fafc; font-weight: 700; font-size: 0.72rem;
+        text-transform: uppercase; letter-spacing: 0.5px;
+        color: #64748b; padding: 11px 16px;
+        border-bottom: 2px solid #e2e8f0; border-top: none; white-space: nowrap;
+    }
+
+    .report-table td { padding: 11px 16px; vertical-align: middle; border-bottom: 1px solid #f1f5f9; color: #374151; }
+    .report-table td, .report-table th { line-height: 1.45; }
+    .report-table tbody tr:last-child td { border-bottom: none; }
+    .report-table tbody tr:hover { background: #f8faff; }
+
+    .report-table tfoot td {
+        padding: 11px 16px; background: #f8fafc;
+        font-weight: 700; color: #1e293b;
+        border-top: 2px solid #e2e8f0;
+    }
+
+    .text-end { text-align: right; }
+    .text-center { text-align: center; }
+
+    .highlight { font-weight: 700; color: #3b82f6; }
+
+    /* BADGES */
+    .badge {
+        display: inline-block; padding: 3px 10px;
+        border-radius: 20px; font-size: 0.73rem; font-weight: 600;
+    }
+    .badge-success { background: #dcfce7; color: #16a34a; }
+    .badge-warning { background: #fef3c7; color: #d97706; }
+    .badge-danger  { background: #fee2e2; color: #dc2626; }
+    .badge-blue    { background: #dbeafe; color: #2563eb; }
+
+    /* RANK */
+    .rank-num { font-weight: 800; color: #94a3b8; font-size: 0.85rem; }
+    .rank-num.top1 { color: #d97706; }
+    .rank-num.top2 { color: #64748b; }
+    .rank-num.top3 { color: #b45309; }
+
+    .star-rating { color: #f59e0b; font-size: 0.82rem; }
+
+    /* EMPTY */
+    .empty-row td { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.88rem; }
+
+    @@media (max-width: 992px) {
+        .filter-row { row-gap: 10px; }
+        .filter-group { min-width: 100%; }
+        .section-head { align-items: flex-start; }
+        .btn-export { margin-left: auto; }
+    }
+</style>
+}
+
+<div>
+    <div class="sticky-top-area">
+        <div class="page-header">
+            <div class="page-title">
+                <div class="page-title-icon"><i class="bi bi-file-earmark-bar-graph"></i></div>
+                <div>
+                    <h1>@(laThongKeDoanhThu ? "Thống kê doanh thu" : "Báo cáo chi tiết")</h1>
+                    <p>@(laThongKeDoanhThu ? "Theo dõi doanh thu theo ngày, tháng, năm" : "Phân tích đơn hàng, doanh thu và sản phẩm")</p>
+                </div>
+            </div>
+            <a href="@Url.Action("Index")" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Quay lại
+            </a>
+        </div>
+
+        <!-- FILTER -->
+        <div class="filter-card @(laThongKeDoanhThu ? "revenue-mode" : "")">
+            @if (TempData["ErrorMessage"] != null || ViewBag.DbError != null)
+            {
+                <div class="alert alert-danger mb-3" role="alert">
+                    @(TempData["ErrorMessage"] ?? ViewBag.DbError)
+                </div>
+            }
+            <form method="get" asp-action="Index" asp-controller="ChiTietBaoCao" asp-area="Admin">
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label>Loại thời gian</label>
+                        <select name="loaiThoiGian" class="filter-input" id="loaiThoiGian">
+                            <option value="ngay" selected="@(ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString() != "thang" && ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString() != "nam")">Theo ngày</option>
+                            <option value="thang" selected="@(ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString() == "thang")">Theo tháng</option>
+                            <option value="nam" selected="@(ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString() == "nam")">Theo năm</option>
+                        </select>
+                    </div>
+                    <div class="filter-group" id="ngàyGroup">
+                        <label>Từ ngày</label>
+                        <input type="date" name="tuNgay" class="filter-input"
+                               value="@(ViewContext.HttpContext.Request.Query["tuNgay"].ToString() != "" ? ViewContext.HttpContext.Request.Query["tuNgay"].ToString() : DateTime.Now.AddDays(-7).ToString("yyyy-MM-dd"))">
+                    </div>
+                    <div class="filter-group" id="denNgayGroup">
+                        <label>Đến ngày</label>
+                        <input type="date" name="denNgay" class="filter-input"
+                               value="@(ViewContext.HttpContext.Request.Query["denNgay"].ToString() != "" ? ViewContext.HttpContext.Request.Query["denNgay"].ToString() : DateTime.Now.ToString("yyyy-MM-dd"))">
+                    </div>
+                    <div class="filter-group" id="thangGroup" style="display:none;">
+                        <label>Tháng</label>
+                        <input type="month" name="thang" class="filter-input"
+                               value="@(ViewContext.HttpContext.Request.Query["thang"].ToString() != "" ? ViewContext.HttpContext.Request.Query["thang"].ToString() : DateTime.Now.ToString("yyyy-MM"))">
+                    </div>
+                    <div class="filter-group" id="namGroup" style="display:none;">
+                        <label>Năm</label>
+                        <input type="number" name="nam" class="filter-input"
+                               value="@(ViewContext.HttpContext.Request.Query["nam"].ToString() != "" ? ViewContext.HttpContext.Request.Query["nam"].ToString() : DateTime.Now.Year.ToString())" min="2000" max="2100">
+                    </div>
+                    <div>
+                        <button type="submit" class="btn-filter">
+                            <i class="bi bi-search"></i> Tổng hợp
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        @if (laThongKeDoanhThu)
+        {
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <div class="label">Tổng doanh thu</div>
+                    <div class="value">@Model.TongDoanhThu.ToString("N0")đ</div>
+                    <div class="desc">Trong khoảng thời gian đã chọn</div>
+                </div>
+                <div class="summary-card">
+                    <div class="label">Tổng đơn hàng</div>
+                    <div class="value">@Model.TongDonHang</div>
+                    <div class="desc">Số đơn phát sinh</div>
+                </div>
+                <div class="summary-card">
+                    <div class="label">Giá trị TB/đơn</div>
+                    <div class="value">@Model.GiaTriDonHangTrungBinh.ToString("N0")đ</div>
+                    <div class="desc">Giá trị trung bình mỗi đơn</div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- DON HANG -->
+    <div class="section-card">
+        <div class="section-head">
+            <div class="section-head-title">
+                <i class="bi bi-cart-check" style="color:#3b82f6;"></i> Số lượng đơn hàng theo thời gian
+            </div>
+            <a href="@Url.Action("ExportExcel", new { type = "donhang", loaiThoiGian = ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString(), tuNgay = ViewContext.HttpContext.Request.Query["tuNgay"].ToString(), denNgay = ViewContext.HttpContext.Request.Query["denNgay"].ToString(), thang = ViewContext.HttpContext.Request.Query["thang"].ToString(), nam = ViewContext.HttpContext.Request.Query["nam"].ToString() })"
+               class="btn-export btn-excel">
+                <i class="bi bi-file-earmark-excel"></i> Excel
+            </a>
+        </div>
+        <div class="chart-area"><canvas id="orderChart" height="70"></canvas></div>
+        <div class="table-responsive" style="padding:0;">
+            <table class="table report-table">
+                <thead><tr>
+                    <th>Ngay</th>
+                    <th class="text-end">Tổng đơn</th>
+                    <th class="text-end">Thành công</th>
+                    <th class="text-end">Đang xử lý</th>
+                    <th class="text-end">Hủy</th>
+                        <th class="text-end" style="min-width:110px;">Tỷ lệ thành công</th>
+                </tr></thead>
+                <tbody>
+                    @if (Model.DonHangTheoNgayList.Any()) {
+                        @foreach (var item in Model.DonHangTheoNgayList) {
+                            <tr>
+                                <td><strong>@item.Ngay.ToString("dd/MM/yyyy")</strong></td>
+                                <td class="text-end highlight">@item.TongDonHang</td>
+                                <td class="text-end">@item.DonThanhCong</td>
+                                <td class="text-end">@item.DonDangXuLy</td>
+                                <td class="text-end">@item.DonHuy</td>
+                                <td class="text-end">@string.Format("{0:0.0}%", item.TyLeThanhCong)</td>
+                            </tr>
+                        }
+                    } else { <tr class="empty-row"><td colspan="6">Không có dữ liệu</td></tr> }
+                </tbody>
+                <tfoot><tr>
+                    <td>TỔNG CỘNG</td>
+                    <td class="text-end highlight">@(Model.DonHangTheoNgayList.Any() ? Model.DonHangTheoNgayList.Sum(x => x.TongDonHang) : 0)</td>
+                    <td class="text-end">@(Model.DonHangTheoNgayList.Any() ? Model.DonHangTheoNgayList.Sum(x => x.DonThanhCong) : 0)</td>
+                    <td class="text-end">@(Model.DonHangTheoNgayList.Any() ? Model.DonHangTheoNgayList.Sum(x => x.DonDangXuLy) : 0)</td>
+                    <td class="text-end">@(Model.DonHangTheoNgayList.Any() ? Model.DonHangTheoNgayList.Sum(x => x.DonHuy) : 0)</td>
+                    <td class="text-end">@(Model.DonHangTheoNgayList.Any() && Model.DonHangTheoNgayList.Sum(x => x.TongDonHang) > 0 ? string.Format("{0:0.0}%", (decimal)Model.DonHangTheoNgayList.Sum(x => x.DonThanhCong) / Model.DonHangTheoNgayList.Sum(x => x.TongDonHang) * 100) : "0%")</td>
+                </tr></tfoot>
+            </table>
+        </div>
+    </div>
+
+    <!-- DOANH THU -->
+    <div class="section-card">
+        <div class="section-head">
+            <div class="section-head-title">
+                <i class="bi bi-graph-up-arrow" style="color:#10b981;"></i> Doanh thu theo thời gian
+            </div>
+            <a href="@Url.Action("ExportExcel", new { type = "doanhthu", loaiThoiGian = ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString(), tuNgay = ViewContext.HttpContext.Request.Query["tuNgay"].ToString(), denNgay = ViewContext.HttpContext.Request.Query["denNgay"].ToString(), thang = ViewContext.HttpContext.Request.Query["thang"].ToString(), nam = ViewContext.HttpContext.Request.Query["nam"].ToString() })"
+               class="btn-export btn-excel">
+                <i class="bi bi-file-earmark-excel"></i> Excel
+            </a>
+        </div>
+        <div class="chart-area"><canvas id="revenueChart" height="70"></canvas></div>
+        <div class="table-responsive" style="padding:0;">
+            <table class="table report-table">
+                <thead><tr>
+                    <th>Ngay</th>
+                    <th class="text-end">Doanh thu</th>
+                    <th class="text-end">Số đơn</th>
+                    <th class="text-end">Giá trị TB/đơn</th>
+                    <th class="text-end">Tăng trưởng</th>
+                </tr></thead>
+                <tbody>
+                    @if (Model.DoanhThuTheoNgayList.Any()) {
+                        @for (int i = 0; i < Model.DoanhThuTheoNgayList.Count; i++) {
+                            var item = Model.DoanhThuTheoNgayList[i];
+                            var giaTriTB = item.SoDonHang > 0 ? item.DoanhThu / item.SoDonHang : 0;
+                            var tangTruong = 0m;
+                            if (i > 0 && Model.DoanhThuTheoNgayList[i-1].DoanhThu != 0) {
+                                tangTruong = ((item.DoanhThu - Model.DoanhThuTheoNgayList[i-1].DoanhThu) / Model.DoanhThuTheoNgayList[i-1].DoanhThu) * 100;
+                            }
+                            <tr>
+                                <td><strong>@item.Ngay.ToString("dd/MM/yyyy")</strong></td>
+                                <td class="text-end highlight">@string.Format("{0:N0}d", item.DoanhThu)</td>
+                                <td class="text-end">@item.SoDonHang</td>
+                                <td class="text-end">@string.Format("{0:N0}d", giaTriTB)</td>
+                                <td class="text-end">
+                                    @if (i > 0) { <span class="badge @(tangTruong >= 0 ? "badge-success" : "badge-danger")">@string.Format("{0:+0.0;-0.0}%", tangTruong)</span> }
+                                    else { <span style="color:#94a3b8;">—</span> }
+                                </td>
+                            </tr>
+                        }
+                    } else { <tr class="empty-row"><td colspan="5">Không có dữ liệu</td></tr> }
+                </tbody>
+                <tfoot><tr>
+                    <td>TỔNG CỘNG</td>
+                    <td class="text-end highlight">@string.Format("{0:N0}d", Model.DoanhThuTheoNgayList.Any() ? Model.DoanhThuTheoNgayList.Sum(x => x.DoanhThu) : 0)</td>
+                    <td class="text-end">@(Model.DoanhThuTheoNgayList.Any() ? Model.DoanhThuTheoNgayList.Sum(x => x.SoDonHang) : 0)</td>
+                    <td class="text-end">@string.Format("{0:N0}d", Model.DoanhThuTheoNgayList.Any() ? Model.DoanhThuTheoNgayList.Average(x => x.SoDonHang > 0 ? x.DoanhThu / x.SoDonHang : 0) : 0)</td>
+                    <td></td>
+                </tr></tfoot>
+            </table>
+        </div>
+    </div>
+
+    @if (!laThongKeDoanhThu)
+    {
+        <!-- TOP KHACH HANG -->
+        <div class="section-card">
+            <div class="section-head">
+                <div class="section-head-title">
+                    <i class="bi bi-person-star" style="color:#f59e0b;"></i> Top khách hàng mua nhiều nhất
+                </div>
+                <a href="@Url.Action("ExportExcel", new { type = "nguoidung", loaiThoiGian = ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString(), tuNgay = ViewContext.HttpContext.Request.Query["tuNgay"].ToString(), denNgay = ViewContext.HttpContext.Request.Query["denNgay"].ToString(), thang = ViewContext.HttpContext.Request.Query["thang"].ToString(), nam = ViewContext.HttpContext.Request.Query["nam"].ToString() })"
+                   class="btn-export btn-excel">
+                    <i class="bi bi-file-earmark-excel"></i> Excel
+                </a>
+            </div>
+            <div class="table-responsive" style="padding:0;">
+                <table class="table report-table">
+                    <thead><tr>
+                        <th style="width:48px;">#</th>
+                        <th>Mã KH</th><th>Họ tên</th><th>Email</th>
+                        <th>Số điện thoại</th>
+                        <th class="text-end">Số đơn</th>
+                        <th class="text-end">Tổng chi tiêu</th>
+                        <th class="text-end">Giá trị TB</th>
+                        <th class="text-end">Xếp hạng</th>
+                    </tr></thead>
+                    <tbody>
+                        @if (Model.TopKhachHang.Any()) {
+                            @for (int i = 0; i < Model.TopKhachHang.Count; i++) {
+                                var kh = Model.TopKhachHang[i];
+                                var xh = kh.TongChiTieu > 10000000 ? "VIP" : kh.TongChiTieu > 5000000 ? "Gold" : "Silver";
+                                var bc = xh == "VIP" ? "badge-danger" : xh == "Gold" ? "badge-warning" : "badge-success";
+                                var rc = i == 0 ? "top1" : i == 1 ? "top2" : i == 2 ? "top3" : "";
+                                <tr>
+                                    <td><span class="rank-num @rc">@(i+1)</span></td>
+                                    <td><span style="background:#eff6ff;color:#2563eb;font-weight:700;font-size:0.75rem;padding:2px 8px;border-radius:5px;">@kh.MaNguoiDung</span></td>
+                                    <td><strong>@kh.HoTen</strong></td>
+                                    <td style="color:#64748b;font-size:0.82rem;">@kh.Email</td>
+                                    <td>@kh.SoDienThoai</td>
+                                    <td class="text-end highlight">@kh.SoDonHang</td>
+                                    <td class="text-end highlight">@string.Format("{0:N0}d", kh.TongChiTieu)</td>
+                                    <td class="text-end">@string.Format("{0:N0}d", kh.GiaTriTrungBinh)</td>
+                                    <td class="text-end"><span class="badge @bc">@xh</span></td>
+                                </tr>
+                            }
+                        } else { <tr class="empty-row"><td colspan="9">Không có dữ liệu</td></tr> }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- TOP SAN PHAM BAN CHAY -->
+        <div class="section-card">
+            <div class="section-head">
+                <div class="section-head-title">
+                    <i class="bi bi-trophy" style="color:#f59e0b;"></i> Top sản phẩm bán chạy nhất
+                </div>
+                <a href="@Url.Action("ExportExcel", new { type = "sanphambanchay", loaiThoiGian = ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString(), tuNgay = ViewContext.HttpContext.Request.Query["tuNgay"].ToString(), denNgay = ViewContext.HttpContext.Request.Query["denNgay"].ToString(), thang = ViewContext.HttpContext.Request.Query["thang"].ToString(), nam = ViewContext.HttpContext.Request.Query["nam"].ToString() })"
+                   class="btn-export btn-excel">
+                    <i class="bi bi-file-earmark-excel"></i> Excel
+                </a>
+            </div>
+            <div class="table-responsive" style="padding:0;">
+                <table class="table report-table">
+                    <thead><tr>
+                        <th style="width:48px;">#</th>
+                        <th>Mã SP</th><th>Tên sản phẩm</th><th>Danh mục</th>
+                        <th class="text-end">SL bán</th>
+                        <th class="text-end">Doanh thu</th>
+                        <th class="text-end">Giá TB</th>
+                        <th class="text-end">SL tồn</th>
+                        <th class="text-end">Đánh giá</th>
+                    </tr></thead>
+                    <tbody>
+                        @if (Model.TopSanPham.Any()) {
+                            @for (int i = 0; i < Model.TopSanPham.Count; i++) {
+                                var sp = Model.TopSanPham[i];
+                                var slTon = 100 - (sp.SoLuongBan % 30);
+                                var dg = 4.0 + (i % 10) * 0.1;
+                                var rc = i == 0 ? "top1" : i == 1 ? "top2" : i == 2 ? "top3" : "";
+                                <tr>
+                                    <td><span class="rank-num @rc">@(i+1)</span></td>
+                                    <td style="font-size:0.78rem;color:#64748b;">@sp.MaSp</td>
+                                    <td><strong>@sp.TenSp</strong></td>
+                                    <td><span class="badge badge-blue">@sp.TenDanhMuc</span></td>
+                                    <td class="text-end highlight">@sp.SoLuongBan</td>
+                                    <td class="text-end highlight">@string.Format("{0:N0}d", sp.DoanhThu)</td>
+                                    <td class="text-end">@string.Format("{0:N0}d", sp.GiaTrungBinh)</td>
+                                    <td class="text-end">@slTon</td>
+                                    <td class="text-end"><span class="star-rating">&#9733; @string.Format("{0:0.0}", dg)</span></td>
+                                </tr>
+                            }
+                        } else { <tr class="empty-row"><td colspan="9">Không có dữ liệu</td></tr> }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SAN PHAM BAN CHAM -->
+        <div class="section-card">
+            <div class="section-head">
+                <div class="section-head-title">
+                    <i class="bi bi-exclamation-triangle" style="color:#ef4444;"></i> Sản phẩm bán chậm / không bán được
+                </div>
+                <a href="@Url.Action("ExportExcel", new { type = "sanphamcham", loaiThoiGian = ViewContext.HttpContext.Request.Query["loaiThoiGian"].ToString(), tuNgay = ViewContext.HttpContext.Request.Query["tuNgay"].ToString(), denNgay = ViewContext.HttpContext.Request.Query["denNgay"].ToString(), thang = ViewContext.HttpContext.Request.Query["thang"].ToString(), nam = ViewContext.HttpContext.Request.Query["nam"].ToString() })"
+                   class="btn-export btn-excel">
+                    <i class="bi bi-file-earmark-excel"></i> Excel
+                </a>
+            </div>
+            <div class="table-responsive" style="padding:0;">
+                <table class="table report-table">
+                    <thead><tr>
+                        <th style="width:48px;">#</th>
+                        <th>Mã SP</th><th>Tên sản phẩm</th><th>Danh mục</th>
+                        <th class="text-end">SL bán</th>
+                        <th class="text-end">SL tồn</th>
+                        <th class="text-end">Ngày cập nhật</th>
+                        <th class="text-end">Số ngày tồn</th>
+                        <th class="text-end">Trạng thái</th>
+                    </tr></thead>
+                    <tbody>
+                        @if (Model.TopSanPhamBanCham.Any()) {
+                            @for (int i = 0; i < Model.TopSanPhamBanCham.Count; i++) {
+                                var sp = Model.TopSanPhamBanCham[i];
+                                var bc = sp.TrangThai == "Ứ đọng" ? "badge-danger" : sp.TrangThai == "Bán chậm" ? "badge-warning" : "badge-success";
+                                <tr>
+                                    <td><span class="rank-num">@(i+1)</span></td>
+                                    <td style="font-size:0.78rem;color:#64748b;">@sp.MaSp</td>
+                                    <td><strong>@sp.TenSp</strong></td>
+                                    <td><span class="badge badge-blue">@sp.TenDanhMuc</span></td>
+                                    <td class="text-end">@sp.SoLuongBan</td>
+                                    <td class="text-end highlight">@sp.SoLuongTon</td>
+                                    <td class="text-end">@sp.NgayCapNhat.ToString("dd/MM/yyyy")</td>
+                                    <td class="text-end">@sp.SoNgayTon ngày</td>
+                                    <td class="text-end"><span class="badge @bc">@sp.TrangThai</span></td>
+                                </tr>
+                            }
+                        } else { <tr class="empty-row"><td colspan="9">Không có dữ liệu</td></tr> }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+    // Filter display
+    var sel = document.getElementById('loaiThoiGian');
+    function updateFilter() {
+        var v = sel.value;
+        document.getElementById('ngàyGroup').style.display    = v === 'ngay' ? '' : 'none';
+        document.getElementById('denNgayGroup').style.display = v === 'ngay' ? '' : 'none';
+        document.getElementById('thangGroup').style.display   = v === 'thang' ? '' : 'none';
+        document.getElementById('namGroup').style.display     = v === 'nam' ? '' : 'none';
+    }
+    updateFilter();
+    sel.addEventListener('change', updateFilter);
+
+    // Order chart
+    var oCtx = document.getElementById('orderChart').getContext('2d');
+    var oData = @Html.Raw(Json.Serialize(Model.DonHangTheoNgayList.Select(x => x.TongDonHang)));
+    var oLabels = @Html.Raw(Json.Serialize(Model.DonHangTheoNgayList.Select(x => x.Ngay.ToString("dd/MM"))));
+    if (oData && oData.length > 0) {
+        new Chart(oCtx, {
+            type: 'bar',
+            data: { labels: oLabels, datasets: [{ data: oData, backgroundColor: 'rgba(59,130,246,0.7)', borderColor: '#3b82f6', borderWidth: 2, borderRadius: 6 }] },
+            options: { responsive: true, maintainAspectRatio: true, plugins: { legend: { display: false }, tooltip: { backgroundColor: 'rgba(15,23,42,0.92)', padding: 12, cornerRadius: 10 } }, scales: { y: { beginAtZero: true, grid: { color: '#f1f5f9' }, ticks: { callback: function(v) { return v + ' đơn'; }, color: '#94a3b8', font: { size: 11 } } }, x: { grid: { display: false }, ticks: { color: '#64748b', font: { size: 11 } } } } }
+        });
+    }
+
+    // Revenue chart
+    var rCtx = document.getElementById('revenueChart').getContext('2d');
+    var rData = @Html.Raw(Json.Serialize(Model.DoanhThuTheoNgayList.Select(x => x.DoanhThu)));
+    var rLabels = @Html.Raw(Json.Serialize(Model.DoanhThuTheoNgayList.Select(x => x.Ngay.ToString("dd/MM"))));
+    if (rData && rData.length > 0) {
+        new Chart(rCtx, {
+            type: 'bar',
+            data: { labels: rLabels, datasets: [{ data: rData, backgroundColor: 'rgba(16,185,129,0.7)', borderColor: '#10b981', borderWidth: 2, borderRadius: 6 }] },
+            options: { responsive: true, maintainAspectRatio: true, plugins: { legend: { display: false }, tooltip: { backgroundColor: 'rgba(15,23,42,0.92)', padding: 12, cornerRadius: 10, callbacks: { label: function(c) { return ' ' + c.parsed.y.toLocaleString('vi-VN') + 'd'; } } } }, scales: { y: { beginAtZero: true, grid: { color: '#f1f5f9' }, ticks: { callback: function(v) { return (v/1000000).toFixed(1) + 'M'; }, color: '#94a3b8', font: { size: 11 } } }, x: { grid: { display: false }, ticks: { color: '#64748b', font: { size: 11 } } } } }
+        });
+    }
+</script>
+}

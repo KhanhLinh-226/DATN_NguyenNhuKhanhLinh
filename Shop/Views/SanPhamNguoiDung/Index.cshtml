@@ -1,0 +1,453 @@
+﻿@model IEnumerable<Shop.Models.Sanpham>
+@{
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+    ViewData["Title"] = "Sản phẩm";
+
+    // ✅ KHẮC PHỤC LỖI RuntimeBinderException: Ép kiểu rõ ràng sang int
+    int totalProducts = (int)(ViewBag.TotalItems ?? 0);
+    int currentPage = (int)(ViewBag.CurrentPage ?? 1);
+    int pageSize = (int)(ViewBag.PageSize ?? 20);
+    int totalPages = (int)(ViewBag.TotalPages ?? 1);
+
+    int startItem = (currentPage - 1) * pageSize + 1;
+    // ✅ Dòng lỗi được khắc phục nhờ các biến đã là kiểu int
+    int endItem = Math.Min(currentPage * pageSize, totalProducts);
+
+    // Lấy Danh sách Danh mục từ ViewBag (đã có)
+    var danhmucList = ViewBag.DanhmucList as List<Shop.Models.Danhmuc>;
+
+    // Lấy dữ liệu lọc cho Biến thể từ ViewBag
+    var kichcoList = ViewBag.KichCoList as List<string>;
+    var mausacList = ViewBag.CurrentColor as List<string>; // *Lưu ý: Bạn nên sử dụng tên biến này nếu nó là một List, nếu không thì dùng 'var mausacList = ViewBag.MauSacList as List<string>;'
+    var thuonghieuList = ViewBag.ThuongHieuList as List<Shop.Models.Thuonghieu>;
+    string currentThuongHieu = ViewBag.CurrentThuongHieu;
+
+    // Lấy trạng thái lọc hiện tại để duy trì filter
+    string currentKeyword = ViewBag.CurrentKeyword;
+    string currentDanhMuc = ViewBag.CurrentDanhMuc;
+
+    // Lấy trạng thái lọc Biến thể hiện tại
+    string currentSize = ViewBag.CurrentSize;
+    string currentColor = ViewBag.CurrentColor;
+    string currentPriceRange = ViewBag.CurrentPriceRange;
+
+    // Khai báo các dải giá (phải khớp với logic trong Controller)
+    var priceRanges = new Dictionary<string, string>
+    {
+        {"0-500000", "Dưới 500.000đ"},
+        {"500000-1000000", "500.000đ - 1.000.000đ"},
+        {"1000000-2000000", "1.000.000đ - 2.000.000đ"},
+        {"2000000-999999999", "Trên 2.000.000đ"}
+    };
+}
+
+<style>
+    /* Định nghĩa lại màu cho các thành phần UI dựa trên biến CSS */
+
+    /* Màu nền và chữ cho các mục lọc ACTIVE (Danh mục, Khoảng giá) */
+    .list-group-item-action.custom-active-bg {
+        background-color: #00bcd4 !important;
+        color: white !important;
+        border-color: #0097a7 !important;
+    }
+    /* ─── HIỆU ỨNG HOVER SANG VÀNG (CẬP NHẬT TẠI ĐÂY) ─── */
+
+    /* 1. Hover cho Danh mục, Thương hiệu, Khoảng giá */
+    .list-group-item-action:hover {
+        background-color: #ffc107 !important; /* Màu vàng */
+        color: #000 !important; /* Chữ đen */
+        padding-left: 25px; /* Hiệu ứng dịch chuyển nhẹ */
+        transition: all 0.3s ease;
+    }
+
+    /* 2. Hover cho các nút Kích cỡ, Màu sắc và Nút lọc */
+    .btn-outline-secondary:hover,
+    .custom-btn-primary:hover {
+        background-color: #00bcd4 !important; /* Xanh Cyan giống header */
+        border-color: #0097a7 !important; /* Viền xanh đậm hơn một chút */
+        color: white !important;
+    }
+
+    
+    /* Màu nền và chữ cho nút lọc ACTIVE (Kích cỡ, Màu sắc) */
+    .custom-btn-primary {
+        background-color: #00bcd4 !important;
+        border-color: #0097a7 !important;
+        color: white !important;
+    }
+
+        .custom-btn-primary:hover {
+            background-color: #0097a7 !important;
+            border-color: #008b99 !important;
+        }
+
+    /* Màu nút tìm kiếm và nút Thêm vào giỏ */
+    .btn-custom-accent {
+        background-color: #0097a7 !important;
+        color: white !important;
+        border-color: #0097a7 !important;
+        
+    }
+
+        .btn-custom-accent:hover {
+            background-color: #00bcd4 !important;
+            border-color: #0097a7 !important;
+            color: white !important;
+            transform: translateY(-1px);
+        }
+
+    /* Màu Phân trang Active */
+    .pagination .page-item.active .page-link {
+        background-color: #00bcd4 !important;
+        border-color: #0097a7 !important;
+        color: white !important;
+    }
+
+    .pagination .page-link {
+        color: #00bcd4;
+    }
+
+        .pagination .page-link:hover {
+            color: var(--secondary-color);
+        }
+
+    /* Màu giá sản phẩm */
+    .product-price {
+        color: #00bcd4 !important;
+    }
+
+    .list-group-item-action:hover {
+        background-color: #ffca28 !important; /* Vàng Gold rực rỡ */
+    }
+</style>
+
+<div class="container my-4">
+    <div class="row">
+        <div class="col-lg-3 d-none d-lg-block">
+
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+
+                    <h5 class="fw-bold mb-3">Lọc Sản Phẩm</h5>
+                    <hr />
+
+                    <form method="get" asp-action="Index">
+
+                        <input type="hidden" name="keyword" value="@currentKeyword" />
+                        <input type="hidden" name="size" value="@currentSize" />
+                        <input type="hidden" name="color" value="@currentColor" />
+                        <input type="hidden" name="priceRange" value="@currentPriceRange" />
+                        <input type="hidden" name="thuonghieu" value="@currentThuongHieu" />
+
+                        <div class="filter-section mb-4">
+                            <h6 class="fw-bold mb-3">Danh Mục</h6>
+                            <div class="list-group list-group-flush">
+
+                                @* Nút Tất cả sản phẩm *@
+                                <a asp-action="Index"
+                                   asp-route-keyword="@currentKeyword"
+                                   asp-route-size="@currentSize"
+                                   asp-route-color="@currentColor"
+                                   asp-route-priceRange="@currentPriceRange"
+                                   asp-route-thuonghieu="@currentThuongHieu"
+                                   class="list-group-item list-group-item-action @(string.IsNullOrEmpty(currentDanhMuc) ? "custom-active-bg" : "")">
+                                    Tất cả sản phẩm
+                                </a>
+
+                                @if (danhmucList != null)
+                                {
+                                    @foreach (var dm in danhmucList)
+                                    {
+                                        <a asp-action="Index"
+                                           asp-route-danhmuc="@dm.MaDanhMuc"
+                                           asp-route-keyword="@currentKeyword"
+                                           asp-route-size="@currentSize"
+                                           asp-route-color="@currentColor"
+                                           asp-route-priceRange="@currentPriceRange"
+                                           asp-route-thuonghieu="@currentThuongHieu"
+                                           class="list-group-item list-group-item-action @(dm.MaDanhMuc == currentDanhMuc ? "custom-active-bg" : "")">
+                                            @dm.TenDanhMuc
+                                        </a>
+                                    }
+                                }
+                            </div>
+                        </div>
+
+                        @* PHẦN LỌC THƯƠNG HIỆU *@
+                        <div class="filter-section mb-4">
+                            <h6 class="fw-bold mb-3">Thương hiệu</h6>
+                            <div class="list-group list-group-flush">
+
+                                @* Nút Tất cả Thương hiệu *@
+                                <a asp-action="Index"
+                                   asp-route-danhmuc="@currentDanhMuc"
+                                   asp-route-keyword="@currentKeyword"
+                                   asp-route-size="@currentSize"
+                                   asp-route-color="@currentColor"
+                                   asp-route-priceRange="@currentPriceRange"
+                                   class="list-group-item list-group-item-action @(string.IsNullOrEmpty(currentThuongHieu) ? "custom-active-bg" : "")">
+                                    Tất cả
+                                </a>
+
+                                @if (thuonghieuList != null)
+                                {
+                                    @foreach (var th in thuonghieuList)
+                                    {
+                                        <a asp-action="Index"
+                                           asp-route-thuonghieu="@th.MaThuongHieu"
+                                           asp-route-danhmuc="@currentDanhMuc"
+                                           asp-route-keyword="@currentKeyword"
+                                           asp-route-size="@currentSize"
+                                           asp-route-color="@currentColor"
+                                           asp-route-priceRange="@currentPriceRange"
+                                           class="list-group-item list-group-item-action @(th.MaThuongHieu == currentThuongHieu ? "custom-active-bg" : "")">
+                                            @th.TenThuongHieu
+                                        </a>
+                                    }
+                                }
+                            </div>
+                        </div>
+                        @* KẾT THÚC PHẦN LỌC THƯƠNG HIỆU *@
+
+
+                        <div class="filter-section mb-4">
+                            <h6 class="fw-bold mb-3">Kích Cỡ</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                @* Nút TẤT CẢ Kích cỡ *@
+                                <a asp-action="Index"
+                                   asp-route-danhmuc="@currentDanhMuc"
+                                   asp-route-keyword="@currentKeyword"
+                                   asp-route-color="@currentColor"
+                                   asp-route-priceRange="@currentPriceRange"
+                                   asp-route-thuonghieu="@currentThuongHieu"
+                                   class="btn btn-sm @(string.IsNullOrEmpty(currentSize) ? "custom-btn-primary" : "btn-outline-secondary")">
+                                    Tất cả
+                                </a>
+                                @if (kichcoList != null)
+                                {
+                                    @foreach (var size in kichcoList)
+                                    {
+                                        <a asp-action="Index"
+                                           asp-route-size="@size"
+                                           asp-route-danhmuc="@currentDanhMuc"
+                                           asp-route-keyword="@currentKeyword"
+                                           asp-route-color="@currentColor"
+                                           asp-route-priceRange="@currentPriceRange"
+                                           asp-route-thuonghieu="@currentThuongHieu"
+                                           class="btn btn-sm @(size == currentSize ? "custom-btn-primary" : "btn-outline-secondary")">
+                                            @size
+                                        </a>
+                                    }
+                                }
+                            </div>
+                        </div>
+
+                        <div class="filter-section mb-4">
+                            <h6 class="fw-bold mb-3">Màu Sắc</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                @* Nút TẤT CẢ Màu sắc *@
+                                <a asp-action="Index"
+                                   asp-route-danhmuc="@currentDanhMuc"
+                                   asp-route-keyword="@currentKeyword"
+                                   asp-route-size="@currentSize"
+                                   asp-route-priceRange="@currentPriceRange"
+                                   asp-route-thuonghieu="@currentThuongHieu"
+                                   class="btn btn-sm @(string.IsNullOrEmpty(currentColor) ? "custom-btn-primary" : "btn-outline-secondary")">
+                                    Tất cả
+                                </a>
+                                @* **Sử dụng danh sách từ ViewBag.MauSacList** - Đã sửa lỗi tiềm ẩn từ khai báo biến ban đầu *@
+                                @if (ViewBag.MauSacList is List<string> actualMauSacList)
+                                {
+                                    @foreach (var color in actualMauSacList)
+                                    {
+                                        <a asp-action="Index"
+                                           asp-route-color="@color"
+                                           asp-route-danhmuc="@currentDanhMuc"
+                                           asp-route-size="@currentSize"
+                                           asp-route-keyword="@currentKeyword"
+                                           asp-route-priceRange="@currentPriceRange"
+                                           asp-route-thuonghieu="@currentThuongHieu"
+                                           class="btn btn-sm @(color == currentColor ? "custom-btn-primary" : "btn-outline-secondary")">
+                                            @color
+                                        </a>
+                                    }
+                                }
+                            </div>
+                        </div>
+
+                        <div class="filter-section mb-4">
+                            <h6 class="fw-bold mb-3">Khoảng Giá</h6>
+                            <div class="list-group list-group-flush">
+                                @* Nút Tất cả Khoảng giá *@
+                                <a asp-action="Index"
+                                   asp-route-danhmuc="@currentDanhMuc"
+                                   asp-route-size="@currentSize"
+                                   asp-route-color="@currentColor"
+                                   asp-route-keyword="@currentKeyword"
+                                   asp-route-thuonghieu="@currentThuongHieu"
+                                   class="list-group-item list-group-item-action @(string.IsNullOrEmpty(currentPriceRange) ? "custom-active-bg" : "")">
+                                    Tất cả
+                                </a>
+                                @foreach (var range in priceRanges)
+                                {
+                                    <a asp-action="Index"
+                                       asp-route-priceRange="@range.Key"
+                                       asp-route-danhmuc="@currentDanhMuc"
+                                       asp-route-size="@currentSize"
+                                       asp-route-color="@currentColor"
+                                       asp-route-keyword="@currentKeyword"
+                                       asp-route-thuonghieu="@currentThuongHieu"
+                                       class="list-group-item list-group-item-action @(range.Key == currentPriceRange ? "custom-active-bg" : "")">
+                                        @range.Value
+                                    </a>
+                                }
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-sm custom-btn-primary w-100 mt-3 d-none">Áp dụng Bộ lọc</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-9">
+            <div class="bg-white p-3 rounded shadow-sm mb-4">
+                <form method="get" asp-action="Index" class="row g-2 align-items-center">
+
+                    <input type="hidden" name="danhmuc" value="@currentDanhMuc" />
+                    <input type="hidden" name="size" value="@currentSize" />
+                    <input type="hidden" name="color" value="@currentColor" />
+                    <input type="hidden" name="priceRange" value="@currentPriceRange" />
+                    <input type="hidden" name="thuonghieu" value="@currentThuongHieu" />
+
+                    <div class="col-md-6">
+                        <div class="input-group input-group-sm">
+                            <input type="text" name="keyword" value="@currentKeyword"
+                                   class="form-control"
+                                   placeholder="Tìm sản phẩm theo tên..." />
+                            <button class="btn btn-custom-accent" type="submit">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-end small text-muted">
+                        Hiển thị <strong>@startItem-@endItem</strong> trong <strong>@totalProducts</strong> sản phẩm
+                    </div>
+                </form>
+            </div>
+
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4">
+                @if (Model != null && Model.Any())
+                {
+                    @foreach (var item in Model)
+                    {
+                        var img = item.Anhsanphams.FirstOrDefault();
+                        var imagePath = !string.IsNullOrWhiteSpace(img?.DuongDanAnh)
+                            ? Url.Content("~/Images/sanpham/" + img.DuongDanAnh.Trim())
+                            : Url.Content("~/Images/no-image.png");
+                        var minPrice = item.Bienthesanphams.Min(x => (decimal?)x.GiaBan);
+                        var maxPrice = item.Bienthesanphams.Max(x => (decimal?)x.GiaBan);
+                        var uniqueColors = item.Bienthesanphams.Select(bt => bt.MauSac).Distinct().ToList();
+                        var uniqueSizes = item.Bienthesanphams.Select(bt => bt.KichCo).Distinct().OrderBy(s => s).ToList();
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0">
+                                <div class="ratio ratio-1x1 bg-light">
+                                    <img src="@imagePath"
+                                         class="img-fluid object-fit-cover"
+                                         alt="@item.TenSp"
+                                         onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';" />
+                                </div>
+
+                                <div class="card-body d-flex flex-column">
+                                    <h6 class="card-title text-truncate">@item.TenSp</h6>
+
+                                    <div class="mb-2 text-warning small">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i><i class="far fa-star"></i>
+                                        <span class="text-muted ms-1">(4.0)</span>
+                                    </div>
+
+                                <div class="fw-bold product-price mb-1">
+                                    @(minPrice == maxPrice
+                                                                    ? $"{minPrice:N0}đ"
+                                                                    : $"Từ {minPrice:N0}đ")
+                            </div>
+                                    <div class="text-muted small d-flex flex-column gap-1 mb-3">
+                                        @if (uniqueSizes.Any())
+                                        {
+                                            <span>Kích cỡ: @string.Join(", ", uniqueSizes)</span>
+                                        }
+
+                                        @if (uniqueColors.Any())
+                                        {
+                                            <span>Màu sắc: @string.Join(", ", uniqueColors.Take(5))</span>
+                                        }
+
+                                        @if (item.MaThuongHieuNavigation != null)
+                                        {
+                                            <span>Thương hiệu: @item.MaThuongHieuNavigation.TenThuongHieu</span>
+                                        }
+                                    </div>
+
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="/ChiTietSanPhamUser/@item.MaSp" class="btn btn-outline-secondary btn-sm flex-fill">
+                                            <i class="fas fa-eye me-1"></i> Chi tiết
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12 text-center py-5 text-muted">
+                        <i class="fas fa-box-open fa-3x mb-3"></i>
+                        <p>Không có sản phẩm nào phù hợp.</p>
+                    </div>
+                }
+            </div>
+
+            <nav class="mt-5">
+                <ul class="pagination justify-content-center">
+
+                    <li class="page-item @(currentPage <= 1 ? "disabled" : "")">
+                        <a class="page-link"
+                           asp-route-page="@(currentPage - 1)"
+                           asp-route-keyword="@currentKeyword"
+                           asp-route-danhmuc="@currentDanhMuc"
+                           asp-route-size="@currentSize"
+                           asp-route-color="@currentColor"
+                           asp-route-priceRange="@currentPriceRange"
+                           asp-route-thuonghieu="@currentThuongHieu">&laquo;</a>
+                    </li>
+
+                    @for (int i = 1; i <= totalPages; i++)
+                    {
+                        <li class="page-item @(i == currentPage ? "active" : "")">
+                            <a class="page-link"
+                               asp-route-page="@i"
+                               asp-route-keyword="@currentKeyword"
+                               asp-route-danhmuc="@currentDanhMuc"
+                               asp-route-size="@currentSize"
+                               asp-route-color="@currentColor"
+                               asp-route-priceRange="@currentPriceRange"
+                               asp-route-thuonghieu="@currentThuongHieu">@i</a>
+                        </li>
+                    }
+
+                    <li class="page-item @(currentPage >= totalPages ? "disabled" : "")">
+                        <a class="page-link"
+                           asp-route-page="@(currentPage + 1)"
+                           asp-route-keyword="@currentKeyword"
+                           asp-route-danhmuc="@currentDanhMuc"
+                           asp-route-size="@currentSize"
+                           asp-route-color="@currentColor"
+                           asp-route-priceRange="@currentPriceRange"
+                           asp-route-thuonghieu="@currentThuongHieu">&raquo;</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>

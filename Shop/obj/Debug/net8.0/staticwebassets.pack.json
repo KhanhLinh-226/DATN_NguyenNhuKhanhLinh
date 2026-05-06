@@ -1,0 +1,1081 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Shop.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Shop.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g10.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g10.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g100.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g100.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g101.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g101.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g102.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g102.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g103.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g103.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g104.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g104.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g105.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g105.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g106.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g106.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g107.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g107.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g108.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g108.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g109.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g109.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g11.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g11.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g110.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g110.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g111.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g111.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g112.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g112.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g113.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g113.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g114.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g114.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g115.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g115.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g116.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g116.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g117.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g117.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g118.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g118.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g119.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g119.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g12.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g12.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g120.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g120.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g121.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g121.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g122.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g122.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g123.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g123.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g124.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g124.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g125.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g125.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g126.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g126.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g127.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g127.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g128.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g128.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g129.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g129.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g13.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g13.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g130.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g130.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g131.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g131.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g132.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g132.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g133.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g133.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g134.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g134.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g135.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g135.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g136.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g136.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g137.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g137.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g138.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g138.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g139.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g139.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g14.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g14.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g140.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g140.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g141.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g141.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g142.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g142.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g143.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g143.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g144.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g144.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g145.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g145.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g146.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g146.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g147.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g147.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g148.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g148.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g149.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g149.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g15.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g15.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g150.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g150.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g151.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g151.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g152.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g152.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g153.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g153.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g154.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g154.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g155.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g155.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g156.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g156.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g157.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g157.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g158.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g158.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g159.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g159.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g16.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g16.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g160.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g160.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g161.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g161.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g162.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g162.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g163.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g163.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g164.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g164.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g165.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g165.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g166.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g166.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g167.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g167.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g168.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g168.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g169.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g169.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g17.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g17.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g170.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g170.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g171.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g171.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g172.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g172.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g173.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g173.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g174.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g174.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g175.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g175.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g176.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g176.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g177.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g177.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g178.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g178.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g179.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g179.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g18.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g18.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g180.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g180.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g181.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g181.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g182.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g182.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g183.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g183.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g184.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g184.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g185.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g185.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g186.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g186.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g187.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g187.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g188.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g188.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g189.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g189.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g19.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g19.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g190.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g190.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g191.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g191.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g192.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g192.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g193.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g193.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g194.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g194.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g195.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g195.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g196.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g196.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g197.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g197.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g198.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g198.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g199.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g199.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g2.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g2.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g20.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g20.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g200.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g200.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g21.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g21.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g22.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g22.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g23.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g23.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g24.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g24.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g25.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g25.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g26.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g26.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g27.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g27.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g28.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g28.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g29.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g29.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g3.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g3.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g30.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g30.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g31.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g31.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g32.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g32.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g33.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g33.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g34.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g34.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g35.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g35.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g36.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g36.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g37.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g37.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g38.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g38.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g39.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g39.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g4.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g4.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g40.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g40.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g41.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g41.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g42.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g42.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g43.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g43.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g44.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g44.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g45.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g45.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g46.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g46.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g47.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g47.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g48.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g48.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g49.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g49.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g5.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g5.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g50.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g50.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g51.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g51.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g52.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g52.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g53.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g53.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g54.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g54.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g55.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g55.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g56.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g56.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g57.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g57.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g58.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g58.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g59.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g59.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g6.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g6.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g60.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g60.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g61.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g61.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g62.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g62.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g63.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g63.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g64.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g64.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g65.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g65.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g66.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g66.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g67.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g67.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g68.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g68.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g69.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g69.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g7.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g7.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g70.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g70.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g71.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g71.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g72.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g72.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g73.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g73.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g74.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g74.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g75.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g75.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g76.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g76.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g77.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g77.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g78.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g78.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g79.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g79.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g8.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g8.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g80.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g80.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g81.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g81.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g82.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g82.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g83.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g83.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g84.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g84.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g85.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g85.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g86.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g86.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g87.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g87.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g88.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g88.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g89.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g89.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g9.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g9.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g90.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g90.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g91.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g91.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g92.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g92.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g93.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g93.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g94.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g94.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g95.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g95.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g96.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g96.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g97.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g97.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g98.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g98.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\g99.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\g99.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\giaydadang.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\giaydadang.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\Images\\sanpham\\giaygt.jpg",
+      "PackagePath": "staticwebassets\\Images\\sanpham\\giaygt.jpg"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\css\\DangNhap.css",
+      "PackagePath": "staticwebassets\\css\\DangNhap.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\css\\DatHang.css",
+      "PackagePath": "staticwebassets\\css\\DatHang.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\css\\TrangChu.css",
+      "PackagePath": "staticwebassets\\css\\TrangChu.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\PTUDTMDT\\Shop\\Shop\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Shop.props",
+      "PackagePath": "build\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Shop.props",
+      "PackagePath": "buildMultiTargeting\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Shop.props",
+      "PackagePath": "buildTransitive\\Shop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

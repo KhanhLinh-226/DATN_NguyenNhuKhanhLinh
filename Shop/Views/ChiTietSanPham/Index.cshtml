@@ -1,0 +1,165 @@
+﻿@model Shop.Models.Sanpham
+@{
+    ViewData["Title"] = Model.TenSp;
+    var mainImg = Model.Anhsanphams.FirstOrDefault()?.DuongDanAnh;
+    var mainImgPath = !string.IsNullOrWhiteSpace(mainImg)
+        ? Url.Content("~/Images/sanpham/" + mainImg.Trim())
+        : Url.Content("~/Images/no-image.png");
+}
+
+<div class="container my-5">
+    <div class="row bg-white p-4 shadow-sm rounded">
+        <div class="col-md-6 mb-4">
+            <div class="main-image-container border rounded mb-3">
+                <img src="@mainImgPath"
+                     id="mainImg"
+                     class="img-fluid w-100 object-fit-contain"
+                     alt="@Model.TenSp"
+                     onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';">
+            </div>
+
+            <div class="d-flex gap-2 overflow-auto thumb-bar pb-2">
+                @foreach (var img in Model.Anhsanphams)
+                {
+                    var imgPath = !string.IsNullOrWhiteSpace(img.DuongDanAnh)
+                        ? Url.Content("~/Images/sanpham/" + img.DuongDanAnh.Trim())
+                        : Url.Content("~/Images/no-image.png");
+                    <img src="@imgPath"
+                         class="img-thumbnail"
+                         style="width:100px;height:100px;object-fit:cover;cursor:pointer"
+                         onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';"
+                         onclick="document.getElementById('mainImg').src='@imgPath'">
+                }
+            </div>
+        </div>
+
+        <div class="col-md-6 ps-md-5">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="/SanPham" class="text-decoration-none">Sản phẩm</a></li>
+                    <li class="breadcrumb-item active">@Model.MaDanhMucNavigation?.TenDanhMuc</li>
+                </ol>
+            </nav>
+
+            <h2 class="fw-bold">@Model.TenSp</h2>
+
+            <div class="mb-3">
+                <p class="mb-1 text-muted">Thương hiệu: <strong class="text-dark">@Model.MaThuongHieuNavigation?.TenThuongHieu</strong></p>
+                <p class="text-muted small">Mã SP: @Model.MaSp</p>
+            </div>
+
+            <hr />
+
+            <div class="variation-section my-4">
+                <h6 class="fw-bold mb-3">Tùy chọn sản phẩm:</h6>
+                <div class="row g-3">
+                    @{
+                        var bt = Model.Bienthesanphams.FirstOrDefault();
+                    }
+
+                    @if (bt != null)
+                    {
+                        <div class="col-12">
+                            <div class="variant-card p-3 border rounded shadow-sm">
+
+                                <div class="mb-2">
+                                    <span class="badge bg-light text-dark border">Size: @bt.KichCo mm</span>
+                                    <span class="badge bg-light text-dark border">Màu: @bt.MauSac</span>
+                                    <span class="small text-muted">Kho: @bt.SoLuongTon</span>
+                                </div>
+                                <div class="h5 fw-bold text-danger mb-3">
+                                    @{
+                                        var minGia = Model.Bienthesanphams.Min(x => x.GiaBan);
+                                        var maxGia = Model.Bienthesanphams.Max(x => x.GiaBan);
+                                    }
+                                @(minGia == maxGia
+                                                                ? $"{minGia:N0}đ"
+                                                                : $"{minGia:N0}đ")
+                            </div>
+                                <button id="addToCartBtn"
+                                        data-id="@bt.MaBienThe"
+                                        class="btn btn-sm btn-outline-dark w-100">
+                                    <i class="fas fa-cart-plus me-1"></i> Thêm vào giỏ
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="description-section mt-4">
+                <h6 class="fw-bold border-bottom pb-2">Mô tả sản phẩm:</h6>
+                <p class="text-muted pt-2" style="white-space: pre-line;">@Model.MoTa</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Làm ảnh to và cân đối hơn */
+    .object-fit-contain {
+        object-fit: contain;
+        height: 550px; /* Tăng chiều cao ảnh chính */
+        background-color: #f8f9fa;
+    }
+
+    /* Hiệu ứng cho thẻ biến thể */
+    .variant-card {
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+        border-color: #eee !important;
+    }
+
+    .variant-card:hover {
+        border-color: var(--primary-color) !important;
+        transform: translateY(-3px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1) !important;
+    }
+
+    .variant-card button:hover {
+            background-color: #00bcd4 !important;
+            border-color: #00bcd4 !important;
+            color: white !important;
+        }
+
+    .thumb-bar img {
+        transition: opacity 0.2s;
+    }
+
+    .thumb-bar img:hover {
+        opacity: 0.8;
+        border-color: var(--primary-color) !important;
+    }
+</style>
+<script>
+    document.getElementById("addToCartBtn").addEventListener("click", function () {
+
+        var maBienThe = this.getAttribute("data-id");
+
+        fetch("/GioHang/AddToCart", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/x-www-form-urlencoded"
+            },
+            body: "maBienThe=" + maBienThe + "&soLuong=1"
+        })
+        .then(response => response.json())
+        .then(data => {
+
+            // Nếu chưa đăng nhập -> chuyển trang login
+            if (data.redirect) {
+                window.location.href = data.redirect;
+                return;
+            }
+
+            if (data.success) {
+                alert("Đã thêm sản phẩm vào giỏ hàng!");
+            } else {
+                alert(data.message);
+            }
+
+        })
+        .catch(error => console.error(error));
+
+    });
+</script>

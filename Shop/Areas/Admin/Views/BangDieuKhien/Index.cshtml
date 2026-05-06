@@ -1,0 +1,786 @@
+@model Shop.Models.DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+@section Styles {
+<style>
+    /* ── TONG THE ── */
+    .dash-wrap { padding: 4px 0 32px; }
+
+    /* ── WELCOME BAR ── */
+    .welcome-bar {
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        border-radius: 20px;
+        padding: 28px 32px;
+        margin-bottom: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .welcome-bar::before {
+        content: '';
+        position: absolute;
+        width: 300px; height: 300px;
+        background: radial-gradient(circle, rgba(79,172,254,0.15) 0%, transparent 70%);
+        right: -60px; top: -80px;
+        border-radius: 50%;
+    }
+
+    .welcome-bar::after {
+        content: '\f017';
+        font-family: 'Bootstrap Icons';
+        position: absolute;
+        font-size: 180px;
+        color: rgba(255,255,255,0.03);
+        right: 32px; bottom: -30px;
+        line-height: 1;
+    }
+
+    .welcome-left h2 {
+        font-size: 1.5rem; font-weight: 800;
+        color: #f1f5f9; margin: 0 0 6px;
+    }
+
+    .welcome-left p { color: #64748b; font-size: 0.88rem; margin: 0; }
+
+    .welcome-date {
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 12px;
+        padding: 10px 18px;
+        color: #94a3b8;
+        font-size: 0.82rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    /* ── STAT CARDS ── */
+    .stat-card {
+        background: #fff;
+        border-radius: 18px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        animation: fadeInUp 0.5s ease forwards;
+        opacity: 0;
+    }
+
+    .stat-card::after {
+        content: '';
+        position: absolute;
+        bottom: -20px; right: -20px;
+        width: 100px; height: 100px;
+        border-radius: 50%;
+        background: var(--card-color);
+        opacity: 0.06;
+        transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-6px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        background: var(--card-color);
+        border-color: var(--card-color);
+    }
+
+    .stat-card:hover::after { opacity: 0; }
+    .stat-card:hover .stat-label { color: rgba(255,255,255,0.75) !important; }
+    .stat-card:hover .stat-value { color: #fff !important; }
+    .stat-card:hover .stat-icon {
+        background: rgba(255,255,255,0.2) !important;
+        color: #fff !important;
+        transform: scale(1.15) rotate(-5deg);
+    }
+    .stat-card:hover .stat-change {
+        background: rgba(255,255,255,0.2) !important;
+        color: #fff !important;
+    }
+
+    .stat-card:nth-child(1) { animation-delay: 0.05s; }
+    .stat-card:nth-child(2) { animation-delay: 0.15s; }
+    .stat-card:nth-child(3) { animation-delay: 0.25s; }
+    .stat-card:nth-child(4) { animation-delay: 0.35s; }
+
+    .stat-card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: 16px;
+    }
+
+    .stat-icon {
+        width: 52px; height: 52px;
+        border-radius: 14px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.4rem;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+    }
+
+    .stat-trend {
+        display: inline-flex; align-items: center; gap: 3px;
+        padding: 4px 10px; border-radius: 20px;
+        font-size: 0.75rem; font-weight: 700;
+    }
+
+    .stat-trend.up   { background: #dcfce7; color: #16a34a; }
+    .stat-trend.down { background: #fee2e2; color: #dc2626; }
+
+    .stat-value {
+        font-size: 2.1rem; font-weight: 800;
+        color: #0f172a; line-height: 1;
+        margin-bottom: 6px;
+        transition: color 0.3s;
+    }
+
+    .stat-label {
+        font-size: 0.82rem; font-weight: 500;
+        color: #64748b;
+        transition: color 0.3s;
+    }
+
+    .stat-bar {
+        height: 4px; background: #f1f5f9;
+        border-radius: 2px; margin-top: 16px;
+        overflow: hidden;
+    }
+
+    .stat-bar-fill {
+        height: 100%;
+        border-radius: 2px;
+        background: var(--card-color);
+        transition: width 1s ease;
+    }
+
+    /* ── SECTION HEADER ── */
+    .section-head {
+        display: flex; align-items: center; justify-content: space-between;
+        margin-bottom: 20px;
+    }
+
+    .section-title {
+        font-size: 1rem; font-weight: 800; color: #0f172a;
+        display: flex; align-items: center; gap: 8px;
+    }
+
+    .section-title-dot {
+        width: 8px; height: 8px; border-radius: 50%;
+        background: #3b82f6;
+    }
+
+    /* ── CHART CARD ── */
+    .chart-card {
+        background: #fff; border-radius: 18px;
+        padding: 24px; border: 1px solid #e2e8f0;
+        height: 100%;
+    }
+
+    /* ── FILTER TABS ── */
+    .filter-tabs { display: flex; gap: 4px; background: #f1f5f9; border-radius: 10px; padding: 3px; }
+
+    .filter-tab {
+        padding: 6px 14px; border-radius: 8px;
+        border: none; background: transparent;
+        color: #64748b; font-size: 0.8rem; font-weight: 600;
+        cursor: pointer; transition: all 0.2s ease;
+    }
+
+    .filter-tab.active {
+        background: #fff;
+        color: #1e293b;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    .filter-tab:hover:not(.active) { color: #334155; }
+
+    /* ── QUICK ACTIONS ── */
+    .quick-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .quick-action-btn {
+        display: flex; align-items: center; gap: 8px;
+        padding: 10px 18px; border-radius: 12px;
+        border: 1.5px solid #e2e8f0; background: #fff;
+        color: #475569; font-weight: 600; font-size: 0.85rem;
+        transition: all 0.2s; cursor: pointer; text-decoration: none;
+    }
+
+    .quick-action-btn i { font-size: 1rem; }
+
+    .quick-action-btn:hover {
+        border-color: #3b82f6; color: #3b82f6;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(59,130,246,0.15);
+    }
+
+    /* ── TABLE CARD ── */
+    .table-card {
+        background: #fff; border-radius: 18px;
+        padding: 24px; border: 1px solid #e2e8f0;
+    }
+
+    .custom-table { font-size: 0.86rem; margin: 0; border-collapse: separate; border-spacing: 0; }
+
+    .custom-table thead th {
+        background: #f8fafc; font-weight: 700;
+        font-size: 0.71rem; text-transform: uppercase;
+        letter-spacing: 0.6px; color: #64748b;
+        padding: 11px 14px;
+        border-bottom: 2px solid #e2e8f0; border-top: none;
+        white-space: nowrap;
+    }
+
+    .custom-table td {
+        padding: 13px 14px; vertical-align: middle;
+        border-bottom: 1px solid #f1f5f9; color: #374151;
+    }
+
+    .custom-table tbody tr { transition: background 0.15s; }
+    .custom-table tbody tr:hover { background: #f8faff; }
+    .custom-table tbody tr:last-child td { border-bottom: none; }
+
+    .order-id-chip {
+        display: inline-block; background: #eff6ff; color: #2563eb;
+        font-weight: 700; font-size: 0.78rem;
+        padding: 3px 10px; border-radius: 6px; border: 1px solid #bfdbfe;
+    }
+
+    .customer-avatar {
+        width: 28px; height: 28px; border-radius: 50%;
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 0.68rem; color: #fff; font-weight: 700; flex-shrink: 0;
+    }
+
+    .badge-status {
+        padding: 3px 10px; border-radius: 20px;
+        font-size: 0.72rem; font-weight: 600; white-space: nowrap;
+        display: inline-block;
+    }
+
+    .badge-pending    { background: #fef3c7; color: #92400e; }
+    .badge-completed  { background: #dcfce7; color: #166534; }
+    .badge-processing { background: #dbeafe; color: #1e40af; }
+    .badge-cancelled  { background: #fee2e2; color: #991b1b; }
+    .badge-shipping   { background: #e0f2fe; color: #0369a1; }
+
+    .btn-view-all {
+        font-size: 0.78rem; font-weight: 600; color: #3b82f6;
+        border: 1.5px solid #bfdbfe; border-radius: 8px;
+        padding: 5px 14px; text-decoration: none;
+        transition: all 0.2s; background: #eff6ff;
+        display: inline-flex; align-items: center; gap: 5px;
+    }
+
+    .btn-view-all:hover { background: #3b82f6; color: #fff; border-color: #3b82f6; }
+
+    /* ── PRODUCT ROWS ── */
+    .product-row {
+        display: flex; align-items: center; gap: 12px;
+        padding: 10px 8px; border-radius: 10px;
+        transition: background 0.15s;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .product-row:last-child { border-bottom: none; }
+    .product-row:hover { background: #f8fafc; }
+
+    .product-thumb {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        flex-shrink: 0;
+        overflow: hidden;
+        border: 1px solid #e2e8f0;
+        background: #f8fafc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .product-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .product-info { flex: 1; min-width: 0; }
+    .product-name { font-weight: 700; font-size: 0.86rem; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .product-cat  { font-size: 0.73rem; color: #94a3b8; margin-top: 2px; }
+
+    .product-stat { text-align: right; flex-shrink: 0; }
+    .product-sold { font-weight: 700; font-size: 0.9rem; color: #1e293b; }
+    .product-revenue { font-size: 0.73rem; color: #10b981; font-weight: 600; margin-top: 2px; }
+
+    .rank-badge {
+        width: 26px; height: 26px; border-radius: 8px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 0.72rem; font-weight: 800; flex-shrink: 0;
+    }
+
+    .rank-1 { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #fff; }
+    .rank-2 { background: linear-gradient(135deg, #94a3b8, #64748b); color: #fff; }
+    .rank-3 { background: linear-gradient(135deg, #fb923c, #ea580c); color: #fff; }
+    .rank-other { background: #f1f5f9; color: #94a3b8; }
+
+    /* ── CATEGORY LEGEND ── */
+    .cat-legend-row {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 6px 0; border-bottom: 1px solid #f8fafc;
+    }
+
+    .cat-legend-row:last-child { border-bottom: none; }
+
+    .cat-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+
+    /* ── ANIMATIONS ── */
+    @@keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+</style>
+}
+
+<div class="dash-wrap">
+
+    <!-- WELCOME BAR -->
+    <div class="welcome-bar">
+        <div class="welcome-left">
+            <h2>Xin ch&#224;o, Qu&#7843;n tr&#7883; vi&#234;n! &#128075;</h2>
+            <p>H&#244;m nay c&#243; g&#236; m&#7899;i trong c&#7917;a h&#224;ng c&#7911;a b&#7841;n?</p>
+        </div>
+        <div class="welcome-date">
+            <i class="bi bi-calendar3"></i>
+            <span id="currentDate"></span>
+        </div>
+    </div>
+
+    <!-- STAT CARDS -->
+    <div class="row g-4 mb-4">
+        <div class="col-6 col-xl-3">
+            <div class="stat-card" style="--card-color:#3b82f6;">
+                <div class="stat-card-top">
+                    <div class="stat-icon" style="background:#dbeafe;color:#3b82f6;">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <span class="stat-trend @(Model.TyLeDoanhThu >= 0 ? "up" : "down")">
+                        <i class="bi bi-arrow-@(Model.TyLeDoanhThu >= 0 ? "up" : "down")-short"></i>
+                        @string.Format("{0:0.0}", Math.Abs(Model.TyLeDoanhThu))%
+                    </span>
+                </div>
+                <div class="stat-value">@string.Format("{0:N0}", Model.DoanhThuHomNay / 1000000)M</div>
+                <div class="stat-label">Doanh thu h&#244;m nay</div>
+                <div class="stat-bar"><div class="stat-bar-fill" style="width:72%"></div></div>
+            </div>
+        </div>
+        <div class="col-6 col-xl-3">
+            <div class="stat-card" style="--card-color:#10b981;">
+                <div class="stat-card-top">
+                    <div class="stat-icon" style="background:#dcfce7;color:#10b981;">
+                        <i class="bi bi-bag-check"></i>
+                    </div>
+                    <span class="stat-trend @(Model.TyLeDonHang >= 0 ? "up" : "down")">
+                        <i class="bi bi-arrow-@(Model.TyLeDonHang >= 0 ? "up" : "down")-short"></i>
+                        @string.Format("{0:0.0}", Math.Abs(Model.TyLeDonHang))%
+                    </span>
+                </div>
+                <div class="stat-value">@Model.DonHangMoi</div>
+                <div class="stat-label">&#272;&#417;n h&#224;ng m&#7899;i</div>
+                <div class="stat-bar"><div class="stat-bar-fill" style="width:45%"></div></div>
+            </div>
+        </div>
+        <div class="col-6 col-xl-3">
+            <div class="stat-card" style="--card-color:#f59e0b;">
+                <div class="stat-card-top">
+                    <div class="stat-icon" style="background:#fef3c7;color:#f59e0b;">
+                        <i class="bi bi-people"></i>
+                    </div>
+                    <span class="stat-trend @(Model.TyLeKhachHang >= 0 ? "up" : "down")">
+                        <i class="bi bi-arrow-@(Model.TyLeKhachHang >= 0 ? "up" : "down")-short"></i>
+                        @string.Format("{0:0.0}", Math.Abs(Model.TyLeKhachHang))%
+                    </span>
+                </div>
+                <div class="stat-value">@Model.KhachHangMoi</div>
+                <div class="stat-label">Kh&#225;ch h&#224;ng m&#7899;i</div>
+                <div class="stat-bar"><div class="stat-bar-fill" style="width:60%"></div></div>
+            </div>
+        </div>
+        <div class="col-6 col-xl-3">
+            <div class="stat-card" style="--card-color:#ef4444;">
+                <div class="stat-card-top">
+                    <div class="stat-icon" style="background:#fee2e2;color:#ef4444;">
+                        <i class="bi bi-fire"></i>
+                    </div>
+                    <span class="stat-trend @(Model.TyLeSanPham >= 0 ? "up" : "down")">
+                        <i class="bi bi-arrow-@(Model.TyLeSanPham >= 0 ? "up" : "down")-short"></i>
+                        @string.Format("{0:0.0}", Math.Abs(Model.TyLeSanPham))%
+                    </span>
+                </div>
+                <div class="stat-value">@string.Format("{0:N0}", Model.SanPhamBanChay)</div>
+                <div class="stat-label">S&#7843;n ph&#7849;m b&#225;n ch&#7841;y</div>
+                <div class="stat-bar"><div class="stat-bar-fill" style="width:88%"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK ACTIONS -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="chart-card">
+                <div class="section-head">
+                    <div class="section-title">
+                        <div class="section-title-dot" style="background:#f59e0b;"></div>
+                        <i class="bi bi-lightning-charge text-warning"></i> Thao t&#225;c nhanh
+                    </div>
+                </div>
+                <div class="quick-actions">
+                    <a asp-area="Admin" asp-controller="QLSanPham" asp-action="Create" class="quick-action-btn">
+                        <i class="bi bi-plus-circle text-primary"></i> Th&#234;m s&#7843;n ph&#7849;m
+                    </a>
+                    <a href="@Url.Action("Create", "Nguoidungs")" class="quick-action-btn">
+                        <i class="bi bi-person-plus text-success"></i> Th&#234;m kh&#225;ch h&#224;ng
+                    </a>
+                    <a href="@Url.Action("Index", "ChiTietBaoCao")" class="quick-action-btn">
+                        <i class="bi bi-file-earmark-bar-graph text-info"></i> Xu&#7845;t b&#225;o c&#225;o
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHARTS -->
+    <div class="row g-4 mb-4">
+        <div class="col-12 col-xl-8">
+            <div class="chart-card">
+                <div class="section-head" style="margin-bottom:8px;">
+                    <div>
+                        <div class="section-title">
+                            <div class="section-title-dot"></div>
+                            Bi&#7875;u &#273;&#7891; doanh thu
+                        </div>
+                        <div class="d-flex gap-3 mt-2">
+                            <div class="d-flex align-items-center gap-1">
+                                <div style="width:10px;height:10px;border-radius:3px;background:#3b82f6;"></div>
+                                <span style="font-size:0.76rem;color:#64748b;font-weight:600;">Doanh thu</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-1">
+                                <div style="width:10px;height:10px;border-radius:3px;background:#10b981;"></div>
+                                <span style="font-size:0.76rem;color:#64748b;font-weight:600;">&#272;&#417;n h&#224;ng</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-period="week">Tu&#7847;n</button>
+                        <button class="filter-tab" data-period="month">Th&#225;ng</button>
+                        <button class="filter-tab" data-period="year">N&#259;m</button>
+                    </div>
+                </div>
+                <canvas id="revenueChart" height="82"></canvas>
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+            <div class="chart-card">
+                <div class="section-head">
+                    <div class="section-title">
+                        <div class="section-title-dot" style="background:#8b5cf6;"></div>
+                        Ph&#226;n lo&#7841;i s&#7843;n ph&#7849;m
+                    </div>
+                </div>
+                <canvas id="categoryChart" height="200"></canvas>
+                <div class="mt-3">
+                    @{
+                        var total = Model.PhanLoaiSanPham.Values.Sum();
+                        var catColors = new[] { "#3b82f6","#10b981","#f59e0b","#ef4444","#8b5cf6","#ec4899" };
+                        int ci = 0;
+                        foreach (var item in Model.PhanLoaiSanPham)
+                        {
+                            var percent = total > 0 ? (item.Value * 100.0 / total) : 0;
+                            var col = catColors[ci % catColors.Length]; ci++;
+                            <div class="cat-legend-row">
+                                <div class="d-flex align-items-center gap-2">
+                                    <div class="cat-dot" style="background:@col;"></div>
+                                    <span style="font-size:0.8rem;color:#475569;">@item.Key</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-2">
+                                    <div style="width:60px;height:4px;background:#f1f5f9;border-radius:2px;overflow:hidden;">
+                                        <div style="width:@(percent)%;height:100%;background:@col;border-radius:2px;"></div>
+                                    </div>
+                                    <span style="font-size:0.8rem;font-weight:700;color:#1e293b;min-width:32px;text-align:right;">@string.Format("{0:0}%", percent)</span>
+                                </div>
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TABLES -->
+    <div class="row g-4">
+        <div class="col-12 col-xl-7">
+            <div class="table-card">
+                <div class="section-head">
+                    <div class="section-title">
+                        <div class="section-title-dot" style="background:#f59e0b;"></div>
+                        &#272;&#417;n h&#224;ng g&#7847;n &#273;&#226;y
+                    </div>
+                    <a href="@Url.Action("Index", "Donhangs")" class="btn-view-all">
+                        Xem t&#7845;t c&#7843; <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="table-responsive">
+                    <table class="table custom-table mb-0">
+                        <thead>
+                            <tr>
+                                <th>M&#227; &#273;&#417;n</th>
+                                <th>Kh&#225;ch h&#224;ng</th>
+                                <th>T&#7893;ng ti&#7873;n</th>
+                                <th>Tr&#7841;ng th&#225;i</th>
+                                <th>Th&#7901;i gian</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var dh in Model.DonHangGanDay)
+                            {
+                                var badgeClass = dh.TrangThai switch
+                                {
+                                    "Hoàn thành"     => "badge-completed",
+                                    "Đang xử lý"     => "badge-processing",
+                                    "Chờ xác nhận"   => "badge-pending",
+                                    "Đã hủy"         => "badge-cancelled",
+                                    "Đang giao hàng" => "badge-shipping",
+                                    _                => "badge-pending"
+                                };
+                                <tr>
+                                    <td><span class="order-id-chip">@dh.MaDonHang</span></td>
+                                    <td>
+                                        <div class="d-flex align-items-center gap-2">
+                                            <div class="customer-avatar">
+                                                @(dh.TenKhachHang?.Length > 0 ? dh.TenKhachHang[0].ToString().ToUpper() : "?")
+                                            </div>
+                                            <span style="font-weight:500;">@dh.TenKhachHang</span>
+                                        </div>
+                                    </td>
+                                    <td><strong>@($"{dh.TongTien:N0} đ")</strong></td>
+                                    <td><span class="badge-status @badgeClass">@dh.TrangThai</span></td>
+                                    <td style="color:#94a3b8;font-size:0.8rem;">@dh.ThoiGian</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-5">
+            <div class="table-card">
+                <div class="section-head">
+                    <div class="section-title">
+                        <div class="section-title-dot" style="background:#ef4444;"></div>
+                        S&#7843;n ph&#7849;m b&#225;n ch&#7841;y
+                    </div>
+                    <a href="@Url.Action("Index", "Sanphams")" class="btn-view-all">
+                        Xem t&#7845;t c&#7843; <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+                <div>
+                    @{ int rank = 1; }
+                    @foreach (var sp in Model.SanPhamBanChayList)
+                    {
+                        var rankClass = rank == 1 ? "rank-1" : rank == 2 ? "rank-2" : rank == 3 ? "rank-3" : "rank-other";
+                        <div class="product-row">
+                            <div class="rank-badge @rankClass">@rank</div>
+                            <div class="product-thumb" style="background:@(string.IsNullOrWhiteSpace(sp.AnhSanPham) ? sp.MauGradient : "#f8fafc");">
+                                <img src="@(string.IsNullOrWhiteSpace(sp.AnhSanPham) ? Url.Content("~/Images/no-image.png") : Url.Content("~/Images/sanpham/" + sp.AnhSanPham.Trim()))"
+                                     alt="@sp.TenSp"
+                                     onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';" />
+                            </div>
+                            <div class="product-info">
+                                <div class="product-name">@sp.TenSp</div>
+                                <div class="product-cat">@sp.TenDanhMuc</div>
+                            </div>
+                            <div class="product-stat">
+                                <div class="product-sold">@sp.SoLuongBan <span style="font-size:0.68rem;color:#94a3b8;">&#273;&#227; b&#225;n</span></div>
+                                <div class="product-revenue">@($"{sp.DoanhThu / 1000000m:N1}M đ")</div>
+                            </div>
+                        </div>
+                        rank++;
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+(function () {
+    'use strict';
+
+    const dashboardData = {
+        labels: @Html.Raw(Json.Serialize(Model.BieuDoNhan)),
+        revenue: @Html.Raw(Json.Serialize(Model.BieuDoDoanhThu)),
+        orders: @Html.Raw(Json.Serialize(Model.BieuDoDonHang)),
+        categoryLabels: @Html.Raw(Json.Serialize(Model.PhanLoaiSanPham.Keys.ToList())),
+        categoryData: @Html.Raw(Json.Serialize(Model.PhanLoaiSanPham.Values.ToList())),
+        apiUrl: '@Url.Action("GetRevenueData", "BangDieuKhien", new { area = "Admin" })'
+    };
+
+    let revenueChart = null;
+
+    document.addEventListener('DOMContentLoaded', function () {
+        setDate();
+        initRevenueChart();
+        initCategoryChart();
+        initFilterTabs();
+        animateStatBars();
+    });
+
+    function setDate() {
+        const el = document.getElementById('currentDate');
+        if (!el) return;
+        const d = new Date();
+        const days = ['Ch\u1ee7 nh\u1eadt','Th\u1ee9 hai','Th\u1ee9 ba','Th\u1ee9 t\u01b0','Th\u1ee9 n\u0103m','Th\u1ee9 s\u00e1u','Th\u1ee9 b\u1ea3y'];
+        el.textContent = days[d.getDay()] + ', ' + d.getDate() + '/' + (d.getMonth()+1) + '/' + d.getFullYear();
+    }
+
+    function animateStatBars() {
+        document.querySelectorAll('.stat-bar-fill').forEach(function(bar) {
+            const w = bar.style.width;
+            bar.style.width = '0';
+            setTimeout(function() { bar.style.width = w; }, 300);
+        });
+    }
+
+    function initRevenueChart() {
+        const ctx = document.getElementById('revenueChart');
+        if (!ctx) return;
+
+        revenueChart = new Chart(ctx.getContext('2d'), {
+            type: 'line',
+            data: {
+                labels: dashboardData.labels,
+                datasets: [{
+                    label: 'Doanh thu',
+                    data: dashboardData.revenue,
+                    borderColor: '#3b82f6',
+                    backgroundColor: 'rgba(59,130,246,0.08)',
+                    tension: 0.4, fill: true,
+                    pointRadius: 4, pointHoverRadius: 7,
+                    pointBackgroundColor: '#3b82f6',
+                    pointBorderColor: '#fff', pointBorderWidth: 2,
+                    borderWidth: 2.5
+                }, {
+                    label: 'Don hang',
+                    data: dashboardData.orders,
+                    borderColor: '#10b981',
+                    backgroundColor: 'rgba(16,185,129,0.06)',
+                    tension: 0.4, fill: true,
+                    pointRadius: 4, pointHoverRadius: 7,
+                    pointBackgroundColor: '#10b981',
+                    pointBorderColor: '#fff', pointBorderWidth: 2,
+                    borderWidth: 2.5
+                }]
+            },
+            options: {
+                responsive: true, maintainAspectRatio: true,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        backgroundColor: 'rgba(15,23,42,0.95)',
+                        padding: 14, cornerRadius: 12,
+                        titleFont: { size: 12, weight: '700' },
+                        bodyFont: { size: 12 },
+                        displayColors: true,
+                        callbacks: {
+                            label: function(c) {
+                                if (c.datasetIndex === 0) return ' Doanh thu: ' + c.parsed.y.toFixed(1) + 'M';
+                                return ' Don hang: ' + c.parsed.y;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(241,245,249,0.8)' },
+                        border: { display: false },
+                        ticks: { callback: v => v + 'M', font: { size: 11 }, color: '#94a3b8' }
+                    },
+                    x: {
+                        grid: { display: false },
+                        border: { display: false },
+                        ticks: { font: { size: 11, weight: '600' }, color: '#64748b' }
+                    }
+                }
+            }
+        });
+    }
+
+    function initCategoryChart() {
+        const ctx = document.getElementById('categoryChart');
+        if (!ctx) return;
+
+        new Chart(ctx.getContext('2d'), {
+            type: 'doughnut',
+            data: {
+                labels: dashboardData.categoryLabels,
+                datasets: [{
+                    data: dashboardData.categoryData,
+                    backgroundColor: ['#3b82f6','#10b981','#f59e0b','#ef4444','#8b5cf6','#ec4899'],
+                    borderWidth: 4, borderColor: '#fff', hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true, maintainAspectRatio: true,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        backgroundColor: 'rgba(15,23,42,0.95)',
+                        padding: 12, cornerRadius: 10,
+                        callbacks: {
+                            label: function(c) {
+                                const total = c.dataset.data.reduce((a,b)=>a+b,0);
+                                return ' ' + c.label + ': ' + ((c.parsed/total)*100).toFixed(0) + '%';
+                            }
+                        }
+                    }
+                },
+                cutout: '70%'
+            }
+        });
+    }
+
+    function initFilterTabs() {
+        document.querySelectorAll('.filter-tab').forEach(function(tab) {
+            tab.addEventListener('click', async function() {
+                const period = this.getAttribute('data-period');
+                document.querySelectorAll('.filter-tab').forEach(function(t) { t.classList.remove('active'); });
+                this.classList.add('active');
+                try {
+                    const res = await fetch(dashboardData.apiUrl + '?period=' + period);
+                    if (!res.ok) throw new Error('err');
+                    const data = await res.json();
+                    revenueChart.data.labels = data.labels;
+                    revenueChart.data.datasets[0].data = data.revenue;
+                    revenueChart.data.datasets[1].data = data.orders;
+                    revenueChart.update('active');
+                } catch(e) { console.error(e); }
+            });
+        });
+    }
+})();
+</script>
+}

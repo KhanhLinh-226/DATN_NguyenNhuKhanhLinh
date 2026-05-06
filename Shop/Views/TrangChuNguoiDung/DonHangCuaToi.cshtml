@@ -1,0 +1,64 @@
+@model Shop.Models.DonHangNguoiDungListViewModel
+@{
+    ViewData["Title"] = "Đơn hàng của tôi";
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+}
+
+<div class="container py-4" style="margin-top:90px;">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="mb-0">Đơn hàng của tôi</h3>
+        <a class="btn btn-outline-secondary" href="/TrangChuNguoiDung">Quay lại trang cá nhân</a>
+    </div>
+
+    @if (Model.DonHangs.Any())
+    {
+        <div class="card shadow-sm">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0 align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Mã đơn</th>
+                            <th>Ngày đặt</th>
+                            <th>Thanh toán</th>
+                            <th>Tổng tiền</th>
+                            <th>Trạng thái</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var dh in Model.DonHangs)
+                        {
+                            var badgeClass = dh.TrangThai switch
+                            {
+                                "Hoàn thành" => "bg-success",
+                                "Đã giao" => "bg-success",
+                                "Đã hủy" => "bg-danger",
+                                "Đã thanh toán" => "bg-primary",
+                                _ => "bg-warning text-dark"
+                            };
+
+                            <tr>
+                                <td class="fw-semibold">@dh.MaDonHang</td>
+                                <td>@(dh.NgayDatHang?.ToString("dd/MM/yyyy HH:mm") ?? "-")</td>
+                                <td>@dh.PhuongThucThanhToan</td>
+                                <td class="text-danger fw-semibold">@dh.TongTien.ToString("N0") đ</td>
+                                <td><span class="badge @badgeClass">@dh.TrangThai</span></td>
+                                <td class="text-end">
+                                    <a class="btn btn-sm btn-outline-info" href="/TrangChuNguoiDung/ChiTietDonHang/@dh.MaDonHang">Xem chi tiết</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="card shadow-sm">
+            <div class="card-body text-center py-5 text-muted">
+                Bạn chưa có đơn hàng nào.
+            </div>
+        </div>
+    }
+</div>

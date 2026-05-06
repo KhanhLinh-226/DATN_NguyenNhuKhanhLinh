@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] WATCHSTORE VN</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/TrangChu.css" asp-append-version="true" />
+    <style>
+        .navbar-icons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+            .navbar-icons a {
+                color: white;
+                text-decoration: none;
+                font-size: 18px;
+                position: relative;
+            }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #f1c40f;
+            color: #000;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .user-dropdown-toggle {
+            color: white !important;
+            text-decoration: none !important;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+            .user-dropdown-toggle::after {
+                display: none;
+            }
+
+        .user-avatar-circle {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.25);
+            border: 2px solid rgba(255,255,255,0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* ── DROPDOWN MENU: nền TRẮNG giống ảnh 2 ── */
+        .navbar .dropdown-menu,
+        .dropdown-menu {
+            border-radius: 12px !important;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.18) !important;
+            border: 1px solid #e0e0e0 !important;
+            min-width: 220px !important;
+            padding: 6px !important;
+            background: #ffffff !important;
+        }
+
+        /* Header thông tin user trong dropdown */
+        .dropdown-user-header {
+            padding: 10px 12px 8px;
+            border-bottom: 1px solid #f0f0f0;
+            margin-bottom: 4px;
+        }
+
+            .dropdown-user-header .user-greeting {
+                font-size: 11px;
+                color: #888;
+                margin-bottom: 2px;
+            }
+
+            .dropdown-user-header .user-fullname {
+                font-size: 14px;
+                font-weight: 700;
+                color: #222;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+        /* ── DROPDOWN ITEM: chữ TỐI ── */
+        .navbar .dropdown-menu .dropdown-item,
+        .navbar .dropdown-menu a.dropdown-item,
+        .dropdown-menu .dropdown-item,
+        .dropdown-menu a.dropdown-item {
+            border-radius: 8px !important;
+            padding: 9px 12px !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+            color: #333333 !important;
+            background-color: transparent !important;
+            display: flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            transition: font-size 0.15s ease, background 0.15s ease !important;
+            text-shadow: none !important;
+            opacity: 1 !important;
+            text-decoration: none !important;
+        }
+
+        /* ── HOVER ── */
+        .navbar .dropdown-menu .dropdown-item:hover,
+        .navbar .dropdown-menu a.dropdown-item:hover,
+        .dropdown-menu .dropdown-item:hover,
+        .dropdown-menu a.dropdown-item:hover {
+            background: #f0fafa !important;
+            color: #00bcd4 !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+        }
+
+        /* Icon wrapper trong dropdown */
+        .dd-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 13px;
+        }
+
+        .dd-icon-blue   { background: #e0f7fa; color: #00bcd4; }
+        .dd-icon-yellow { background: #fff8e1; color: #f59e0b; }
+        .dd-icon-red    { background: #fce4ec; color: #e53935; }
+
+        /* ── NÚT ĐĂNG XUẤT ── */
+        .btn-dangxuat {
+            width: 100%;
+            background: transparent !important;
+            border: none !important;
+            border-radius: 8px !important;
+            padding: 9px 12px !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+            color: #333333 !important;
+            display: flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            cursor: pointer !important;
+            transition: font-size 0.15s ease, background 0.15s ease !important;
+            text-align: left !important;
+            opacity: 1 !important;
+            text-shadow: none !important;
+        }
+
+            .btn-dangxuat:hover {
+                background: #fce4ec !important;
+                color: #e53935 !important;
+                font-size: 14px !important;
+                font-weight: 600 !important;
+            }
+
+        .dropdown-divider {
+            border-color: #f0f0f0 !important;
+            margin: 4px 0 !important;
+        }
+    </style>
+</head>
+<body>
+
+    @* ---------------------------MENU----------------------------------- *@
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top" style="background-color: #00bcd4 !important; border-bottom: 3px solid #0097a7 !important;">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center text-white fw-bold" href="/" style="font-size: 24px; text-decoration: none;">
+                    <i class="fas fa-clock me-2" style="font-size: 28px; color: #fff;"></i>
+                    WATCHSTORE VN
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/Home"><i class="fas fa-home me-1"></i> Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/SanPham"><i class="fas fa-th-large me-1"></i> Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/GioiThieu"><i class="fas fa-info-circle me-1"></i> Giới thiệu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/HuongDan"><i class="fas fa-book-open me-1"></i> Hướng dẫn</a>
+                        </li>
+                    </ul>
+
+                    <div class="navbar-icons">
+                        <a href="#"><i class="fas fa-search"></i></a>
+
+                        @{
+                            var roleValue = User?.Claims.FirstOrDefault(c => c.Type == System.Security.Claims.ClaimTypes.Role)?.Value ?? string.Empty;
+                            var normalizedRole = roleValue
+                                .Trim()
+                                .ToLowerInvariant()
+                                .Replace(" ", string.Empty)
+                                .Replace("_", string.Empty);
+                            var isAdminRole = normalizedRole.Contains("admin")
+                                           || normalizedRole.Contains("quantri");
+                        }
+
+                        @if (User?.Identity?.IsAuthenticated == true && !isAdminRole)
+                        {
+                            <div class="dropdown">
+                                <a href="#"
+                                   class="user-dropdown-toggle dropdown-toggle"
+                                   role="button"
+                                   data-bs-toggle="dropdown"
+                                   aria-expanded="false">
+                                    <div class="user-avatar-circle">
+                                        @(User.Identity.Name?.Length > 0 ? User.Identity.Name[0].ToString().ToUpper() : "U")
+                                    </div>
+                                    <span class="d-none d-lg-inline" style="color:#ffffff !important;">@User.Identity.Name</span>
+                                    <i class="fas fa-chevron-down" style="font-size:11px; opacity:0.8; color:#ffffff !important;"></i>
+                                </a>
+
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li>
+                                        <div class="dropdown-user-header">
+                                            <div class="user-greeting">Xin chào,</div>
+                                            <div class="user-fullname">@User.Identity.Name</div>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/TaiKhoan/Index">
+                                            <span class="dd-icon dd-icon-blue">
+                                                <i class="fas fa-id-card"></i>
+                                            </span>
+                                            Hồ sơ cá nhân
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/TrangChuNguoiDung">
+                                            <span class="dd-icon dd-icon-blue"><i class="fas fa-user"></i></span>
+                                            Tài khoản của tôi
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="/TrangChuNguoiDung/DonHangCuaToi">
+                                            <span class="dd-icon dd-icon-yellow"><i class="fas fa-box"></i></span>
+                                            Đơn hàng của tôi
+                                        </a>
+                                    </li>
+
+                                    <li><hr class="dropdown-divider my-1"></li>
+
+                                    <li>
+                                        <form asp-controller="DangNhap" asp-action="DangXuat" method="post" style="margin:0;">
+                                            @Html.AntiForgeryToken()
+                                            <button type="submit" class="btn-dangxuat">
+                                                <span class="dd-icon dd-icon-red"><i class="fas fa-sign-out-alt"></i></span>
+                                                Đăng xuất
+                                            </button>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </div>
+                        }
+                        else
+                        {
+                            <a href="/DangNhap" title="Đăng nhập">
+                                <i class="fas fa-user"></i>
+                            </a>
+                        }
+
+                        <a href="/GioHang" class="position-relative" title="Giỏ hàng">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-badge" id="cartBadge">@(ViewBag.CartCount ?? 0)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="pb-3">
+        @RenderBody()
+    </main>
+
+    @* ---------------------PHẦN FOOTER-------------------------------- *@
+    <footer style="background-color: #00bcd4 !important; border-top: 2px solid #0097a7 !important;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Về Chúng Tôi</h4>
+                    <ul>
+                        <li><a href="/GioiThieu">Giới thiệu</a></li>
+                        <li><a href="#">Tuyển dụng</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Chính Sách</h4>
+                    <ul>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Hỗ Trợ</h4>
+                    <ul>
+                        <li><a href="/HuongDan">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                        <li><a href="#">Hướng dẫn thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kết Nối Với Chúng Tôi</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2026 © Shop Đồng Hồ Chính Hãng</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js"></script>
+
+    <script>
+        // Đồng bộ số lượng giỏ hàng trên toàn bộ trang dùng _Layout
+        $(document).ready(function () {
+            $.ajax({
+                url: '/GioHang/GetCartCount',
+                type: 'GET',
+                success: function (r) {
+                    var count = r.count || 0;
+                    $('#cartBadge').text(count);
+                    count > 0 ? $('#cartBadge').show() : $('#cartBadge').hide();
+                }
+            });
+        });
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

@@ -1,0 +1,495 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Đại Lý Chính Hãng";
+}
+
+<style>
+    :root {
+        --pink: #00bcd4;
+        --dark-pink: #0097a7;
+        --navy: #2c3e50;
+        --cream: #fdfaf3;
+        --gray-text: #5a6a7a;
+    }
+
+    body {
+        background: linear-gradient(180deg, #f8f0f5 0%, #fdfaf3 100%);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* ── HERO ── */
+    .daly-hero {
+        background: linear-gradient(135deg, #00838f 0%, #00bcd4 60%, #0097a7 100%);
+        color: white;
+        padding: 80px 0 60px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 60px;
+    }
+
+        .daly-hero::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255,105,180,0.15);
+            border-radius: 50%;
+        }
+
+        .daly-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            left: -40px;
+            width: 250px;
+            height: 250px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+
+        .daly-hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .daly-hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+    .hero-badge {
+        display: inline-block;
+        background: rgba(0,188,212,0.3);
+        border: 1px solid rgba(0,188,212,0.5);
+        color: #b2ebf2;
+        padding: 6px 20px;
+        border-radius: 30px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    /* ── INTRO BLOCK ── */
+    .intro-block {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+        margin-bottom: 50px;
+        border-left: 6px solid var(--pink);
+    }
+
+        .intro-block p {
+            color: var(--gray-text);
+            line-height: 1.9;
+            font-size: 1.02rem;
+            margin-bottom: 12px;
+        }
+
+            .intro-block p:last-child {
+                margin-bottom: 0;
+            }
+
+    /* ── SECTION TITLE ── */
+    .section-heading {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+        .section-heading h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--navy);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+            .section-heading h2 i {
+                color: var(--pink);
+            }
+
+        .section-heading .underline {
+            width: 60px;
+            height: 4px;
+            background: var(--pink);
+            border-radius: 2px;
+            margin: 10px auto 0;
+        }
+
+    /* ── BRAND CARDS ── */
+    .brand-card {
+        background: white;
+        border-radius: 20px;
+        padding: 32px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        margin-bottom: 28px;
+        transition: all 0.3s ease;
+        border-top: 4px solid var(--pink);
+        position: relative;
+        overflow: hidden;
+    }
+
+        .brand-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(255,105,180,0.08), transparent);
+            border-radius: 0 20px 0 80px;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 40px rgba(255,105,180,0.15);
+        }
+
+    .brand-card-header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 16px;
+    }
+
+    .brand-star {
+        width: 44px;
+        height: 44px;
+        background: linear-gradient(135deg, var(--pink), var(--dark-pink));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        box-shadow: 0 4px 12px rgba(255,105,180,0.4);
+    }
+
+    .brand-card-header h3 {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--navy);
+        margin: 0;
+    }
+
+    .brand-card p {
+        color: var(--gray-text);
+        line-height: 1.8;
+        margin-bottom: 16px;
+        font-size: 0.97rem;
+    }
+
+    .brand-tag {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--pink), var(--dark-pink));
+        color: white;
+        padding: 6px 18px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+        .brand-tag:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(194,24,91,0.4);
+            color: white;
+        }
+
+    /* ── ACHIEVEMENTS ── */
+    .achievement-section {
+        background: linear-gradient(135deg, var(--navy) 0%, #3d5166 100%);
+        border-radius: 24px;
+        padding: 50px 40px;
+        color: white;
+        margin-bottom: 50px;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .achievement-section::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: rgba(255,105,180,0.1);
+            border-radius: 50%;
+        }
+
+        .achievement-section .section-heading h2 {
+            color: white;
+        }
+
+            .achievement-section .section-heading h2 i {
+                color: #f1c40f;
+            }
+
+        .achievement-section .underline {
+            background: var(--pink);
+        }
+
+    .timeline {
+        position: relative;
+        padding-left: 30px;
+    }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--pink), transparent);
+        }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 28px;
+        padding-left: 20px;
+    }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            background: var(--pink);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px rgba(255,105,180,0.3);
+        }
+
+    .timeline-year {
+        display: inline-block;
+        background: var(--pink);
+        color: white;
+        padding: 3px 14px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .timeline-item p {
+        color: rgba(255,255,255,0.85);
+        line-height: 1.7;
+        font-size: 0.97rem;
+        margin: 0;
+    }
+
+    /* ── STATS ── */
+    .stats-row {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .stat-card {
+        background: white;
+        border-radius: 16px;
+        padding: 28px 20px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        border-bottom: 4px solid var(--pink);
+        transition: transform 0.3s ease;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .stat-number {
+        font-size: 2.2rem;
+        font-weight: 800;
+        color: var(--pink);
+        line-height: 1;
+        margin-bottom: 6px;
+    }
+
+    .stat-label {
+        color: var(--gray-text);
+        font-size: 0.88rem;
+        font-weight: 600;
+    }
+
+    /* ── BACK BUTTON ── */
+    .btn-pink-custom {
+        background-color: var(--pink) !important;
+        color: #fff !important;
+        border: none !important;
+        border-radius: 30px !important;
+        padding: 12px 30px !important;
+        font-weight: 700 !important;
+        box-shadow: 0 4px 12px rgba(255,105,180,0.35) !important;
+        transition: all 0.3s ease !important;
+        text-decoration: none !important;
+        display: inline-block;
+    }
+
+        .btn-pink-custom:hover {
+            background-color: #f1c40f !important;
+            box-shadow: 0 6px 20px rgba(241,196,15,0.5) !important;
+            color: white !important;
+        }
+
+    @@media (max-width: 768px) {
+        .daly-hero h1 {
+            font-size: 1.8rem;
+        }
+
+        .stats-row {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .intro-block {
+            padding: 24px;
+        }
+
+        .achievement-section {
+            padding: 30px 20px;
+        }
+    }
+</style>
+
+<div class="container" style="max-width: 900px; padding-top: 40px; padding-bottom: 60px;">
+
+    <!-- HERO -->
+    <div class="daly-hero rounded-4 mb-5">
+        <div class="hero-badge">✦ Chứng Nhận Chính Hãng</div>
+        <h1>Đại Lý Chính Hãng<br>WATCHSTORE VN</h1>
+        <p>Gần 20 năm uy tín – Hệ thống phân phối đồng hồ chính hãng hàng đầu Việt Nam</p>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-row">
+        <div class="stat-card">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">Năm Hoạt Động</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">11</div>
+            <div class="stat-label">Cửa Hàng</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Thương Hiệu Lớn</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Chính Hãng</div>
+        </div>
+    </div>
+
+    <!-- INTRO -->
+    <div class="intro-block">
+        <p>Với gần 20 năm hình thành và phát triển, <strong>SHOPDONGHO.com</strong> là một trong những đơn vị phân phối đồng hồ chính hãng uy tín hàng đầu tại Việt Nam. Chúng tôi mang đến đa dạng mẫu đồng hồ thời trang từ các thương hiệu nổi tiếng trên thế giới, đáp ứng mọi phong cách và nhu cầu của khách hàng.</p>
+        <p>WATCHSTORE VN cam kết chỉ phân phối sản phẩm chính hãng, là đại lý được ủy quyền theo tiêu chuẩn toàn cầu. Với dịch vụ chăm sóc khách hàng tận tâm, chế độ bảo hành đầy đủ và minh bạch, chúng tôi luôn nỗ lực để trở thành địa chỉ mua sắm đồng hồ đáng tin cậy nhất.</p>
+    </div>
+
+    <!-- BRAND CERTIFICATIONS -->
+    <div class="section-heading">
+        <h2><i class="fas fa-certificate"></i> Chứng Nhận Đại Lý</h2>
+        <div class="underline"></div>
+    </div>
+
+    <div class="brand-card">
+        <div class="brand-card-header">
+            <div class="brand-star"><i class="fas fa-star"></i></div>
+            <h3>Chứng nhận đại lý đồng hồ Casio chính hãng</h3>
+        </div>
+        <p>WATCHSTORE VN là đại lý phân phối chính thức của Casio tại Việt Nam, được chứng nhận bởi <strong>Công ty Cổ phần Anh Khuê Watch</strong> – nhà phân phối độc quyền Casio tại Việt Nam. Khách hàng có thể xác thực thông tin qua website chính thức của Casio.</p>
+        <a href="/Sanpham?category=casio" class="brand-tag">🕐 ĐỒNG HỒ CASIO</a>
+    </div>
+
+    <div class="brand-card">
+        <div class="brand-card-header">
+            <div class="brand-star"><i class="fas fa-star"></i></div>
+            <h3>Chứng nhận đại lý đồng hồ Seiko chính hãng</h3>
+        </div>
+        <p>WATCHSTORE VN là đối tác lâu năm của <strong>Công ty Cổ phần Lưu Hưng Phát</strong> – nhà phân phối chính thức Seiko tại Việt Nam. Giấy chứng nhận đại lý Seiko chính hãng được cấp trực tiếp cho WATCHSTORE VN</p>
+        <a href="/Sanpham?category=seiko" class="brand-tag">🕐 ĐỒNG HỒ SEIKO</a>
+    </div>
+
+    <div class="brand-card">
+        <div class="brand-card-header">
+            <div class="brand-star"><i class="fas fa-star"></i></div>
+            <h3>Chứng nhận đại lý đồng hồ Citizen chính hãng</h3>
+        </div>
+        <p>Khách hàng có thể kiểm tra danh sách đại lý Citizen toàn cầu tại Citizen Global. Khi chọn khu vực "Vietnam", WATCHSTORE VN sẽ hiển thị trong hệ thống phân phối chính hãng, được xác thực bởi <strong>Công ty TNHH Xuất Nhập Khẩu Interwyse</strong>.</p>
+        <a href="/Sanpham?category=citizen" class="brand-tag">🕐 ĐỒNG HỒ CITIZEN</a>
+    </div>
+
+    <div class="brand-card">
+        <div class="brand-card-header">
+            <div class="brand-star"><i class="fas fa-star"></i></div>
+            <h3>Chứng nhận đại lý đồng hồ Orient chính hãng</h3>
+        </div>
+        <p>WATCHSTORE VN là đại lý được ủy quyền phân phối đồng hồ Orient tại Việt Nam, chứng nhận bởi <strong>Công ty Tân Hải Minh</strong>. Thông tin có thể được xác minh tại website chính thức Orient Watch.</p>
+        <a href="/Sanpham?category=orient" class="brand-tag">🕐 ĐỒNG HỒ ORIENT</a>
+    </div>
+
+    <div class="brand-card">
+        <div class="brand-card-header">
+            <div class="brand-star"><i class="fas fa-star"></i></div>
+            <h3>Chứng nhận đại lý Ogival, Olympia Star, Olym Pianus, Rhythm</h3>
+        </div>
+        <p>WATCHSTORE VN được cấp chứng nhận đại lý chính hãng cho các thương hiệu <strong>Ogival, Olympia Star, Olym Pianus, Rhythm</strong> bởi Công ty TNHH Trường Hoan. Khách hàng có thể kiểm tra tại website chính thức của hãng Olympia Star.</p>
+        <a href="/Sanpham?category=olympia" class="brand-tag">🕐 XEM SẢN PHẨM</a>
+    </div>
+
+    <!-- ACHIEVEMENTS -->
+    <div class="achievement-section mt-5">
+        <div class="section-heading">
+            <h2><i class="fas fa-trophy"></i> Thành Tích Nổi Bật</h2>
+            <div class="underline"></div>
+        </div>
+        <p style="color:rgba(255,255,255,0.8); text-align:center; margin-bottom:30px;">
+            Từ năm 2004 đến nay, WATCHSTORE VN đã khẳng định vị thế là hệ thống bán lẻ đồng hồ chính hãng lớn và uy tín nhất miền Nam.
+        </p>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">2012 – 2014</div>
+                <p>3 năm liên tiếp đạt giải <strong>"Đại lý Xuất Sắc Nhất Việt Nam"</strong> do Công ty TNHH An Khánh trao tặng (phân phối Casio).</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2015</div>
+                <p>Vinh dự lọt <strong>"Top 5 Đại Lý Xuất Sắc Toàn Quốc"</strong> do Công ty TNHH An Khánh trao tặng.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2017</div>
+                <p>Đạt giải <strong>"Đại Lý Xuất Sắc Nhất Năm"</strong> do Công ty Tân Hải Minh (Orient) trao tặng.</p>
+            </div>
+            <div class="timeline-item" style="margin-bottom:0;">
+                <div class="timeline-year">2018</div>
+                <p>Lọt <strong>"Top 10 Đại Lý Xuất Sắc Toàn Quốc"</strong> do Công ty TNHH An Khánh trao tặng.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- BACK -->
+    <div class="text-center mt-5">
+        <a href="/GioiThieu" class="btn-pink-custom">
+            <i class="fas fa-arrow-left me-2"></i> Quay lại Giới Thiệu
+        </a>
+    </div>
+
+</div>

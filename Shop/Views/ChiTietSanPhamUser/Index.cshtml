@@ -1,0 +1,286 @@
+﻿@model Shop.Models.Sanpham
+@{
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+    ViewData["Title"] = Model.TenSp;
+    var danhMucList = ViewBag.DanhMucList as List<Shop.Models.Danhmuc> ?? new List<Shop.Models.Danhmuc>();
+
+    var mainImg = Model.Anhsanphams.FirstOrDefault()?.DuongDanAnh;
+    var mainImgPath = !string.IsNullOrEmpty(mainImg)
+        ? Url.Content("~/Images/sanpham/" + mainImg.Trim())
+        : Url.Content("~/Images/no-image.png");
+
+    var bt = Model.Bienthesanphams?
+        .OrderByDescending(x => x.SoLuongTon > 0)
+        .ThenBy(x => x.MaBienThe)
+        .FirstOrDefault();
+}
+
+<div class="container my-5">
+    <div class="row bg-white p-4 shadow-sm rounded">
+        <div class="col-md-6 mb-4">
+            <div class="main-image-container border rounded mb-3 d-flex align-items-center justify-content-center bg-light">
+                <img src="@mainImgPath"
+                     id="mainImg"
+                     class="img-fluid w-100 object-fit-contain"
+                     alt="@Model.TenSp"
+                     onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';">
+            </div>
+
+            <div class="d-flex gap-2 overflow-auto thumb-bar pb-2">
+                @if (Model.Anhsanphams != null && Model.Anhsanphams.Any())
+                {
+                    @foreach (var img in Model.Anhsanphams)
+                    {
+                        var imgPath = !string.IsNullOrWhiteSpace(img.DuongDanAnh)
+                            ? Url.Content("~/Images/sanpham/" + img.DuongDanAnh.Trim())
+                            : Url.Content("~/Images/no-image.png");
+
+                        <img src="@imgPath"
+                             class="img-thumbnail"
+                             style="width:100px; height:100px; object-fit:cover; cursor:pointer"
+                             alt="@Model.TenSp"
+                             onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';"
+                             onclick="document.getElementById('mainImg').src='@imgPath'">
+                    }
+                }
+                else
+                {
+                    <img src="@Url.Content("~/Images/no-image.png")"
+                         class="img-thumbnail"
+                         style="width:100px; height:100px; object-fit:cover;"
+                         alt="Không có ảnh">
+                }
+            </div>
+        </div>
+
+        <div class="col-md-6 ps-md-5">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item">
+                        <a href="/SanPham" class="text-decoration-none">Sản phẩm</a>
+                    </li>
+                    <li class="breadcrumb-item active">@Model.MaDanhMucNavigation?.TenDanhMuc</li>
+                </ol>
+            </nav>
+
+            <h2 class="fw-bold">@Model.TenSp</h2>
+
+            <div class="mb-3">
+                <p class="mb-1 text-muted">
+                    Thương hiệu:
+                    <strong class="text-dark">@Model.MaThuongHieuNavigation?.TenThuongHieu</strong>
+                </p>
+                <p class="mb-1 text-muted">
+                    Danh mục:
+                    <strong class="text-dark">@Model.MaDanhMucNavigation?.TenDanhMuc</strong>
+                </p>
+                <p class="text-muted small">Mã SP: @Model.MaSp</p>
+            </div>
+
+            <hr />
+
+            @if (danhMucList.Any())
+            {
+                <div class="mb-3">
+                    <h6 class="fw-bold mb-2">Tất cả danh mục:</h6>
+                    <div class="d-flex flex-wrap gap-2">
+                        @foreach (var dm in danhMucList)
+                        {
+                            var isCurrentDanhMuc = dm.MaDanhMuc == Model.MaDanhMuc;
+                            var css = isCurrentDanhMuc ? "btn btn-sm btn-info text-white" : "btn btn-sm btn-outline-secondary";
+                            <a href="/SanPhamNguoiDung?danhmuc=@dm.MaDanhMuc" class="@css">@dm.TenDanhMuc</a>
+                        }
+                    </div>
+                </div>
+            }
+
+            <div class="variation-section my-4">
+                <h6 class="fw-bold mb-3">Tùy chọn sản phẩm:</h6>
+
+                @if (bt != null)
+                {
+                    <div class="variant-card p-3 border rounded shadow-sm position-relative">
+                        <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
+                            <span class="badge bg-light text-dark border">Size: @bt.KichCo mm</span>
+                            <span class="badge bg-light text-dark border">Màu: @bt.MauSac</span>
+                            <span class="small text-muted">Kho: @bt.SoLuongTon</span>
+                        </div>
+
+                        <div class="h5 fw-bold text-danger mb-3">
+                            @bt.GiaBan?.ToString("N0")đ
+                        </div>
+
+                        @if (bt.SoLuongTon > 0)
+                        {
+                            <button class="btn btn-sm btn-outline-dark w-100 btn-add-to-cart"
+                                    data-ma-bien-the="@bt.MaBienThe"
+                                    data-ten-sp="@Model.TenSp"
+                                    onclick="event.stopPropagation(); return false;">
+                                <i class="fas fa-cart-plus me-1"></i> Thêm vào giỏ
+                            </button>
+                        }
+                        else
+                        {
+                            <button class="btn btn-sm btn-secondary w-100" disabled>
+                                Hết hàng
+                            </button>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted">Không có biến thể sản phẩm.</p>
+                }
+            </div>
+
+            <div class="description-section mt-4">
+                <h6 class="fw-bold border-bottom pb-2">Mô tả sản phẩm:</h6>
+                <p class="text-muted pt-2" style="white-space: pre-line;">@Model.MoTa</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .object-fit-contain {
+        object-fit: contain;
+        height: 550px;
+        background-color: #f8f9fa;
+    }
+
+    .variant-card {
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+        border-color: #eee !important;
+    }
+
+        .variant-card button:hover,
+        .btn-add-to-cart:hover {
+            background-color: #00bcd4 !important;
+            border-color: #00bcd4 !important;
+            color: #fff !important;
+        }
+
+    .thumb-bar img {
+        transition: opacity 0.2s;
+    }
+
+        .thumb-bar img:hover {
+            opacity: 0.8;
+            border-color: var(--primary-color) !important;
+        }
+
+    .btn-add-cart {
+        display: inline-block;
+        width: 100%;
+        padding: 10px 16px;
+        border: 1px solid #6c757d;
+        background: #fff;
+        color: #6c757d;
+        font-size: 16px;
+        text-align: center;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+        .btn-add-cart:hover {
+            background: #17b6c8;
+            border-color: #17b6c8;
+            color: #fff;
+        }
+</style>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('.btn-add-to-cart').on('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+
+                var button = $(this);
+                var maBienThe = button.data('ma-bien-the');
+                var tenSp = button.data('ten-sp');
+                var originalText = button.html();
+
+                button.prop('disabled', true);
+                button.html('<i class="fas fa-spinner fa-spin me-1"></i> Đang thêm...');
+
+                $.ajax({
+                    url: '/GioHang/AddToCart',
+                    type: 'POST',
+                    data: {
+                        maBienThe: maBienThe,
+                        soLuong: 1
+                    },
+                    success: function (response) {
+                        if (response.success) {
+                            button.html('<i class="fas fa-check me-1"></i> Đã thêm!');
+                            button.removeClass('btn-outline-dark').addClass('btn-success');
+
+                            // Ưu tiên dùng cartCount trả về từ AddToCart để tránh lệch UI.
+                            var count = (response.cartCount !== undefined && response.cartCount !== null)
+                                ? response.cartCount
+                                : null;
+
+                            if (count !== null) {
+                                $('#cartBadge').text(count || 0);
+                                count > 0 ? $('#cartBadge').show() : $('#cartBadge').hide();
+                            } else {
+                                // Fallback: gọi lại để lấy count.
+                                $.ajax({
+                                    url: '/GioHang/GetCartCount',
+                                    type: 'GET',
+                                    success: function (countResponse) {
+                                        $('#cartBadge').text(countResponse.count || 0);
+                                        countResponse.count > 0 ? $('#cartBadge').show() : $('#cartBadge').hide();
+                                    }
+                                });
+                            }
+
+                            // Đồng bộ lại badge sau khi thêm giỏ (tránh race-condition từ request cũ).
+                            if (window.__loadCartCount) {
+                                window.__loadCartCount();
+                            }
+
+                            showNotification('success', response.message || 'Đã thêm sản phẩm vào giỏ hàng thành công!');
+
+                            setTimeout(function () {
+                                button.prop('disabled', false);
+                                button.html(originalText);
+                                button.removeClass('btn-success').addClass('btn-outline-dark');
+                            }, 2000);
+                        } else {
+                            showNotification('error', response.message || 'Có lỗi xảy ra khi thêm sản phẩm vào giỏ hàng');
+                            button.prop('disabled', false);
+                            button.html(originalText);
+                        }
+                    },
+                    error: function () {
+                        showNotification('error', 'Có lỗi xảy ra. Vui lòng thử lại sau.');
+                        button.prop('disabled', false);
+                        button.html(originalText);
+                    }
+                });
+            });
+        });
+
+        function showNotification(type, message) {
+            var alertClass = type === 'success' ? 'alert-success' : 'alert-danger';
+            var icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+
+            var notification = $('<div class="alert ' + alertClass + ' alert-dismissible fade show position-fixed" style="top: 80px; right: 20px; z-index: 9999; min-width: 300px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">' +
+                '<i class="fas ' + icon + ' me-2"></i>' + message +
+                '<button type="button" class="btn-close" data-bs-dismiss="alert"></button>' +
+                '</div>');
+
+            $('body').append(notification);
+
+            setTimeout(function () {
+                notification.fadeOut(function () {
+                    $(this).remove();
+                });
+            }, 3000);
+        }
+    </script>
+}

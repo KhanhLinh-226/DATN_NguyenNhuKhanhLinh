@@ -1,0 +1,297 @@
+@model Shop.Models.Sanpham
+@{
+    ViewData["Title"] = "Chỉnh sửa Sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+    var firstBt = Model.Bienthesanphams?.FirstOrDefault();
+}
+
+@section Styles {
+<style>
+    .form-page { max-width: 860px; margin: 0 auto; }
+
+    .form-page-header {
+        display: flex; align-items: center; justify-content: space-between;
+        margin-bottom: 24px; flex-wrap: wrap; gap: 10px;
+    }
+
+    .form-page-title { display: flex; align-items: center; gap: 12px; }
+
+    .form-page-icon {
+        width: 44px; height: 44px;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        color: #fff; font-size: 1.1rem;
+    }
+
+    .form-page-title h1 { font-size: 1.25rem; font-weight: 800; color: #1e293b; margin: 0; line-height: 1.2; }
+    .form-page-title p  { font-size: 0.8rem; color: #94a3b8; margin: 0; }
+
+    .btn-back {
+        display: inline-flex; align-items: center; gap: 7px;
+        padding: 9px 18px; background: #f1f5f9; color: #475569;
+        border-radius: 10px; font-size: 0.85rem; font-weight: 600;
+        text-decoration: none; border: 1.5px solid #e2e8f0; transition: all 0.2s;
+    }
+    .btn-back:hover { background: #e2e8f0; color: #1e293b; }
+
+    .form-card {
+        background: #fff; border: 1px solid #e2e8f0;
+        border-radius: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .form-card-body { padding: 40px 48px; }
+
+    .form-section-label {
+        font-size: 0.72rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 1px;
+        color: #94a3b8; margin-bottom: 20px;
+        display: flex; align-items: center; gap: 8px;
+    }
+    .form-section-label::after { content: ''; flex: 1; height: 1px; background: #e2e8f0; }
+
+    .field-group { margin-bottom: 20px; }
+
+    .field-label {
+        display: block; font-size: 0.85rem; font-weight: 700;
+        color: #374151; margin-bottom: 7px;
+    }
+
+    .field-label .req { color: #ef4444; margin-left: 2px; }
+
+    .field-input, .field-select, .field-textarea {
+        width: 100%; padding: 12px 16px;
+        border: 1.5px solid #e2e8f0; border-radius: 10px;
+        font-size: 0.95rem; color: #1e293b; background: #fff;
+        transition: border-color 0.2s; outline: none;
+    }
+    .field-input:focus, .field-select:focus, .field-textarea:focus {
+        border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+    }
+    .field-textarea { resize: vertical; min-height: 100px; }
+    .field-error { font-size: 0.78rem; color: #ef4444; margin-top: 4px; }
+
+    /* IMAGES */
+    .img-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    .img-thumb {
+        width: 100px; height: 100px; border-radius: 10px; overflow: hidden;
+        border: 2px solid #e2e8f0;
+    }
+    .img-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .img-empty { color: #94a3b8; font-size: 0.82rem; font-style: italic; }
+
+    /* VARIANT CARD */
+    .variant-card {
+        background: #fffbeb; border: 1.5px solid #fde68a;
+        border-radius: 12px; padding: 24px 28px;
+    }
+
+    .variant-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+    }
+
+    .variant-stat {
+        display: flex; align-items: center; gap: 10px;
+    }
+
+    .variant-stat-icon {
+        width: 36px; height: 36px; border-radius: 8px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 0.9rem; flex-shrink: 0;
+    }
+
+    .variant-stat-label { font-size: 0.75rem; color: #94a3b8; }
+    .variant-stat-value { font-size: 1rem; font-weight: 700; color: #1e293b; }
+
+    .price-value { color: #dc2626 !important; }
+
+    .btn-manage-variant {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 7px 14px; background: #eff6ff; color: #2563eb;
+        border: 1.5px solid #bfdbfe; border-radius: 8px;
+        font-size: 0.8rem; font-weight: 600; text-decoration: none;
+        transition: all 0.2s; margin-top: 14px;
+    }
+    .btn-manage-variant:hover { background: #3b82f6; color: #fff; border-color: #3b82f6; }
+
+    /* FOOTER */
+    .form-card-footer {
+        padding: 24px 48px; background: #f8fafc;
+        border-top: 1px solid #e2e8f0;
+        display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+
+    .btn-submit {
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 12px 28px;
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        color: #fff; border: none; border-radius: 10px;
+        font-size: 0.92rem; font-weight: 700;
+        cursor: pointer; transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(59,130,246,0.3);
+    }
+    .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(59,130,246,0.4); }
+</style>
+}
+
+<div class="form-page">
+
+    <div class="form-page-header">
+        <div class="form-page-title">
+            <div class="form-page-icon"><i class="bi bi-pencil-square"></i></div>
+            <div>
+                <h1>Chỉnh sửa Sản phẩm</h1>
+                <p>@Model.MaSp &mdash; @Model.TenSp</p>
+            </div>
+        </div>
+        <a asp-action="Index" class="btn-back">
+            <i class="bi bi-arrow-left"></i> Quay lại
+        </a>
+    </div>
+
+    <div class="form-card">
+        <div class="form-card-body">
+            <form asp-action="Edit" id="editForm">
+                <div asp-validation-summary="ModelOnly" style="background:#fef2f2;border:1.5px solid #fecaca;border-radius:10px;padding:12px 16px;font-size:0.85rem;color:#991b1b;margin-bottom:20px;"></div>
+                <input type="hidden" asp-for="MaSp" />
+                <input type="hidden" asp-for="NgayTao" />
+
+                <div class="row g-4">
+                    <!-- COT TRAI: thong tin -->
+                    <div class="col-lg-6">
+                        <div class="form-section-label">Thông tin cơ bản</div>
+
+                        <div class="field-group">
+                            <label class="field-label">Tên Sản phẩm <span class="req">*</span></label>
+                            <input asp-for="TenSp" class="field-input" placeholder="Ví dụ: Casio G-Shock GA2100" />
+                            <span asp-validation-for="TenSp" class="field-error"></span>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="field-group">
+                                    <label class="field-label">Thương Hiệu <span class="req">*</span></label>
+                                    <select asp-for="MaThuongHieu" class="field-select" asp-items="ViewBag.MaThuongHieu"></select>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="field-group">
+                                    <label class="field-label">Danh Mục <span class="req">*</span></label>
+                                    <select asp-for="MaDanhMuc" class="field-select" asp-items="ViewBag.MaDanhMuc"></select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label class="field-label">Mô tả</label>
+                            <textarea asp-for="MoTa" class="field-textarea" placeholder="Nhập mô tả sản phẩm..."></textarea>
+                            <span asp-validation-for="MoTa" class="field-error"></span>
+                        </div>
+                    </div>
+
+                    <!-- COT PHAI: anh + bien the -->
+                    <div class="col-lg-6">
+                        <div class="form-section-label">Hình ảnh</div>
+
+                        <div class="img-grid mb-4">
+                            @if (Model.Anhsanphams != null && Model.Anhsanphams.Any())
+                            {
+                                @foreach (var img in Model.Anhsanphams)
+                                {
+                                    var imgPath = !string.IsNullOrWhiteSpace(img.DuongDanAnh)
+                                        ? Url.Content("~/Images/sanpham/" + img.DuongDanAnh.Trim())
+                                        : Url.Content("~/Images/no-image.png");
+                                    <div class="img-thumb">
+                                        <img src="@imgPath"
+                                             alt="@Model.TenSp"
+                                             onerror="this.onerror=null;this.src='@Url.Content("~/Images/no-image.png")';" />
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <p style="color:#94a3b8;font-size:0.85rem;">Chưa có biến thể nào.</p>
+                                <a href="/Admin/QLBienthesanpham/Create?maSp=@Model.MaSp" class="btn-manage-variant">
+                                    <i class="bi bi-plus-lg"></i> Thêm biến thể mới
+                                </a>
+                            }
+                        </div>
+
+                        <div class="form-section-label">Biến thể chính</div>
+
+                        @if (firstBt != null)
+                        {
+                            <div class="variant-card">
+                                <div class="variant-grid">
+                                    <div class="variant-stat">
+                                        <div class="variant-stat-icon" style="background:#eff6ff;color:#2563eb;">
+                                            <i class="bi bi-rulers"></i>
+                                        </div>
+                                        <div>
+                                            <div class="variant-stat-label">Size</div>
+                                            <div class="variant-stat-value">@(firstBt.KichCo ?? "—") mm</div>
+                                        </div>
+                                    </div>
+                                    <div class="variant-stat">
+                                        <div class="variant-stat-icon" style="background:#f5f3ff;color:#7c3aed;">
+                                            <i class="bi bi-palette"></i>
+                                        </div>
+                                        <div>
+                                            <div class="variant-stat-label">Màu sắc</div>
+                                            <div class="variant-stat-value">@(firstBt.MauSac ?? "—")</div>
+                                        </div>
+                                    </div>
+                                    <div class="variant-stat">
+                                        <div class="variant-stat-icon" style="background:#fef2f2;color:#dc2626;">
+                                            <i class="bi bi-tag"></i>
+                                        </div>
+                                        <div>
+                                            <div class="variant-stat-label">Giá bán</div>
+                                            <div class="variant-stat-value price-value">
+                                                @(firstBt.GiaBan.HasValue ? firstBt.GiaBan.Value.ToString("N0") + "đ" : "Liên hệ")
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="variant-stat">
+                                        <div class="variant-stat-icon" style="background:#f0fdf4;color:#16a34a;">
+                                            <i class="bi bi-box-seam"></i>
+                                        </div>
+                                        <div>
+                                            <div class="variant-stat-label">Tồn kho</div>
+                                            <div class="variant-stat-value">@firstBt.SoLuongTon</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                @if (Model.Bienthesanphams?.Count > 1)
+                                {
+                                    <div style="margin-top:10px;font-size:0.78rem;color:#94a3b8;">
+                                        +@(Model.Bienthesanphams.Count - 1) biến thể khác
+                                    </div>
+                                }
+                                <a href="/Admin/QLBienthesanpham" class="btn-manage-variant">
+                                    <i class="bi bi-pencil"></i> Quản lý biến thể
+                                </a>
+                            </div>
+                        }
+                        else
+                        {
+                            <p style="color:#94a3b8;font-size:0.85rem;">Chưa có biến thể nào.</p>
+                        }
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="form-card-footer">
+            <a asp-action="Index" class="btn-back">Hủy</a>
+            <button type="submit" form="editForm" class="btn-submit">
+                <i class="bi bi-check-lg"></i> Lưu thay đổi
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+}

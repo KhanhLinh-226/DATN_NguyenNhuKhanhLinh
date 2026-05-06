@@ -1,0 +1,81 @@
+@model Shop.Models.ChiTietDonHangNguoiDungViewModel
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng";
+    Layout = "~/Views/Shared/_LayoutUser.cshtml";
+}
+
+<div class="container py-4" style="margin-top:90px;">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="mb-0">Chi tiết đơn hàng @Model.MaDonHang</h3>
+        <a class="btn btn-outline-secondary" href="/TrangChuNguoiDung/DonHangCuaToi">Quay lại danh sách đơn</a>
+    </div>
+
+    <div class="row g-3 mb-3">
+        <div class="col-md-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <div class="text-muted small">Ngày đặt</div>
+                    <div class="fw-semibold">@(Model.NgayDatHang?.ToString("dd/MM/yyyy HH:mm") ?? "-")</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <div class="text-muted small">Trạng thái</div>
+                    <div class="fw-semibold">@Model.TrangThai</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <div class="text-muted small">Phương thức</div>
+                    <div class="fw-semibold">@Model.PhuongThucThanhToan</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <div class="text-muted small">Tổng tiền</div>
+                    <div class="fw-semibold text-danger">@Model.TongTien.ToString("N0") đ</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-3">
+        <div class="card-header bg-light fw-semibold">Địa chỉ giao hàng</div>
+        <div class="card-body">@Model.DiaChiGiaoHang</div>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-light fw-semibold">Sản phẩm trong đơn</div>
+        <div class="table-responsive">
+            <table class="table table-hover mb-0 align-middle">
+                <thead>
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Biến thể</th>
+                        <th>Số lượng</th>
+                        <th>Đơn giá</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.SanPhams)
+                    {
+                        <tr>
+                            <td>@item.TenSanPham</td>
+                            <td>Màu: @item.MauSac - Size: @item.KichCo</td>
+                            <td>@item.SoLuong</td>
+                            <td>@item.GiaTaiThoiDiemMua.ToString("N0") đ</td>
+                            <td class="fw-semibold text-danger">@item.ThanhTien.ToString("N0") đ</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
